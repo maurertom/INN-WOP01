@@ -140,8 +140,8 @@ the folder READMEs.
   `analyses/05_he_whole_slide/cohort_run/`, outputs in the bundle), UMAP coordinates and clusters, and the slow
   stochastic fits in `precomputed/` (scCODA, Milo, Augur, LIANA, DESeq2 permutations, RNA velocity and pseudotime,
   copy number, T-cell re-embeddings). `--recompute` reruns the fits from the bundle with the seeds of the notebooks.
-  scCODA, the DESeq2 permutations, copy number, Augur and the T-cell re-embeddings give the shipped tables again;
-  Milo, RNA velocity and LIANA give close, not identical, tables.
+  scCODA, the DESeq2 permutations, copy number, Augur, LIANA and the T-cell re-embeddings give the shipped tables
+  again; Milo and RNA velocity give close, not identical, tables.
 - Check a run: `checks/run_all.sh`, then `checks/check_numbers.py` compares the numbers with
   `figures/expected_numbers/` (relative tolerance 1e-6, `--rtol`; name figures to check only those, e.g.
   `checks/check_numbers.py 2 S15`). Run times go to `results/run_times.csv`.

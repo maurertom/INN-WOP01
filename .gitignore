@@ -1,7 +1,6 @@
 # data and everything computed from it stay out of git
 data/*
 !data/README.md
-!data/schema.yml
 results*/
 *.h5ad
 *.zarr
