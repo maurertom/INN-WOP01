@@ -1,0 +1,361 @@
+platform,panel,block,gene,tier
+scrna,myeloid,Mono/Mac,CD68,
+scrna,myeloid,Mono/Mac,CD163,
+scrna,myeloid,Classical,FCN1,
+scrna,myeloid,Classical,CD14,
+scrna,myeloid,Non-cl.,FCGR3A,
+scrna,myeloid,Non-cl.,LST1,
+scrna,myeloid,Non-cl.,CX3CR1,
+scrna,myeloid,Alveolar,FABP4,
+scrna,myeloid,Alveolar,MARCO,
+scrna,myeloid,Alveolar,MCEMP1,
+scrna,myeloid,Mac,C1QA,
+scrna,myeloid,Mac,C1QC,
+scrna,myeloid,Mac,APOE,
+scrna,myeloid,CXCL9+,CXCL9,
+scrna,myeloid,CXCL9+,CXCL10,
+scrna,myeloid,CXCL9+,CXCL11,
+scrna,myeloid,SPP1+,SPP1,
+scrna,myeloid,SPP1+,MMP9,
+scrna,myeloid,Pan-DC,FLT3,
+scrna,myeloid,cDC1,CLEC9A,
+scrna,myeloid,cDC1,XCR1,
+scrna,myeloid,cDC1,CLNK,
+scrna,myeloid,cDC1,BATF3,
+scrna,myeloid,cDC2,CD1C,
+scrna,myeloid,cDC2,FCER1A,
+scrna,myeloid,cDC2,CD1E,
+scrna,myeloid,LAMP3+,LAMP3,
+scrna,myeloid,LAMP3+,CCR7,
+scrna,myeloid,LAMP3+,FSCN1,
+scrna,myeloid,pDC,TCF4,
+scrna,myeloid,pDC,IRF8,
+scrna,myeloid,pDC,BCL11A,
+scrna,myeloid,pDC,LILRA4,
+scrna,myeloid,Mast,TPSB2,
+scrna,myeloid,Mast,CPA3,
+scrna,myeloid,Mast,MS4A2,
+scrna,myeloid,Mast,KIT,
+scrna,myeloid,Cycling,MKI67,
+scrna,myeloid,Cycling,CDK1,
+scrna,granulocytes,Pan-Neutrophil,CXCR2,literature
+scrna,granulocytes,Pan-Neutrophil,CXCR1,literature
+scrna,granulocytes,Pan-Neutrophil,FCGR3B,literature
+scrna,granulocytes,Pan-Neutrophil,S100A8,literature
+scrna,granulocytes,Pan-Neutrophil,CSF3R,literature
+scrna,granulocytes,Neutrophil Progenitors,LTF,literature
+scrna,granulocytes,Neutrophil Progenitors,CAMP,literature
+scrna,granulocytes,Neutrophil Progenitors,LCN2,literature
+scrna,granulocytes,Neutrophil Progenitors,CEACAM8,literature
+scrna,granulocytes,Neutrophil Progenitors,MMP8,literature
+scrna,granulocytes,Neutrophil Progenitors,BPI,fallback
+scrna,granulocytes,Neutrophil Progenitors,EMB,fallback
+scrna,granulocytes,Neutrophil Progenitors,STOM,fallback
+scrna,granulocytes,NAN Classical,S100A12,literature
+scrna,granulocytes,NAN Classical,PADI4,literature
+scrna,granulocytes,NAN Classical,PROK2,literature
+scrna,granulocytes,NAN Classical,MMP9,literature
+scrna,granulocytes,NAN Classical,CDA,literature
+scrna,granulocytes,NAN Classical,RBP7,literature
+scrna,granulocytes,NAN Classical,SELL,literature
+scrna,granulocytes,NAN Classical,MME,literature
+scrna,granulocytes,NAN Classical,VNN2,literature
+scrna,granulocytes,NAN Classical,MGAM,fallback
+scrna,granulocytes,NAN Classical,CR1,fallback
+scrna,granulocytes,NAN Mature,ATG16L2,literature
+scrna,granulocytes,NAN Mature,ARHGEF40,literature
+scrna,granulocytes,NAN Mature,SLC8A1,literature
+scrna,granulocytes,NAN Mature,ALPL,literature
+scrna,granulocytes,NAN Mature,HRH2,literature
+scrna,granulocytes,NAN Mature,CPPED1,fallback
+scrna,granulocytes,NAN Mature,ADGRE2,fallback
+scrna,granulocytes,NAN Mature,PLAUR,fallback
+scrna,granulocytes,NAN Interferon,SECTM1,literature
+scrna,granulocytes,NAN Interferon,GBP1,literature
+scrna,granulocytes,NAN Interferon,GBP5,literature
+scrna,granulocytes,NAN Interferon,IFIT2,literature
+scrna,granulocytes,NAN Interferon,APOL2,literature
+scrna,granulocytes,NAN Interferon,FFAR2,fallback
+scrna,granulocytes,NAN Interferon,FGL2,fallback
+scrna,granulocytes,NAN Interferon,KCNJ15,fallback
+scrna,granulocytes,Pan-TAN,OLR1,literature
+scrna,granulocytes,Pan-TAN,CXCR4,literature
+scrna,granulocytes,Pan-TAN,CD83,literature
+scrna,granulocytes,TAN Interferon,IL1RN,literature
+scrna,granulocytes,TAN Interferon,CD44,literature
+scrna,granulocytes,TAN Interferon,RHOH,literature
+scrna,granulocytes,TAN Interferon,RIPK2,literature
+scrna,granulocytes,TAN Interferon,IFIT1,literature
+scrna,granulocytes,TAN Interferon,IFIT3,literature
+scrna,granulocytes,TAN Interferon,RSAD2,literature
+scrna,granulocytes,TAN Interferon,ISG15,literature
+scrna,granulocytes,TAN Interferon,MX1,literature
+scrna,granulocytes,TAN Interferon,CXCL16,fallback
+scrna,granulocytes,TAN MHC-II,HLA-DRA,literature
+scrna,granulocytes,TAN MHC-II,HLA-DRB1,literature
+scrna,granulocytes,TAN MHC-II,CD74,literature
+scrna,granulocytes,TAN MHC-II,HLA-DMB,literature
+scrna,granulocytes,TAN MHC-II,SNRPG,literature
+scrna,granulocytes,TAN MHC-II,HLA-DPA1,literature
+scrna,granulocytes,TAN MHC-II,HLA-DQB1,fallback
+scrna,granulocytes,TAN MHC-II,FCGR2B,fallback
+scrna,granulocytes,TAN Angiogenic,VEGFA,literature
+scrna,granulocytes,TAN Angiogenic,CSTB,literature
+scrna,granulocytes,TAN Angiogenic,LGALS3,literature
+scrna,granulocytes,TAN Angiogenic,ASAH1,literature
+scrna,granulocytes,TAN Angiogenic,GNPDA1,literature
+scrna,granulocytes,TAN Angiogenic,PLEKHB2,literature
+scrna,granulocytes,TAN Angiogenic,C15orf48,literature
+scrna,granulocytes,TAN Angiogenic,CCL3,literature
+scrna,granulocytes,TAN Angiogenic,CCL4,literature
+scrna,granulocytes,TAN Angiogenic,BHLHE40,literature
+scrna,granulocytes,TAN Angiogenic,PLAU,literature
+scrna,granulocytes,TAN Angiogenic,SGK1,fallback
+scrna,granulocytes,Eosinophil,CLC,literature
+scrna,granulocytes,Eosinophil,SIGLEC8,literature
+scrna,granulocytes,Eosinophil,IL5RA,literature
+scrna,granulocytes,Eosinophil,CCR3,literature
+scrna,granulocytes,Eosinophil,ALOX15,literature
+scrna,granulocytes,Eosinophil,ADGRE1,literature
+scrna,stromal_epithelial_endothelial,Epithelial,EPCAM,
+scrna,stromal_epithelial_endothelial,Epithelial,KRT8,
+scrna,stromal_epithelial_endothelial,Epithelial,KRT18,
+scrna,stromal_epithelial_endothelial,LUAD,NKX2-1,
+scrna,stromal_epithelial_endothelial,LUAD,NAPSA,
+scrna,stromal_epithelial_endothelial,LUAD,SFTPB,
+scrna,stromal_epithelial_endothelial,LUAD,SFTPA1,
+scrna,stromal_epithelial_endothelial,LUAD,CLDN18,
+scrna,stromal_epithelial_endothelial,LUAD,MUC1,
+scrna,stromal_epithelial_endothelial,MSLN,MSLN,
+scrna,stromal_epithelial_endothelial,LUSC,TP63,
+scrna,stromal_epithelial_endothelial,LUSC,KRT5,
+scrna,stromal_epithelial_endothelial,LUSC,KRT6A,
+scrna,stromal_epithelial_endothelial,LUSC,KRT17,
+scrna,stromal_epithelial_endothelial,AT1,AGER,
+scrna,stromal_epithelial_endothelial,AT2,SFTPC,
+scrna,stromal_epithelial_endothelial,AT2,ABCA3,
+scrna,stromal_epithelial_endothelial,Ciliated,FOXJ1,
+scrna,stromal_epithelial_endothelial,Ciliated,PIFO,
+scrna,stromal_epithelial_endothelial,Club,SCGB3A2,
+scrna,stromal_epithelial_endothelial,Goblet,BPIFB1,
+scrna,stromal_epithelial_endothelial,Goblet,MUC5B,
+scrna,stromal_epithelial_endothelial,Basal,NGFR,
+scrna,stromal_epithelial_endothelial,NE,CHGA,
+scrna,stromal_epithelial_endothelial,NE,SYP,
+scrna,stromal_epithelial_endothelial,Endothelial,PECAM1,
+scrna,stromal_epithelial_endothelial,Endothelial,CDH5,
+scrna,stromal_epithelial_endothelial,Endothelial,VWF,
+scrna,stromal_epithelial_endothelial,Angiogenic,ESM1,
+scrna,stromal_epithelial_endothelial,Angiogenic,ANGPT2,
+scrna,stromal_epithelial_endothelial,Angiogenic,PLVAP,
+scrna,stromal_epithelial_endothelial,Arterial,EFNB2,
+scrna,stromal_epithelial_endothelial,Arterial,SOX17,
+scrna,stromal_epithelial_endothelial,Arterial,GJA5,
+scrna,stromal_epithelial_endothelial,Arterial,DLL4,
+scrna,stromal_epithelial_endothelial,Venous,NR2F2,
+scrna,stromal_epithelial_endothelial,Venous,ACKR1,
+scrna,stromal_epithelial_endothelial,Venous,SELP,
+scrna,stromal_epithelial_endothelial,Capillary,RGCC,
+scrna,stromal_epithelial_endothelial,Capillary,CA4,
+scrna,stromal_epithelial_endothelial,Lymphatic,PROX1,
+scrna,stromal_epithelial_endothelial,Lymphatic,PDPN,
+scrna,stromal_epithelial_endothelial,Lymphatic,LYVE1,
+scrna,stromal_epithelial_endothelial,Lymphatic,FLT4,
+scrna,stromal_epithelial_endothelial,Fibroblast,COL1A1,
+scrna,stromal_epithelial_endothelial,Fibroblast,COL1A2,
+scrna,stromal_epithelial_endothelial,Fibroblast,PDGFRA,
+scrna,stromal_epithelial_endothelial,myCAF,LRRC15,
+scrna,stromal_epithelial_endothelial,myCAF,POSTN,
+scrna,stromal_epithelial_endothelial,myCAF,FAP,
+scrna,stromal_epithelial_endothelial,Adventitial,PI16,
+scrna,stromal_epithelial_endothelial,Adventitial,MFAP5,
+scrna,stromal_epithelial_endothelial,Alveolar,TCF21,
+scrna,stromal_epithelial_endothelial,SMC,MYH11,
+scrna,stromal_epithelial_endothelial,SMC,ACTG2,
+scrna,stromal_epithelial_endothelial,SMC,CNN1,
+scrna,stromal_epithelial_endothelial,SMC,TAGLN,
+scrna,stromal_epithelial_endothelial,Pericyte,RGS5,
+scrna,stromal_epithelial_endothelial,Pericyte,PDGFRB,
+scrna,stromal_epithelial_endothelial,Pericyte,KCNK3,
+scrna,stromal_epithelial_endothelial,Pericyte,CSPG4,
+scrna,stromal_epithelial_endothelial,Mesothelial,WT1,
+scrna,stromal_epithelial_endothelial,Mesothelial,UPK3B,
+scrna,stromal_epithelial_endothelial,Mesothelial,CALB2,
+scrna,stromal_epithelial_endothelial,Cycling,MKI67,
+scrna,stromal_epithelial_endothelial,Cycling,CDK1,
+scrna,lymphoid,T cell,CD3D,
+scrna,lymphoid,T cell,CD3E,
+scrna,lymphoid,CD4,CD4,
+scrna,lymphoid,CD4 naive,CCR7,
+scrna,lymphoid,CD4 naive,LEF1,
+scrna,lymphoid,CD4 naive,SELL,
+scrna,lymphoid,CD4 naive,TCF7,
+scrna,lymphoid,CD4 naive,S1PR1,
+scrna,lymphoid,CD4 mem.,ANXA1,
+scrna,lymphoid,CD4 Tem,GZMA,
+scrna,lymphoid,CD4 Tem,GZMK,
+scrna,lymphoid,Treg,FOXP3,
+scrna,lymphoid,Treg,IL2RA,
+scrna,lymphoid,Treg,CTLA4,
+scrna,lymphoid,Treg,CCR8,
+scrna,lymphoid,Tfh,CXCR5,
+scrna,lymphoid,Tfh,BCL6,
+scrna,lymphoid,Tfh,TOX2,
+scrna,lymphoid,Tfh,CD200,
+scrna,lymphoid,Th1-like,CXCL13,
+scrna,lymphoid,Th1-like,IL21,
+scrna,lymphoid,Th1-like,IFNG,
+scrna,lymphoid,CD8,CD8A,
+scrna,lymphoid,CD8,CD8B,
+scrna,lymphoid,CD8 Tem,GZMK,
+scrna,lymphoid,CD8 Tem,EOMES,
+scrna,lymphoid,CD8 Tem,CMC1,
+scrna,lymphoid,CD8 Tex,LAG3,
+scrna,lymphoid,CD8 Tex,HAVCR2,
+scrna,lymphoid,CD8 Tex,ENTPD1,
+scrna,lymphoid,CD8 Trm,ITGAE,
+scrna,lymphoid,CD8 Trm,ZNF683,
+scrna,lymphoid,MAIT,SLC4A10,
+scrna,lymphoid,MAIT,KLRB1,
+scrna,lymphoid,ISG,ISG15,
+scrna,lymphoid,ISG,IFIT1,
+scrna,lymphoid,ISG,STAT1,
+scrna,lymphoid,ILC,KIT,
+scrna,lymphoid,ILC,LST1,
+scrna,lymphoid,ILC,IL4I1,
+scrna,lymphoid,ILC,RORC,
+scrna,lymphoid,NKT,FGFBP2,
+scrna,lymphoid,NKT,GNLY,
+scrna,lymphoid,NKT,FCGR3A,
+scrna,lymphoid,NKT,KLRG1,
+scrna,lymphoid,NK,NCAM1,
+scrna,lymphoid,NK,NKG7,
+scrna,lymphoid,B cell,CD79B,
+scrna,lymphoid,B cell,CD19,
+scrna,lymphoid,B cell,MS4A1,
+scrna,lymphoid,B memory,CD27,
+scrna,lymphoid,B memory,AIM2,
+scrna,lymphoid,B memory,TNFRSF13B,
+scrna,lymphoid,B naive,IGHD,
+scrna,lymphoid,B naive,TCL1A,
+scrna,lymphoid,B naive,FCER2,
+scrna,lymphoid,B naive,IL4R,
+scrna,lymphoid,FCRL4+ B,FCRL4,
+scrna,lymphoid,FCRL4+ B,FCRL5,
+scrna,lymphoid,FCRL4+ B,RGS13,
+scrna,lymphoid,Plasma,JCHAIN,
+scrna,lymphoid,Plasma,MZB1,
+scrna,lymphoid,Plasma,XBP1,
+scrna,lymphoid,Cycling,MKI67,
+scrna,lymphoid,Cycling,CDK1,
+xenium,stromal_epithelial_endothelial,Epithelial,EPCAM,
+xenium,stromal_epithelial_endothelial,Epithelial,MUC1,
+xenium,stromal_epithelial_endothelial,AT1/AT2,ABCA3,
+xenium,stromal_epithelial_endothelial,AT1/AT2,AGER,
+xenium,stromal_epithelial_endothelial,Ciliated,FOXJ1,
+xenium,stromal_epithelial_endothelial,Generic,CEACAM6,
+xenium,stromal_epithelial_endothelial,Generic,TP63,
+xenium,stromal_epithelial_endothelial,Endothelial,PECAM1,
+xenium,stromal_epithelial_endothelial,Endothelial,CDH5,
+xenium,stromal_epithelial_endothelial,Endothelial,VWF,
+xenium,stromal_epithelial_endothelial,Capillary,CA4,
+xenium,stromal_epithelial_endothelial,Angiogenic,ESM1,
+xenium,stromal_epithelial_endothelial,Angiogenic,ANGPT2,
+xenium,stromal_epithelial_endothelial,Angiogenic,PLVAP,
+xenium,stromal_epithelial_endothelial,Angiogenic,CD34,
+xenium,stromal_epithelial_endothelial,Arterial,GJA5,
+xenium,stromal_epithelial_endothelial,Arterial,EFNB2,
+xenium,stromal_epithelial_endothelial,Venous,CCL14,
+xenium,stromal_epithelial_endothelial,Venous,SELP,
+xenium,stromal_epithelial_endothelial,Venous,SELE,
+xenium,stromal_epithelial_endothelial,Lymphatic,PROX1,
+xenium,stromal_epithelial_endothelial,Lymphatic,FLT4,
+xenium,stromal_epithelial_endothelial,Fibroblast,PDGFRA,
+xenium,stromal_epithelial_endothelial,Fibroblast,COL1A2,
+xenium,stromal_epithelial_endothelial,Fibroblast,DCN,
+xenium,stromal_epithelial_endothelial,Fibro 1,TCF21,
+xenium,stromal_epithelial_endothelial,Fibro 2,POSTN,
+xenium,stromal_epithelial_endothelial,Fibro 2,LRRC15,
+xenium,stromal_epithelial_endothelial,Fibro 3,SFRP4,
+xenium,stromal_epithelial_endothelial,T-assoc.,CD3E,
+xenium,stromal_epithelial_endothelial,Inflamm.,PI16,
+xenium,stromal_epithelial_endothelial,Inflamm.,CCDC80,
+xenium,stromal_epithelial_endothelial,Pericyte,RGS5,
+xenium,stromal_epithelial_endothelial,Pericyte,NOTCH3,
+xenium,stromal_epithelial_endothelial,Pericyte,CSPG4,
+xenium,stromal_epithelial_endothelial,Pericyte,KCNK3,
+xenium,stromal_epithelial_endothelial,Mural,PDGFRB,
+xenium,stromal_epithelial_endothelial,Cycling,MKI67,
+xenium,stromal_epithelial_endothelial,Cycling,CDK1,
+xenium,myeloid,Mono/Mac,CD68,
+xenium,myeloid,Mono/Mac,CD163,
+xenium,myeloid,S100A8+,S100A8,
+xenium,myeloid,S100A8+,S100A9,
+xenium,myeloid,S100A8+,FCN1,
+xenium,myeloid,MARCO+,MARCO,
+xenium,myeloid,MARCO+,MRC1,
+xenium,myeloid,MARCO+,APOE,
+xenium,myeloid,MARCO+,MSR1,
+xenium,myeloid,CXCL9+,CXCL9,
+xenium,myeloid,CXCL9+,CXCL10,
+xenium,myeloid,SPP1+,SPP1,
+xenium,myeloid,SPP1+,MMP9,
+xenium,myeloid,SPP1+,TREM2,
+xenium,myeloid,STAB1+,STAB1,
+xenium,myeloid,Pan-DC,FLT3,
+xenium,myeloid,cDC1,CLEC9A,
+xenium,myeloid,cDC1,XCR1,
+xenium,myeloid,cDC1,CLNK,
+xenium,myeloid,cDC1,BATF3,
+xenium,myeloid,cDC2,CD1C,
+xenium,myeloid,cDC2,FCER1A,
+xenium,myeloid,cDC2,CLEC10A,
+xenium,myeloid,cDC3,CCL20,
+xenium,myeloid,cDC3,LTB,
+xenium,myeloid,Mature DC,LAMP3,
+xenium,myeloid,Mature DC,CCR7,
+xenium,myeloid,Mature DC,FSCN1,
+xenium,myeloid,pDC,LILRA4,
+xenium,myeloid,pDC,CLEC4C,
+xenium,myeloid,pDC,IL3RA,
+xenium,myeloid,Neutrophil,CSF3R,
+xenium,myeloid,Neutrophil,FCGR3B,
+xenium,myeloid,Neutrophil,CXCR2,
+xenium,myeloid,Neutrophil,CXCR1,
+xenium,myeloid,Mast cell,MS4A2,
+xenium,myeloid,Mast cell,KIT,
+xenium,myeloid,Mast cell,HDC,
+xenium,myeloid,Mast cell,GATA2,
+xenium,myeloid,Cycling,MKI67,
+xenium,myeloid,Cycling,CDK1,
+xenium,lymphoid,T cell,CD3E,
+xenium,lymphoid,CD4,CD4,
+xenium,lymphoid,CXCL13+,CXCL13,
+xenium,lymphoid,CXCL13+,PDCD1,
+xenium,lymphoid,Treg,FOXP3,
+xenium,lymphoid,Treg,CTLA4,
+xenium,lymphoid,Treg,IL2RA,
+xenium,lymphoid,Cycling T,MKI67,
+xenium,lymphoid,Cycling T,TOP2A,
+xenium,lymphoid,CD8,CD8A,
+xenium,lymphoid,CD8,CD8B,
+xenium,lymphoid,CD8 Tem,GZMK,
+xenium,lymphoid,CD8 Tem,EOMES,
+xenium,lymphoid,CD8 Tex,HAVCR2,
+xenium,lymphoid,CD8 Tex,ENTPD1,
+xenium,lymphoid,CD8 Trm,ITGAE,
+xenium,lymphoid,CD8 Trm,ZNF683,
+xenium,lymphoid,NK,NCAM1,
+xenium,lymphoid,NK,GNLY,
+xenium,lymphoid,NK,NKG7,
+xenium,lymphoid,NK,KLRD1,
+xenium,lymphoid,B cell,MS4A1,
+xenium,lymphoid,B cell,CD79B,
+xenium,lymphoid,B cell,CXCR4,
+xenium,lymphoid,B cell,BANK1,
+xenium,lymphoid,Early PC,SMC4,
+xenium,lymphoid,Early PC,MYBL2,
+xenium,lymphoid,IGHG+ PC,IGHG1,
+xenium,lymphoid,JCHAIN+ PC,JCHAIN,
+xenium,lymphoid,Cycling,MKI67,
+xenium,lymphoid,Cycling,CDK1,

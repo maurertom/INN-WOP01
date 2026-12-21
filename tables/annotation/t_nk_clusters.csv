@@ -1,0 +1,20 @@
+cluster,label,markers,next
+0,CD8+ T cells,CD3E CD8A,CD8 and NKT cells
+1,NK cells,NCAM1 NKG7,NK cells
+2,NKT cells/TEMRA,FGFBP2 NKG7 GZMH GNLY FCGR3A,CD8 and NKT cells
+3,Naive T cells,CD3E CD4 IL7R,CD4 T cells
+4,T reg,CD4 FOXP3,CD4 T cells
+5,Naive T cells,CD3E CD4 IL7R,CD4 T cells
+6,CD4+ T cells,CD3E CD4,CD4 T cells
+7,CD8+ T cells,CD3E CD8A,CD8 and NKT cells
+8,CD8+ T cells,CD3E CD8A,CD8 and NKT cells
+9,CD4+ T cells,CD3E CD4,CD4 T cells
+10,NK cells,NCAM1 NKG7,NK cells
+11,stressed T cells,,cluster 11
+12,CD8+ T cells,CD3E CD8A,CD8 and NKT cells
+13,CD8+ T cells,CD3E CD8A,cluster 13
+14,CD4+ T cells,CD3E CD4,CD4 T cells
+15,Proliferating NK+T cells,MKI67 STMN1 TOP2A,proliferating NK and T cells
+16,CD8+ T cells,CD3E CD8A,CD8 and NKT cells
+17,CD8+ T cells,CD3E CD8A,CD8 and NKT cells
+18,CD4+ T cells,CD3E CD4,CD4 T cells

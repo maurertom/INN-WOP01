@@ -1,0 +1,16 @@
+step,subcluster,label,markers
+B and plasma cluster 11,0,Plasma cells proliferating,XBP1 MZB1 MKI67 CDK1
+B and plasma cluster 11,1,B cells proliferating,MS4A1 CD79A MKI67 CDK1
+B and plasma cluster 11,2,B cells,MS4A1 CD79A
+proliferating B cells,0,B cells FCRL4+,FCRL4 FCRL5 RGS13
+proliferating B cells,1,B cells proliferating,MKI67 CDK1
+proliferating B cells,2,B cells proliferating,MKI67 CDK1
+plasma cells,1,Plasma IGLC2,IGLC2
+plasma cells,3,Mixed,
+plasma cells,6,Doublets,
+plasma cells,7,Doublets,
+plasma cells,8,Doublets,
+plasma cells,other,Plasma IGKC,IGKC JCHAIN IGHA1
+mixed plasma cells,3,Plasma IGLC2,IGLC2
+mixed plasma cells,4,Plasma Proliferating,MKI67
+mixed plasma cells,other,Plasma IGKC,IGKC

@@ -1,0 +1,25 @@
+# Copy-number environment: the inference in analyses/10_treatment_effect/31_copy_number.ipynb (RECOMPUTE = True).
+#
+#   conda env create -f envs/cnv.yml
+#   conda activate innwop01-cnv
+#   pip install -e .                      # the helper package in src/innwop
+#
+# To run the notebook in this environment, it also needs a Jupyter kernel (pip install ipykernel).
+name: innwop01-cnv
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.14
+  - pip
+  - pip:
+      - infercnvpy==0.6.1
+      - anndata==0.13.2
+      - h5py==3.16.0
+      - matplotlib==3.11.1
+      - numpy==2.5.2
+      - pandas==3.0.5
+      - pyarrow==25.0.1
+      - pyyaml==6.0.3
+      - scanpy==1.12.3
+      - scipy==1.18.1
+      - statsmodels==0.14.6

@@ -1,0 +1,206 @@
+# The notebooks in the order checks/run_all.sh runs them, one per line, relative to the repository root; lines
+# starting with # are comments. Every notebook runs after the notebooks whose results it reads. Within a folder
+# the notebooks run in the order of their numbers unless one reads the results of a later one; a notebook that
+# reads the results of a later folder runs after that folder, under its own comment line.
+#
+# Notebooks with a slow step read its output from precomputed/ in the data bundle unless INNWOP_RECOMPUTE names
+# them (checks/run_all.sh --recompute names all). Copy number (10_treatment_effect/31_copy_number), RNA velocity
+# (40_neutrophil_states/05_rna_velocity) and pseudotime (40_neutrophil_states/06_pseudotime) need an environment
+# of their own only to recompute; run_all.sh then runs them with its kernel (envs/README.md).
+#
+# analyses/03_annotation builds the annotated objects from the pipeline outputs, for a deep dive into the annotation;
+# the other notebooks start from the objects of the data bundle, and run_all.sh runs it only with --build-objects.
+#
+# analyses/04_external_cohorts needs the two GEO files of GSE207422 (its README); without them its notebooks do
+# nothing. 00 and 01 of analyses/05_he_whole_slide open the H&E image; they run with the kernel of the H&E
+# environment (envs/he.yml) and are skipped when it is not installed. No other notebook reads the results of these
+# two folders.
+
+# 01_cohort_clinical
+analyses/01_cohort_clinical/01_response_categories.ipynb
+analyses/01_cohort_clinical/02_imaging_agreement.ipynb
+analyses/01_cohort_clinical/03_table_1.ipynb
+analyses/01_cohort_clinical/10_sex_clinical.ipynb
+
+# 02_atlas_overview
+analyses/02_atlas_overview/01_cell_table.ipynb
+analyses/02_atlas_overview/02_pseudobulk_by_compartment.ipynb
+analyses/02_atlas_overview/03_marker_statistics.ipynb
+analyses/02_atlas_overview/04_table_s1.ipynb
+analyses/02_atlas_overview/05_sample_overview.ipynb
+
+# 01_cohort_clinical, after 02_atlas_overview (reads its results)
+analyses/01_cohort_clinical/11_sex_tumor_composition.ipynb
+
+# 03_annotation
+analyses/03_annotation/00_pipeline_output.ipynb
+analyses/03_annotation/01_major_cell_types.ipynb
+analyses/03_annotation/02_t_nk_cells.ipynb
+analyses/03_annotation/03_b_plasma_cells.ipynb
+analyses/03_annotation/04_myeloid_mast_cells.ipynb
+analyses/03_annotation/05_neutrophils.ipynb
+analyses/03_annotation/06_epithelial_endothelial_stromal.ipynb
+analyses/03_annotation/07_final_labels.ipynb
+analyses/03_annotation/08_atlas_object.ipynb
+analyses/03_annotation/09_atlas_check.ipynb
+analyses/03_annotation/20_xenium_pipeline_output.ipynb
+analyses/03_annotation/21_xenium_cell_types.ipynb
+analyses/03_annotation/22_xenium_cell_states.ipynb
+analyses/03_annotation/23_xenium_niches.ipynb
+analyses/03_annotation/24_xenium_object.ipynb
+analyses/03_annotation/25_xenium_check.ipynb
+
+# 04_external_cohorts
+analyses/04_external_cohorts/00_gse207422_counts.ipynb
+analyses/04_external_cohorts/01_gse207422_label_transfer.ipynb
+analyses/04_external_cohorts/02_gse207422_tables.ipynb
+analyses/04_external_cohorts/03_gse207422_check.ipynb
+
+# 05_he_whole_slide
+analyses/05_he_whole_slide/00_example_slide.ipynb
+analyses/05_he_whole_slide/01_tissue_and_tiles.ipynb
+analyses/05_he_whole_slide/02_histoplus.ipynb
+analyses/05_he_whole_slide/03_tumor_bed.ipynb
+analyses/05_he_whole_slide/04_slide_readouts.ipynb
+
+# 10_treatment_effect
+analyses/10_treatment_effect/01_composition_sccoda.ipynb
+analyses/10_treatment_effect/02_epithelial_states.ipynb
+analyses/10_treatment_effect/03_malignant_hypoxia.ipynb
+analyses/10_treatment_effect/04_macrophages.ipynb
+analyses/10_treatment_effect/05_endothelial_states.ipynb
+analyses/10_treatment_effect/31_copy_number.ipynb
+analyses/10_treatment_effect/30_epithelial_markers_and_copy_number.ipynb
+analyses/10_treatment_effect/32_malignant_cells_without_integration.ipynb
+analyses/10_treatment_effect/33_malignant_de.ipynb
+analyses/10_treatment_effect/36_hu_cohort_malignant.ipynb
+analyses/10_treatment_effect/37_metabolic_tasks.ipynb
+analyses/10_treatment_effect/40_paired_biopsies.ipynb
+analyses/10_treatment_effect/41_hu_cohort_composition.ipynb
+analyses/10_treatment_effect/42_milo_treatment.ipynb
+analyses/10_treatment_effect/44_xenium_example_sections.ipynb
+analyses/10_treatment_effect/50_tumor_vs_lung_composition.ipynb
+analyses/10_treatment_effect/51_hu_cohort_endothelium_and_myeloid.ipynb
+analyses/10_treatment_effect/52_vascular_gene_score.ipynb
+analyses/10_treatment_effect/53_spp1_tam_angiogenic_ec.ipynb
+analyses/10_treatment_effect/55_angiogenic_ec_neighbors.ipynb
+analyses/10_treatment_effect/57_endothelium_epithelium_field.ipynb
+analyses/10_treatment_effect/58_macrophage_cd8_distance.ipynb
+analyses/10_treatment_effect/60_vegfa_by_cell_state.ipynb
+
+# 20_response
+analyses/20_response/01_composition_sccoda.ipynb
+analyses/20_response/10_tcell_composition.ipynb
+analyses/20_response/11_tcell_substates.ipynb
+analyses/20_response/12_tcell_differential_expression.ipynb
+analyses/20_response/13_tcell_pathways.ipynb
+analyses/20_response/15_cell_states_vs_residual_tumor.ipynb
+analyses/20_response/20_bplasma_differential_expression.ipynb
+analyses/20_response/21_bplasma_gene_sets.ipynb
+analyses/20_response/22_bplasma_composition.ipynb
+analyses/20_response/23_isotype.ipynb
+analyses/20_response/26_interferon_per_patient.ipynb
+
+# 30_spatial_niches
+analyses/30_spatial_niches/01_cell_table.ipynb
+analyses/30_spatial_niches/02_lymphoid_aggregates.ipynb
+analyses/30_spatial_niches/03_niche_composition.ipynb
+analyses/30_spatial_niches/04_niche_pathways.ipynb
+analyses/30_spatial_niches/05_neutrophils_by_niche.ipynb
+analyses/30_spatial_niches/06_vessel_distance.ipynb
+analyses/30_spatial_niches/20_nichecompass.ipynb
+
+# 10_treatment_effect, after 30_spatial_niches (reads its results)
+analyses/10_treatment_effect/34_antigen_processing_near_cd8.ipynb
+analyses/10_treatment_effect/35_xenium_field_antigen_processing.ipynb
+analyses/10_treatment_effect/45_tumor_vegfa_vessel_distance.ipynb
+analyses/10_treatment_effect/56_proximity_permutation.ipynb
+
+# 20_response, after 30_spatial_niches (reads its results)
+analyses/20_response/27_progenitor_triads.ipynb
+analyses/20_response/28_plasma_cells_in_situ.ipynb
+
+# 40_neutrophil_states
+analyses/40_neutrophil_states/01_state_identity.ipynb
+analyses/40_neutrophil_states/02_state_composition.ipynb
+analyses/40_neutrophil_states/03_differential_expression.ipynb
+analyses/40_neutrophil_states/04_pathways.ipynb
+analyses/40_neutrophil_states/05_rna_velocity.ipynb
+analyses/40_neutrophil_states/06_pseudotime.ipynb
+analyses/40_neutrophil_states/20_augur.ipynb
+analyses/40_neutrophil_states/21_milo_response.ipynb
+analyses/40_neutrophil_states/22_cycling.ipynb
+analyses/40_neutrophil_states/23_composition_by_tissue.ipynb
+analyses/40_neutrophil_states/24_tan_burden_controls.ipynb
+analyses/40_neutrophil_states/25_paired_biopsies.ipynb
+analyses/40_neutrophil_states/27_ligand_receptor.ipynb
+analyses/40_neutrophil_states/28_velocity_field_by_group.ipynb
+
+# 50_neutrophil_pdl1_ifng
+analyses/50_neutrophil_pdl1_ifng/01_cd274_ifng_by_cell_state.ipynb
+analyses/50_neutrophil_pdl1_ifng/02_cd274_sources.ipynb
+analyses/50_neutrophil_pdl1_ifng/03_neutrophil_checkpoints.ipynb
+analyses/50_neutrophil_pdl1_ifng/04_ifng_dose.ipynb
+analyses/50_neutrophil_pdl1_ifng/05_external_cohorts.ipynb
+analyses/50_neutrophil_pdl1_ifng/06_progression.ipynb
+analyses/50_neutrophil_pdl1_ifng/20_neutrophil_abundance_and_tan_mhc2.ipynb
+analyses/50_neutrophil_pdl1_ifng/21_cd274_by_compartment.ipynb
+analyses/50_neutrophil_pdl1_ifng/22_interferon_class.ipynb
+analyses/50_neutrophil_pdl1_ifng/23_ifng_by_t_nk_state.ipynb
+analyses/50_neutrophil_pdl1_ifng/24_ifng_dose_robustness.ipynb
+analyses/50_neutrophil_pdl1_ifng/25_external_cohort_sensitivity.ipynb
+analyses/50_neutrophil_pdl1_ifng/26_gmcsf.ipynb
+analyses/50_neutrophil_pdl1_ifng/27_neutrophils_near_t_cells.ipynb
+analyses/50_neutrophil_pdl1_ifng/28_cd274_neutrophils_in_situ.ipynb
+
+# 60_plasma_olink
+analyses/60_plasma_olink/01_sample_overview.ipynb
+analyses/60_plasma_olink/02_protein_change.ipynb
+analyses/60_plasma_olink/03_protein_modules.ipynb
+analyses/60_plasma_olink/05_pathway_activity.ipynb
+analyses/60_plasma_olink/06_module_change_by_response.ipynb
+analyses/60_plasma_olink/07_interferon.ipynb
+analyses/60_plasma_olink/08_sex_differences.ipynb
+
+# 70_stool
+analyses/70_stool/01_alpha_diversity.ipynb
+analyses/70_stool/02_treatment_change.ipynb
+analyses/70_stool/03_response.ipynb
+analyses/70_stool/04_plasma_granulopoiesis.ipynb
+
+# 01_cohort_clinical, after 70_stool (reads its results)
+analyses/01_cohort_clinical/12_sex_response_readouts.ipynb
+
+# 80_flow_if_he
+analyses/80_flow_if_he/01_blood_flow.ipynb
+analyses/80_flow_if_he/02_tissue_flow.ipynb
+analyses/80_flow_if_he/03_immunofluorescence.ipynb
+analyses/80_flow_if_he/04_he_readouts.ipynb
+
+# 20_response, after 80_flow_if_he (reads its results)
+analyses/20_response/16_blood_vs_tumor_cd8.ipynb
+
+# figures
+figures/figure_1/Figure_1.ipynb
+figures/figure_2/Figure_2.ipynb
+figures/figure_3/Figure_3.ipynb
+figures/figure_4/Figure_4.ipynb
+figures/figure_5/Figure_5.ipynb
+figures/figure_6/Figure_6.ipynb
+
+# figures/supplement
+figures/supplement/annotation.ipynb
+figures/supplement/cohort_clinical.ipynb
+figures/supplement/epithelium.ipynb
+figures/supplement/histology.ipynb
+figures/supplement/neutrophil_states.ipynb
+figures/supplement/niches.ipynb
+figures/supplement/pdl1_interferon.ipynb
+figures/supplement/pdl1_interferon_in_situ.ipynb
+figures/supplement/plasma.ipynb
+figures/supplement/response.ipynb
+figures/supplement/sex_and_samples.ipynb
+figures/supplement/stool.ipynb
+figures/supplement/treatment_composition.ipynb
+figures/supplement/vessels_and_macrophages.ipynb
+figures/supplement/build_pages.ipynb

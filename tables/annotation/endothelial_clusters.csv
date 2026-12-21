@@ -1,0 +1,11 @@
+cluster,label,markers,next
+0,Endothelial cells lymphatic,PROX1 LYVE1,
+1,Endothelial cells venous,ACKR1,
+2,Mixed,,mixed endothelial cells
+3,Endothelial cells arterial,SEMA3G HEY1 GJA5,
+4,Endothelial cells tip,APLN ANGPT2 SPARC,
+5,Endothelial cells capillary,RGCC,
+6,Endothelial cells tip,APLN ANGPT2 SPARC,
+7,Endothelial cells lymphatic,PROX1 LYVE1,
+8,Macrophage alveolar,,
+9,Endothelial cells venous,ACKR1,

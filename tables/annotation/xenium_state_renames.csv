@@ -1,0 +1,4 @@
+from_label,label,cell_type_coarse,description
+Neutrophils low,Neutrophils,,low-count neutrophil clusters counted with the neutrophils
+Ciliated,Epithelial,,ciliated airway cells counted with the epithelial cells
+DC_cDC3,Epithelial_SPIB,Epithelial,"epithelium with the microfold-cell program (SPIB, CCL20, SOX8), not dendritic cells"

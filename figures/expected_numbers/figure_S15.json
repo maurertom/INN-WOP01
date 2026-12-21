@@ -1,0 +1,65 @@
+{
+ "A": {
+  "panel_id": "response/triad_example_field",
+  "section_id": "NSCLC_P24_C",
+  "patient": "NSCLC_P24",
+  "field_um": 320.0,
+  "cells_in_field": 1333,
+  "triad_dcs_in_field": 13,
+  "mpr_fields_passing_rule": 5
+ },
+ "B": {
+  "panel_id": "response/triad_zoom_transcripts",
+  "field_um": 60.0,
+  "radius_um": 20.0,
+  "transcripts_quality_ge_20": {
+   "LAMP3": 16,
+   "CXCL13": 54,
+   "CD8A": 36,
+   "TCF7": 24,
+   "GZMK": 15
+  }
+ },
+ "C": {
+  "panel_id": "response/triads_by_group",
+  "n": {
+   "not treated": 10,
+   "nonMPR": 14,
+   "MPR": 8
+  },
+  "median_pct": {
+   "not treated": 1.08,
+   "nonMPR": 3.85,
+   "MPR": 12.58
+  },
+  "mann_whitney_p": {
+   "not treated vs nonMPR": 0.03682,
+   "nonMPR vs MPR": 0.00858,
+   "not treated vs MPR": 0.00115
+  },
+  "spearman_with_cd8_share": {
+   "rho": 0.778,
+   "p": 1.6192059012556237e-07,
+   "n": 32
+  }
+ },
+ "D": {
+  "panel_id": "response/cd8_at_triads",
+  "per_gene": {
+   "GZMK": {
+    "n": 18,
+    "median_at_triad": 14.4,
+    "median_other": 8.77,
+    "higher_at_triad": 17,
+    "p": 2.288818359375e-05
+   },
+   "TCF7": {
+    "n": 18,
+    "median_at_triad": 5.52,
+    "median_other": 2.52,
+    "higher_at_triad": 16,
+    "p": 0.0001068115234375
+   }
+  }
+ }
+}

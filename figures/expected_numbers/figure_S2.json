@@ -1,0 +1,401 @@
+{
+ "A": {
+  "panel_id": "cohort_clinical/adverse_events",
+  "n_patients": 33,
+  "n_events": 103,
+  "events_by_grade": {
+   "1": 51,
+   "2": 42,
+   "3": 9,
+   "4": 1,
+   "5": 0
+  },
+  "any_adverse_event": 32,
+  "grade_ge3_patients": 8,
+  "grade4_event": [
+   "Neutropenia"
+  ],
+  "serious": 8,
+  "discontinuation": 17,
+  "lenvatinib_dose_reduction": 15,
+  "pct_of_patients": {
+   "any": 97.0,
+   "grade_ge3": 24.2,
+   "serious": 24.2,
+   "discontinuation": 51.5,
+   "dose_reduction": 45.5
+  },
+  "per_event": {
+   "Hypertension": {
+    "n": 26,
+    "pct": 78.8,
+    "grade_1_2": 24,
+    "grade_3_4": 2
+   },
+   "Arthritis": {
+    "n": 12,
+    "pct": 36.4,
+    "grade_1_2": 11,
+    "grade_3_4": 1
+   },
+   "Hoarseness": {
+    "n": 7,
+    "pct": 21.2,
+    "grade_1_2": 7,
+    "grade_3_4": 0
+   },
+   "Proteinuria": {
+    "n": 6,
+    "pct": 18.2,
+    "grade_1_2": 6,
+    "grade_3_4": 0
+   },
+   "Nausea": {
+    "n": 6,
+    "pct": 18.2,
+    "grade_1_2": 6,
+    "grade_3_4": 0
+   },
+   "Diarrhea": {
+    "n": 6,
+    "pct": 18.2,
+    "grade_1_2": 6,
+    "grade_3_4": 0
+   },
+   "Stomatitis": {
+    "n": 5,
+    "pct": 15.2,
+    "grade_1_2": 5,
+    "grade_3_4": 0
+   },
+   "Myalgia": {
+    "n": 4,
+    "pct": 12.1,
+    "grade_1_2": 4,
+    "grade_3_4": 0
+   },
+   "Headache": {
+    "n": 4,
+    "pct": 12.1,
+    "grade_1_2": 4,
+    "grade_3_4": 0
+   },
+   "Vertigo": {
+    "n": 4,
+    "pct": 12.1,
+    "grade_1_2": 4,
+    "grade_3_4": 0
+   },
+   "Hypothyroidism": {
+    "n": 3,
+    "pct": 9.1,
+    "grade_1_2": 3,
+    "grade_3_4": 0
+   },
+   "Erythroderma": {
+    "n": 3,
+    "pct": 9.1,
+    "grade_1_2": 2,
+    "grade_3_4": 1
+   },
+   "Hemoptysis": {
+    "n": 2,
+    "pct": 6.1,
+    "grade_1_2": 2,
+    "grade_3_4": 0
+   },
+   "Hyperglycemia": {
+    "n": 2,
+    "pct": 6.1,
+    "grade_1_2": 1,
+    "grade_3_4": 1
+   },
+   "Acute kidney injury": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 1,
+    "grade_3_4": 0
+   },
+   "Atrial fibrillation": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 0,
+    "grade_3_4": 1
+   },
+   "Allergic reaction": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 1,
+    "grade_3_4": 0
+   },
+   "Alopecia": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 1,
+    "grade_3_4": 0
+   },
+   "Thrombocytopenia": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 1,
+    "grade_3_4": 0
+   },
+   "Infection of unknown focus": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 0,
+    "grade_3_4": 1
+   },
+   "Neutropenia": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 0,
+    "grade_3_4": 1
+   },
+   "Hyperthyroidism": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 1,
+    "grade_3_4": 0
+   },
+   "Bloating": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 1,
+    "grade_3_4": 0
+   },
+   "Constipation": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 1,
+    "grade_3_4": 0
+   },
+   "Pneumonitis": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 1,
+    "grade_3_4": 0
+   },
+   "Myocardial ischemia": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 0,
+    "grade_3_4": 1
+   },
+   "Adrenal insufficiency": {
+    "n": 1,
+    "pct": 3.0,
+    "grade_1_2": 0,
+    "grade_3_4": 1
+   }
+  },
+  "resected": 32,
+  "deaths_within_90_days_of_surgery": 0,
+  "earliest_death_days_after_surgery": 397
+ },
+ "B": {
+  "panel_id": "cohort_clinical/dose_modification_by_response",
+  "n": 31,
+  "n_per_group": {
+   "nonMPR": 21,
+   "MPR": 10
+  },
+  "flags": {
+   "ae_dose_reduction_lenvatinib": {
+    "name": "Lenvatinib dose reduction",
+    "yes": {
+     "nonMPR": 13,
+     "MPR": 2
+    },
+    "no": {
+     "nonMPR": 8,
+     "MPR": 8
+    },
+    "n": {
+     "nonMPR": 21,
+     "MPR": 10
+    },
+    "table": [
+     [
+      13,
+      8
+     ],
+     [
+      2,
+      8
+     ]
+    ],
+    "odds_ratio_nonMPR_vs_MPR": 6.5,
+    "p": 0.05380213119246828,
+    "printed": "p = 0.054"
+   },
+   "ae_discontinuation": {
+    "name": "Discontinuation for toxicity",
+    "yes": {
+     "nonMPR": 12,
+     "MPR": 5
+    },
+    "no": {
+     "nonMPR": 9,
+     "MPR": 5
+    },
+    "n": {
+     "nonMPR": 21,
+     "MPR": 10
+    },
+    "table": [
+     [
+      12,
+      9
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "odds_ratio_nonMPR_vs_MPR": 1.333,
+    "p": 1.0,
+    "printed": "p = 1.0"
+   }
+  }
+ },
+ "C": {
+  "panel_id": "cohort_clinical/clinical_course_swimmer",
+  "n": 33,
+  "months_per_day": "1/30.4375",
+  "n_per_category": {
+   "pCR": 1,
+   "MPR": 9,
+   "pPR": 12,
+   "NR": 9,
+   "not evaluable": 2
+  },
+  "surgery": 32,
+  "adjuvant_start_recorded": 21,
+  "adjuvant_therapy_without_start_date": 1,
+  "progression": 5,
+  "death": 3,
+  "ongoing": 30,
+  "follow_up_column": {
+   "median": 27.2,
+   "min": 14.225872689938399,
+   "max": 55.5564681724846,
+   "n": 33
+  },
+  "follow_up_from_dates": {
+   "median": 27.2,
+   "min": 14.23,
+   "max": 55.56
+  },
+  "follow_up_efficacy_set": {
+   "median": 28.6,
+   "min": 14.225872689938399,
+   "max": 55.5564681724846,
+   "n": 31
+  },
+  "diagnosis_to_treatment_days": {
+   "median": 22,
+   "min": 8,
+   "max": 44
+  }
+ },
+ "D": {
+  "panel_id": "cohort_clinical/survival_pfs_os",
+  "n": 31,
+  "n_mpr": 10,
+  "n_non_mpr": 21,
+  "pfs": {
+   "events": 5,
+   "events_mpr": 0,
+   "events_non_mpr": 5,
+   "logrank_chi2": 2.469,
+   "logrank_p": 0.1161,
+   "bh_q_two_endpoints": 0.232,
+   "median": "not reached",
+   "estimates": {
+    "12_months": {
+     "surv": 0.903,
+     "lo": 0.729,
+     "hi": 0.968
+    },
+    "24_months": {
+     "surv": 0.83,
+     "lo": 0.637,
+     "hi": 0.926
+    }
+   },
+   "at_risk": {
+    "times": [
+     0,
+     12,
+     24,
+     36,
+     48
+    ],
+    "MPR": [
+     10,
+     10,
+     7,
+     3,
+     0
+    ],
+    "nonMPR": [
+     21,
+     18,
+     11,
+     5,
+     2
+    ]
+   }
+  },
+  "os": {
+   "events": 2,
+   "events_mpr": 0,
+   "events_non_mpr": 2,
+   "logrank_chi2": 0.95,
+   "logrank_p": 0.3298,
+   "bh_q_two_endpoints": 0.33,
+   "median": "not reached",
+   "estimates": {
+    "12_months": {
+     "surv": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "24_months": {
+     "surv": 0.966,
+     "lo": 0.779,
+     "hi": 0.995
+    }
+   },
+   "at_risk": {
+    "times": [
+     0,
+     12,
+     24,
+     36,
+     48
+    ],
+    "MPR": [
+     10,
+     10,
+     7,
+     3,
+     0
+    ],
+    "nonMPR": [
+     21,
+     21,
+     13,
+     5,
+     2
+    ]
+   }
+  },
+  "events_all_33": {
+   "pfs": 6,
+   "deaths": 3
+  },
+  "reverse_km_median_follow_up_months": 28.878850102669404
+ }
+}

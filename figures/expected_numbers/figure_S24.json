@@ -1,0 +1,273 @@
+{
+ "A": {
+  "panel_id": "neutrophil_states/state_composition_tumor_vs_lung",
+  "min_neutrophils_per_sample": 20,
+  "n_samples": {
+   "Tumor": {
+    "Treatment-naive": 16,
+    "non-MPR": 18,
+    "MPR": 9
+   },
+   "Adjacent lung": {
+    "Treatment-naive": 17,
+    "non-MPR": 21,
+    "MPR": 9
+   }
+  },
+  "n_cells_pooled": {
+   "Tumor": {
+    "Treatment-naive": 10650,
+    "non-MPR": 14849,
+    "MPR": 4764
+   },
+   "Adjacent lung": {
+    "Treatment-naive": 8303,
+    "non-MPR": 32892,
+    "MPR": 12151
+   }
+  },
+  "pooled_pct": {
+   "Tumor": {
+    "Treatment-naive": {
+     "Neutrophil Progenitors": 0.1,
+     "NAN Classical": 4.2,
+     "NAN Mature": 18.9,
+     "NAN Interferon": 7.1,
+     "TAN Interferon": 5.8,
+     "TAN MHC-II": 8.2,
+     "TAN Angiogenic": 55.7
+    },
+    "non-MPR": {
+     "Neutrophil Progenitors": 0.5,
+     "NAN Classical": 9.6,
+     "NAN Mature": 29.0,
+     "NAN Interferon": 11.8,
+     "TAN Interferon": 1.5,
+     "TAN MHC-II": 22.5,
+     "TAN Angiogenic": 25.2
+    },
+    "MPR": {
+     "Neutrophil Progenitors": 0.8,
+     "NAN Classical": 25.6,
+     "NAN Mature": 36.7,
+     "NAN Interferon": 8.5,
+     "TAN Interferon": 0.1,
+     "TAN MHC-II": 5.7,
+     "TAN Angiogenic": 22.5
+    }
+   },
+   "Adjacent lung": {
+    "Treatment-naive": {
+     "Neutrophil Progenitors": 0.5,
+     "NAN Classical": 14.7,
+     "NAN Mature": 55.9,
+     "NAN Interferon": 22.8,
+     "TAN Interferon": 0.3,
+     "TAN MHC-II": 1.3,
+     "TAN Angiogenic": 4.5
+    },
+    "non-MPR": {
+     "Neutrophil Progenitors": 0.4,
+     "NAN Classical": 25.1,
+     "NAN Mature": 51.1,
+     "NAN Interferon": 20.1,
+     "TAN Interferon": 0.1,
+     "TAN MHC-II": 1.4,
+     "TAN Angiogenic": 1.6
+    },
+    "MPR": {
+     "Neutrophil Progenitors": 0.7,
+     "NAN Classical": 29.0,
+     "NAN Mature": 54.2,
+     "NAN Interferon": 15.0,
+     "TAN Interferon": 0.0,
+     "TAN MHC-II": 0.7,
+     "TAN Angiogenic": 0.4
+    }
+   }
+  },
+  "mean_of_per_sample_fractions_pct": {
+   "Tumor": {
+    "Treatment-naive": {
+     "Neutrophil Progenitors": 0.2,
+     "NAN Classical": 6.8,
+     "NAN Mature": 33.2,
+     "NAN Interferon": 15.4,
+     "TAN Interferon": 3.2,
+     "TAN MHC-II": 11.6,
+     "TAN Angiogenic": 29.5
+    },
+    "non-MPR": {
+     "Neutrophil Progenitors": 0.6,
+     "NAN Classical": 12.4,
+     "NAN Mature": 33.4,
+     "NAN Interferon": 13.8,
+     "TAN Interferon": 1.8,
+     "TAN MHC-II": 20.9,
+     "TAN Angiogenic": 17.2
+    },
+    "MPR": {
+     "Neutrophil Progenitors": 0.7,
+     "NAN Classical": 22.5,
+     "NAN Mature": 45.4,
+     "NAN Interferon": 11.6,
+     "TAN Interferon": 0.4,
+     "TAN MHC-II": 7.6,
+     "TAN Angiogenic": 11.8
+    }
+   },
+   "Adjacent lung": {
+    "Treatment-naive": {
+     "Neutrophil Progenitors": 1.1,
+     "NAN Classical": 13.4,
+     "NAN Mature": 52.7,
+     "NAN Interferon": 24.0,
+     "TAN Interferon": 0.4,
+     "TAN MHC-II": 1.7,
+     "TAN Angiogenic": 6.7
+    },
+    "non-MPR": {
+     "Neutrophil Progenitors": 0.5,
+     "NAN Classical": 24.3,
+     "NAN Mature": 50.5,
+     "NAN Interferon": 20.2,
+     "TAN Interferon": 0.1,
+     "TAN MHC-II": 1.9,
+     "TAN Angiogenic": 2.5
+    },
+    "MPR": {
+     "Neutrophil Progenitors": 0.4,
+     "NAN Classical": 28.0,
+     "NAN Mature": 53.8,
+     "NAN Interferon": 16.3,
+     "TAN Interferon": 0.1,
+     "TAN MHC-II": 0.8,
+     "TAN Angiogenic": 0.5
+    }
+   }
+  },
+  "median_of_per_sample_fractions_pct_TAN_Angiogenic_tumor": {
+   "Treatment-naive": 13.87,
+   "non-MPR": 13.81,
+   "MPR": 0.74
+  },
+  "share_of_MPR_TAN_Angiogenic_cells_in_one_patient_pct": 79.7
+ },
+ "B": {
+  "panel_id": "flow_if_he/adjacent_lung_flow_neutrophils",
+  "n_patients": {
+   "naive": 12,
+   "INNWOP": 29
+  },
+  "p": 0.0605,
+  "median_pct": {
+   "naive": 15.56,
+   "INNWOP": 20.99
+  }
+ },
+ "C": {
+  "panel_id": "plasma_olink/gcsf_change_by_response",
+  "n": {
+   "nonMPR": 21,
+   "MPR": 9
+  },
+  "per_protein": {
+   "CSF3": {
+    "nonMPR": {
+     "n": 21,
+     "median": 0.19,
+     "up": 16,
+     "p_signed_rank": 0.004284858703613281
+    },
+    "MPR": {
+     "n": 9,
+     "median": 0.36,
+     "up": 7,
+     "p_signed_rank": 0.01953125
+    },
+    "p_between": 0.6186115492321198
+   },
+   "CEBPB": {
+    "nonMPR": {
+     "n": 21,
+     "median": 0.431,
+     "up": 20,
+     "p_signed_rank": 0.00019741058349609375
+    },
+    "MPR": {
+     "n": 9,
+     "median": 0.173,
+     "up": 6,
+     "p_signed_rank": 0.5703125
+    },
+    "p_between": 0.002087958386631315
+   },
+   "PADI4": {
+    "nonMPR": {
+     "n": 21,
+     "median": 0.482,
+     "up": 20,
+     "p_signed_rank": 0.00013065338134765625
+    },
+    "MPR": {
+     "n": 9,
+     "median": 0.32,
+     "up": 6,
+     "p_signed_rank": 0.1640625
+    },
+    "p_between": 0.5263497661500318
+   }
+  },
+  "q_between_BH_3_proteins": {
+   "CSF3": 0.619,
+   "CEBPB": 0.006,
+   "PADI4": 0.619
+  }
+ },
+ "D": {
+  "panel_id": "neutrophil_states/velocity_field_by_group",
+  "cells": {
+   "Treatment-naive": 10653,
+   "non-MPR": 13734,
+   "MPR": 4764
+  }
+ },
+ "E": {
+  "panel_id": "neutrophil_states/pseudotime_per_patient",
+  "n": {
+   "Treatment-naive": 16,
+   "non-MPR": 16,
+   "MPR": 9
+  },
+  "min_cells_per_sample": 20,
+  "median": {
+   "median_dpt": {
+    "Treatment-naive": 0.403,
+    "non-MPR": 0.379,
+    "MPR": 0.285
+   },
+   "pct_tan_side": {
+    "Treatment-naive": 37.384,
+    "non-MPR": 42.485,
+    "MPR": 4.781
+   }
+  },
+  "kruskal_wallis_p": {
+   "median_dpt": 0.0396,
+   "pct_tan_side": 0.0355
+  },
+  "p_mann_whitney": {
+   "median_dpt": {
+    "Treatment-naive vs non-MPR": 0.534,
+    "non-MPR vs MPR": 0.0293,
+    "Treatment-naive vs MPR": 0.0253
+   },
+   "pct_tan_side": {
+    "Treatment-naive vs non-MPR": 0.985,
+    "non-MPR vs MPR": 0.0253,
+    "Treatment-naive vs MPR": 0.0188
+   }
+  },
+  "nan_tan_boundary_on_the_dpt_axis": 0.4455
+ }
+}

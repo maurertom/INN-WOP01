@@ -1,0 +1,27 @@
+input:  "/path/to/data/INNWOP/h5ad_unfiltered/filtered_qc/samplesheet_filtered.csv"
+outdir: "/path/to/data/results_gpu_scrublet"
+
+# Bug fix
+scimilarity_model: "dummy_model.tar.gz"
+
+# Preprocessing
+ambient_removal: decontx
+doublet_detection: scrublet   # Uses GPU!
+min_genes: 200
+min_counts_cell: 500
+max_mito_percentage: 25
+
+# Integration (Atlas Quality)
+integration_methods: scvi # Uses GPU!
+integration_hvgs:    5000
+scvi_n_latent:   30
+scvi_n_hidden:   128
+
+clustering_resolutions: "0.2,0.5,1.0,2.0"
+celltypist_model: "Human_Lung_Atlas"
+
+skip_rankgenesgroups: false
+prep_cellxgene:       true
+skip_liana:           true
+memory_scale: 2
+

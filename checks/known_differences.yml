@@ -1,0 +1,3 @@
+# Differences listed by check_numbers.py without failing; `key` is a shell glob on the printed key.
+#   - {figure: <2 or S8>, panel: <letter>, key: <pattern>, reason: <text>}
+known_differences: []

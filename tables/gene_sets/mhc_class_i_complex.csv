@@ -1,0 +1,11 @@
+set,label,gene
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,B2M
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,HFE
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,HLA-A
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,HLA-B
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,HLA-C
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,HLA-E
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,HLA-F
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,HLA-G
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,HLA-H
+GOCC_MHC_CLASS_I_PROTEIN_COMPLEX,MHC class I protein complex,MR1

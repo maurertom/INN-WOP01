@@ -1,0 +1,13 @@
+cluster,label,markers,description
+0,Macrophage_unknown,CD3E CD8A,not a macrophage
+1,Macrophages_CXCL9,CXCL9,lipid-associated / interferon-responsive
+2,Macrophages,,iron-recycling / perivascular
+3,Mono_Classical_S100A8,S100A8,classical monocytes
+4,Epithelial,,
+5,Macrophages_Resident_MARCO,MARCO,tissue-resident / alveolar-like
+6,Macrophages_TAM_SPP1,SPP1,tumor-associated / pro-angiogenic
+7,Macrophage_unknown,CCL5 SPOCK2,not a macrophage
+8,LowQC_Empty,,
+9,DC_Mature_LAMP3,LAMP3,mature dendritic cells
+10,DC_cDC1_CLEC9A,CLEC9A,cDC1
+11,DC_cDC3,,cDC3

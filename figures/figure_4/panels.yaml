@@ -1,0 +1,53 @@
+figure: 4
+title: A multicellular TAN niche characterizes Pembro/Lenva non-MPR
+page: {width_mm: 174.0, height_mm: 245.0}
+
+panels:
+  A:
+    box: [0.0, 0.0, 84.0, 45.8]
+    title: Xenium sections by cell type
+    stem: xenium_sections_cell_type
+  B:
+    box: [87.0, 0.0, 87.0, 45.8]
+    title: Neutrophil-rich region and tertiary lymphoid structure
+    stem: neutrophil_region_and_lymphoid_structure
+  C:
+    box: [0.0, 46.9, 84.0, 45.8]
+    title: CellCharter niches
+    stem: xenium_sections_niche
+  D:
+    box: [87.0, 46.9, 87.0, 45.8]
+    title: Neutrophil niches on CD66b immunofluorescence
+    stem: cd66b_niches_immunofluorescence
+  E:
+    box: [0.0, 93.8, 66.0, 49.5]
+    title: Cell types per niche
+    stem: niche_cell_type_composition
+  F:
+    box: [69.0, 93.8, 105.0, 49.5]
+    title: Cell state enrichment per niche
+    stem: niche_cell_state_enrichment
+  G:
+    box: [0.0, 144.4, 66.0, 49.0]
+    title: Niche composition by group
+    stem: niche_distribution_by_group
+  H:
+    box: [69.0, 144.4, 105.0, 49.0]
+    title: Pathway activity per niche
+    stem: niche_pathway_activity
+  I:
+    box: [0.0, 194.5, 69.0, 44.9]
+    title: Neutrophil marker genes per niche
+    stem: neutrophil_markers_by_niche
+  J:
+    box: [72.0, 194.5, 33.0, 43.2]
+    title: NAN→TAN axis
+    stem: nan_tan_axis_by_niche
+  K:
+    box: [108.0, 194.5, 29.6, 43.2]
+    title: Vessel distance
+    stem: nan_tan_axis_vs_vessel_distance
+  L:
+    box: [140.6, 194.5, 33.4, 44.9]
+    title: Neutrophils by niche
+    stem: neutrophils_by_niche_and_group

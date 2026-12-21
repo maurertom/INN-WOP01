@@ -1,0 +1,442 @@
+{
+ "A": {
+  "panel_id": "plasma_olink/plasma_proteins_over_time",
+  "proteins": [
+   "IFNG",
+   "CXCL9",
+   "CXCL10",
+   "RET",
+   "VEGFA",
+   "PGF"
+  ],
+  "n_per_timepoint": {
+   "T1_Baseline": 30,
+   "T3_Post_Neoadjuvant": 31,
+   "T5_Adjuvant": 14
+  },
+  "n_paired_T1_T3": 30,
+  "stars": "unadjusted p",
+  "proteins_q05_of_1034": 218,
+  "not_passing_q05": [
+   "RET"
+  ],
+  "q_max_of_the_others": 0.02364020377985741,
+  "per_protein": {
+   "IFNG": {
+    "median_change": 0.46,
+    "patients_higher": 26,
+    "p": 0.0001528710126876831,
+    "q_1034": 0.0025494939857913603,
+    "star": "***"
+   },
+   "CXCL9": {
+    "median_change": 1.207,
+    "patients_higher": 29,
+    "p": 2.7623027563095093e-06,
+    "q_1034": 0.00025965645909309387,
+    "star": "***"
+   },
+   "CXCL10": {
+    "median_change": 1.172,
+    "patients_higher": 29,
+    "p": 1.6838312149047852e-06,
+    "q_1034": 0.00021763518452644348,
+    "star": "***"
+   },
+   "RET": {
+    "median_change": -0.235,
+    "patients_higher": 10,
+    "p": 0.044907208532094955,
+    "q_1034": 0.14882709494290441,
+    "star": "*"
+   },
+   "VEGFA": {
+    "median_change": 0.647,
+    "patients_higher": 20,
+    "p": 0.003475155681371689,
+    "q_1034": 0.02364020377985741,
+    "star": "**"
+   },
+   "PGF": {
+    "median_change": 0.774,
+    "patients_higher": 27,
+    "p": 1.597777009010315e-05,
+    "q_1034": 0.000516281696036458,
+    "star": "***"
+   }
+  }
+ },
+ "B": {
+  "panel_id": "plasma_olink/protein_change_per_module",
+  "n_proteins": 694,
+  "n_paired_T1_T3": 30,
+  "family": "Benjamini-Hochberg across 1,034 proteins",
+  "per_module": {
+   "Intracellular (handling)": {
+    "n": 317,
+    "up_q05": 8,
+    "down_q05": 0
+   },
+   "T/NK-IFNγ": {
+    "n": 65,
+    "up_q05": 54,
+    "down_q05": 0
+   },
+   "IL-cytokine": {
+    "n": 53,
+    "up_q05": 4,
+    "down_q05": 1
+   },
+   "Granulocyte": {
+    "n": 48,
+    "up_q05": 24,
+    "down_q05": 0
+   },
+   "Stress-DR": {
+    "n": 45,
+    "up_q05": 15,
+    "down_q05": 0
+   },
+   "VEGFR2–RET": {
+    "n": 31,
+    "up_q05": 0,
+    "down_q05": 12
+   },
+   "Sex-linked": {
+    "n": 30,
+    "up_q05": 0,
+    "down_q05": 2
+   },
+   "Neuronal": {
+    "n": 22,
+    "up_q05": 0,
+    "down_q05": 0
+   },
+   "Hepatic": {
+    "n": 19,
+    "up_q05": 5,
+    "down_q05": 0
+   },
+   "Lymphocyte": {
+    "n": 15,
+    "up_q05": 13,
+    "down_q05": 0
+   },
+   "BMP-ERBB4": {
+    "n": 13,
+    "up_q05": 2,
+    "down_q05": 0
+   },
+   "Neutrophil-granule": {
+    "n": 13,
+    "up_q05": 3,
+    "down_q05": 0
+   },
+   "LY96-FCRL": {
+    "n": 13,
+    "up_q05": 7,
+    "down_q05": 0
+   },
+   "Integrin-ECM": {
+    "n": 10,
+    "up_q05": 0,
+    "down_q05": 3
+   }
+  },
+  "beyond_axis_drawn_at_its_end": {
+   "PDCD1": 2.92
+  }
+ },
+ "C": {
+  "panel_id": "plasma_olink/plasma_module_map_and_change",
+  "n_proteins": 694,
+  "n_modules": 14,
+  "n_samples": 75,
+  "n_paired_T1_T3": 30,
+  "module_sizes": {
+   "Intracellular (handling)": 317,
+   "T/NK-IFNγ": 65,
+   "IL-cytokine": 53,
+   "Granulocyte": 48,
+   "Stress-DR": 45,
+   "VEGFR2–RET": 31,
+   "Sex-linked": 30,
+   "Neuronal": 22,
+   "Hepatic": 19,
+   "Lymphocyte": 15,
+   "BMP-ERBB4": 13,
+   "Neutrophil-granule": 13,
+   "LY96-FCRL": 13,
+   "Integrin-ECM": 10
+  },
+  "color_limits": [
+   -0.8,
+   0.8
+  ],
+  "family": "Benjamini-Hochberg across 14 modules",
+  "modules_q05": [
+   "T/NK-IFNγ",
+   "Granulocyte",
+   "Stress-DR",
+   "VEGFR2–RET",
+   "Sex-linked",
+   "Lymphocyte",
+   "LY96-FCRL",
+   "Integrin-ECM"
+  ],
+  "per_module": {
+   "Intracellular (handling)": {
+    "median_change": -0.026,
+    "patients_higher": 15,
+    "p": 0.5978077705949545,
+    "q": 0.697442399027447
+   },
+   "T/NK-IFNγ": {
+    "median_change": 0.813,
+    "patients_higher": 27,
+    "p": 1.30385160446167e-07,
+    "q": 1.8253922462463379e-06
+   },
+   "IL-cytokine": {
+    "median_change": -0.279,
+    "patients_higher": 10,
+    "p": 0.308520769700408,
+    "q": 0.39266279780051927
+   },
+   "Granulocyte": {
+    "median_change": 0.672,
+    "patients_higher": 22,
+    "p": 0.0007296018302440643,
+    "q": 0.00204288512468338
+   },
+   "Stress-DR": {
+    "median_change": 0.631,
+    "patients_higher": 19,
+    "p": 0.006639536470174789,
+    "q": 0.011619188822805882
+   },
+   "VEGFR2–RET": {
+    "median_change": -0.838,
+    "patients_higher": 6,
+    "p": 0.0003449581563472748,
+    "q": 0.0016098047296206157
+   },
+   "Sex-linked": {
+    "median_change": -0.405,
+    "patients_higher": 6,
+    "p": 0.0021877754479646683,
+    "q": 0.0051048093785842266
+   },
+   "Neuronal": {
+    "median_change": 0.047,
+    "patients_higher": 15,
+    "p": 0.9676735773682594,
+    "q": 0.9676735773682594
+   },
+   "Hepatic": {
+    "median_change": 0.343,
+    "patients_higher": 20,
+    "p": 0.08793856762349606,
+    "q": 0.13679332741432718
+   },
+   "Lymphocyte": {
+    "median_change": 0.764,
+    "patients_higher": 25,
+    "p": 6.917864084243774e-06,
+    "q": 4.842504858970642e-05
+   },
+   "BMP-ERBB4": {
+    "median_change": 0.027,
+    "patients_higher": 16,
+    "p": 0.7765688337385654,
+    "q": 0.8363048978723012
+   },
+   "Neutrophil-granule": {
+    "median_change": 0.18,
+    "patients_higher": 20,
+    "p": 0.11907656863331795,
+    "q": 0.1667071960866451
+   },
+   "LY96-FCRL": {
+    "median_change": 0.238,
+    "patients_higher": 23,
+    "p": 0.0006665531545877457,
+    "q": 0.00204288512468338
+   },
+   "Integrin-ECM": {
+    "median_change": -0.713,
+    "patients_higher": 8,
+    "p": 0.002560090273618698,
+    "q": 0.005120180547237396
+   }
+  }
+ },
+ "D": {
+  "panel_id": "plasma_olink/pathway_activity",
+  "n_patients": 30,
+  "sets_q_below_0_05_of_258": 52,
+  "rows": {
+   "Chemokine receptor binding": {
+    "resource": "Reactome",
+    "median_paired_change": 1.64,
+    "patients_higher": 27,
+    "p": 1.6838312149047852e-06,
+    "q_258": 8.688569068908692e-05
+   },
+   "NF-κB": {
+    "resource": "PROGENy",
+    "median_paired_change": 1.46,
+    "patients_higher": 28,
+    "p": 4.421919584274292e-06,
+    "q_258": 0.00014260690659284592
+   },
+   "Allograft rejection": {
+    "resource": "Hallmark",
+    "median_paired_change": 1.302,
+    "patients_higher": 25,
+    "p": 9.90256667137146e-05,
+    "q_258": 0.001344664316428335
+   },
+   "IFN-γ response": {
+    "resource": "Hallmark",
+    "median_paired_change": 1.277,
+    "patients_higher": 26,
+    "p": 9.220093488693237e-06,
+    "q_258": 0.0002643093466758728
+   },
+   "Inflammatory response": {
+    "resource": "Hallmark",
+    "median_paired_change": 1.273,
+    "patients_higher": 25,
+    "p": 7.910653948783875e-05,
+    "q_258": 0.0011338603993256886
+   },
+   "IL-10 signaling": {
+    "resource": "Reactome",
+    "median_paired_change": 1.134,
+    "patients_higher": 27,
+    "p": 1.1920928955078125e-06,
+    "q_258": 8.688569068908692e-05
+   },
+   "TNF-α": {
+    "resource": "PROGENy",
+    "median_paired_change": 0.985,
+    "patients_higher": 26,
+    "p": 1.597777009010315e-05,
+    "q_258": 0.00037475133484060115
+   },
+   "IL-12 family signaling": {
+    "resource": "Reactome",
+    "median_paired_change": 0.967,
+    "patients_higher": 27,
+    "p": 1.6838312149047852e-06,
+    "q_258": 8.688569068908692e-05
+   },
+   "JAK-STAT": {
+    "resource": "PROGENy",
+    "median_paired_change": 0.938,
+    "patients_higher": 24,
+    "p": 0.00016989745199680328,
+    "q_258": 0.0021916771307587623
+   },
+   "IL-6/JAK/STAT3 signaling": {
+    "resource": "Hallmark",
+    "median_paired_change": 0.802,
+    "patients_higher": 26,
+    "p": 2.7623027563095093e-06,
+    "q_258": 0.0001187790185213089
+   },
+   "RET signaling": {
+    "resource": "Reactome",
+    "median_paired_change": -0.314,
+    "patients_higher": 6,
+    "p": 0.0005054883658885956,
+    "q_258": 0.00449710339307785
+   },
+   "TGF-β": {
+    "resource": "PROGENy",
+    "median_paired_change": -0.36,
+    "patients_higher": 7,
+    "p": 0.0011314544826745987,
+    "q_258": 0.008845916864546862
+   },
+   "FGFR1 signaling": {
+    "resource": "Reactome",
+    "median_paired_change": -0.38,
+    "patients_higher": 11,
+    "p": 0.0018640067428350449,
+    "q_258": 0.013358714990317822
+   },
+   "PI3K/AKT/mTOR signaling": {
+    "resource": "Hallmark",
+    "median_paired_change": -0.42,
+    "patients_higher": 11,
+    "p": 0.008142979815602303,
+    "q_258": 0.042017775848507875
+   },
+   "Phospholipid metabolism": {
+    "resource": "Reactome",
+    "median_paired_change": -0.707,
+    "patients_higher": 6,
+    "p": 0.0004183966666460037,
+    "q_258": 0.003998012592395146
+   }
+  }
+ },
+ "E": {
+  "panel_id": "plasma_olink/modules_vs_routine_blood_values"
+ },
+ "F": {
+  "panel_id": "flow_if_he/blood_leukocyte_composition",
+  "n_patients_paired": 29,
+  "test": "none (descriptive)",
+  "mean_pct": {
+   "T1": {
+    "Neutrophils": 54.74,
+    "Eosinophils": 1.82,
+    "Basophils": 0.76,
+    "Monocytes": 7.36,
+    "Dendritic cells": 0.46,
+    "B cells": 4.45,
+    "NK cells": 4.11,
+    "T cells": 26.26,
+    "Progenitors": 0.03
+   },
+   "T3": {
+    "Neutrophils": 57.95,
+    "Eosinophils": 1.75,
+    "Basophils": 0.72,
+    "Monocytes": 7.39,
+    "Dendritic cells": 0.39,
+    "B cells": 3.08,
+    "NK cells": 4.71,
+    "T cells": 23.98,
+    "Progenitors": 0.04
+   }
+  },
+  "median_pct": {
+   "T1": {
+    "Neutrophils": 54.7,
+    "Eosinophils": 1.21,
+    "Basophils": 0.75,
+    "Monocytes": 8.14,
+    "Dendritic cells": 0.41,
+    "B cells": 3.66,
+    "NK cells": 3.07,
+    "T cells": 27.81,
+    "Progenitors": 0.03
+   },
+   "T3": {
+    "Neutrophils": 57.99,
+    "Eosinophils": 1.42,
+    "Basophils": 0.71,
+    "Monocytes": 7.35,
+    "Dendritic cells": 0.36,
+    "B cells": 2.45,
+    "NK cells": 4.4,
+    "T cells": 24.63,
+    "Progenitors": 0.03
+   }
+  }
+ }
+}

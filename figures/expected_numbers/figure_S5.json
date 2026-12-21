@@ -1,0 +1,178 @@
+{
+ "A": {
+  "panel_id": "atlas_overview/scrna_umap_cell_states",
+  "n_cells": 769055,
+  "n_states": 70,
+  "n_numbered_rows": 66,
+  "state_without_number": [
+   "NAN high MT",
+   "Stressed B cells",
+   "stressed T cells"
+  ],
+  "n_cells_without_number": 17275,
+  "pooled_rows": {
+   "Mast cells": [
+    "Mast cells",
+    "Mast cells APC"
+   ]
+  },
+  "samples": {
+   "CB": 11,
+   "GG": 47,
+   "TU": 44
+  }
+ },
+ "B": {
+  "panel_id": "atlas_overview/scrna_markers_lymphoid",
+  "n_cells": 384700,
+  "cells_per_row": [
+   56621,
+   28860,
+   3865,
+   26954,
+   10513,
+   6889,
+   1606,
+   599,
+   48753,
+   25071,
+   23435,
+   1592,
+   904,
+   2538,
+   1173,
+   37518,
+   58811,
+   947,
+   23787,
+   5134,
+   1030,
+   369,
+   17174,
+   557
+  ],
+  "markers": {
+   "T cell": [
+    "CD3D",
+    "CD3E"
+   ],
+   "CD4": [
+    "CD4"
+   ],
+   "CD4 naive": [
+    "CCR7",
+    "LEF1",
+    "SELL",
+    "TCF7",
+    "S1PR1"
+   ],
+   "CD4 mem.": [
+    "ANXA1"
+   ],
+   "CD4 Tem": [
+    "GZMA",
+    "GZMK"
+   ],
+   "Treg": [
+    "FOXP3",
+    "IL2RA",
+    "CTLA4",
+    "CCR8"
+   ],
+   "Tfh": [
+    "CXCR5",
+    "BCL6",
+    "TOX2",
+    "CD200"
+   ],
+   "Th1-like": [
+    "CXCL13",
+    "IL21",
+    "IFNG"
+   ],
+   "CD8": [
+    "CD8A",
+    "CD8B"
+   ],
+   "CD8 Tem": [
+    "GZMK",
+    "EOMES",
+    "CMC1"
+   ],
+   "CD8 Tex": [
+    "LAG3",
+    "HAVCR2",
+    "ENTPD1"
+   ],
+   "CD8 Trm": [
+    "ITGAE",
+    "ZNF683"
+   ],
+   "MAIT": [
+    "SLC4A10",
+    "KLRB1"
+   ],
+   "ISG": [
+    "ISG15",
+    "IFIT1",
+    "STAT1"
+   ],
+   "ILC": [
+    "KIT",
+    "LST1",
+    "IL4I1",
+    "RORC"
+   ],
+   "NKT": [
+    "FGFBP2",
+    "GNLY",
+    "FCGR3A",
+    "KLRG1"
+   ],
+   "NK": [
+    "NCAM1",
+    "NKG7"
+   ],
+   "B cell": [
+    "CD79B",
+    "CD19",
+    "MS4A1"
+   ],
+   "B memory": [
+    "CD27",
+    "AIM2",
+    "TNFRSF13B"
+   ],
+   "B naive": [
+    "IGHD",
+    "TCL1A",
+    "FCER2",
+    "IL4R"
+   ],
+   "FCRL4+ B": [
+    "FCRL4",
+    "FCRL5",
+    "RGS13"
+   ],
+   "Plasma": [
+    "JCHAIN",
+    "MZB1",
+    "XBP1"
+   ],
+   "Cycling": [
+    "MKI67",
+    "CDK1"
+   ]
+  },
+  "n_rows": 24,
+  "n_genes": 65
+ },
+ "C": {
+  "panel_id": "atlas_overview/scrna_umap_tissue",
+  "n_cells": {
+   "GG": 351669,
+   "TU": 307241,
+   "CB": 110145
+  }
+ }
+}

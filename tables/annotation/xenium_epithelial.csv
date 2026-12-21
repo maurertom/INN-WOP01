@@ -1,0 +1,17 @@
+cluster,label,markers,description
+0,Epithelial,HOPX,AT1-like / differentiation drift
+1,Epithelial,,inflammatory
+2,Epithelial,,MHC-II+
+3,Epithelial,,basal / Trop2+ squamous
+4,Epithelial,,drug resistant / stem-like
+5,Epithelial,,proliferative AT2-like
+6,Epithelial,TP63,squamous core
+7,Epithelial,,mucinous
+8,Epithelial,,EMT / high plasticity
+9,Epithelial,,oxidative stress
+10,AT1_AT2,ABCA3,well-differentiated AT2-like
+11,Epithelial,,hypoxic / glycolytic squamous
+12,Ciliated,FOXJ1,normal airway ciliated
+13,Epithelial,,neuroendocrine-like
+14,Epithelial,,IFN response
+15,Epithelial,,likely mesothelial

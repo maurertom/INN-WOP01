@@ -1,0 +1,181 @@
+program,gene
+B identity & naive,MS4A1
+B identity & naive,CD19
+B identity & naive,CD79A
+B identity & naive,CD79B
+B identity & naive,CD37
+B identity & naive,CD24
+B identity & naive,CR2
+B identity & naive,TNFRSF13B
+B identity & naive,TNFRSF13C
+B identity & naive,CD27
+B identity & naive,POU2AF1
+B identity & naive,PAX5
+B identity & naive,TCL1A
+B identity & naive,FCER2
+B identity & naive,IL4R
+B identity & naive,YBX3
+B identity & naive,PLPP5
+B identity & naive,BACH2
+B identity & naive,FCMR
+B identity & naive,CD72
+B identity & naive,BTG1
+B identity & naive,TXNIP
+Memory & atypical (FCRL4⁺),AIM2
+Memory & atypical (FCRL4⁺),CD180
+Memory & atypical (FCRL4⁺),S100A4
+Memory & atypical (FCRL4⁺),CRIP1
+Memory & atypical (FCRL4⁺),GPR183
+Memory & atypical (FCRL4⁺),COCH
+Memory & atypical (FCRL4⁺),ITGB1
+Memory & atypical (FCRL4⁺),VIM
+Memory & atypical (FCRL4⁺),FCRL4
+Memory & atypical (FCRL4⁺),FCRL5
+Memory & atypical (FCRL4⁺),FCRL2
+Memory & atypical (FCRL4⁺),FCRL3
+Memory & atypical (FCRL4⁺),ITGAX
+Memory & atypical (FCRL4⁺),TBX21
+Memory & atypical (FCRL4⁺),ZEB2
+Memory & atypical (FCRL4⁺),SOX5
+Germinal centre & class switch,BCL6
+Germinal centre & class switch,AICDA
+Germinal centre & class switch,RGS13
+Germinal centre & class switch,LMO2
+Germinal centre & class switch,MME
+Germinal centre & class switch,GCSAM
+Germinal centre & class switch,SERPINA9
+Germinal centre & class switch,MARCKSL1
+Germinal centre & class switch,SUGCT
+Germinal centre & class switch,MYBL1
+Germinal centre & class switch,HMCES
+Germinal centre & class switch,UNG
+Germinal centre & class switch,MSH2
+Germinal centre & class switch,MSH6
+Germinal centre & class switch,POLH
+Germinal centre & class switch,XRCC5
+Germinal centre & class switch,XRCC6
+Germinal centre & class switch,BATF
+Germinal centre & class switch,APEX1
+Plasma cell & secretory,PRDM1
+Plasma cell & secretory,XBP1
+Plasma cell & secretory,IRF4
+Plasma cell & secretory,SDC1
+Plasma cell & secretory,MZB1
+Plasma cell & secretory,DERL3
+Plasma cell & secretory,TNFRSF17
+Plasma cell & secretory,JCHAIN
+Plasma cell & secretory,SEC11C
+Plasma cell & secretory,FKBP11
+Plasma cell & secretory,SSR4
+Plasma cell & secretory,TXNDC5
+Plasma cell & secretory,CD38
+Plasma cell & secretory,HSPA5
+Plasma cell & secretory,PDIA4
+Plasma cell & secretory,PDIA6
+Plasma cell & secretory,DNAJB9
+Plasma cell & secretory,EDEM1
+Plasma cell & secretory,SEL1L
+Plasma cell & secretory,ATF4
+Plasma cell & secretory,CRELD2
+Plasma cell & secretory,MANF
+Antigen presentation & T help,CD74
+Antigen presentation & T help,HLA-DRA
+Antigen presentation & T help,HLA-DRB1
+Antigen presentation & T help,HLA-DPA1
+Antigen presentation & T help,HLA-DPB1
+Antigen presentation & T help,HLA-DQA1
+Antigen presentation & T help,HLA-DQB1
+Antigen presentation & T help,HLA-DMA
+Antigen presentation & T help,HLA-DMB
+Antigen presentation & T help,CIITA
+Antigen presentation & T help,CD40
+Antigen presentation & T help,CD80
+Antigen presentation & T help,CD86
+Antigen presentation & T help,ICOSLG
+Antigen presentation & T help,IL21R
+Antigen presentation & T help,IL10RA
+Antigen presentation & T help,IL6R
+Antigen presentation & T help,TNFSF9
+Regulatory B & checkpoint,PDCD1
+Regulatory B & checkpoint,CD274
+Regulatory B & checkpoint,PDCD1LG2
+Regulatory B & checkpoint,LGALS9
+Regulatory B & checkpoint,HAVCR2
+Regulatory B & checkpoint,LGALS1
+Regulatory B & checkpoint,IL10
+Regulatory B & checkpoint,TGFB1
+Regulatory B & checkpoint,EBI3
+Regulatory B & checkpoint,CD1D
+Regulatory B & checkpoint,ENTPD1
+Regulatory B & checkpoint,NT5E
+Type-I interferon,ISG15
+Type-I interferon,IFI6
+Type-I interferon,IFI27
+Type-I interferon,IFIT1
+Type-I interferon,IFIT3
+Type-I interferon,MX1
+Type-I interferon,MX2
+Type-I interferon,OAS1
+Type-I interferon,OAS2
+Type-I interferon,OASL
+Type-I interferon,RSAD2
+Type-I interferon,USP18
+Type-I interferon,HERC5
+Type-I interferon,HERC6
+Type-I interferon,CMPK2
+Type-I interferon,LY6E
+Type-I interferon,XAF1
+Type-I interferon,IRF7
+Type-I interferon,STAT2
+IFN-γ response (type II),CXCL9
+IFN-γ response (type II),CXCL10
+IFN-γ response (type II),CXCL11
+IFN-γ response (type II),GBP1
+IFN-γ response (type II),GBP2
+IFN-γ response (type II),GBP5
+IFN-γ response (type II),ICAM1
+IFN-γ response (type II),IRF1
+IFN-γ response (type II),STAT1
+IFN-γ response (type II),TAP1
+IFN-γ response (type II),PSMB9
+IFN-γ response (type II),NLRC5
+IFN-γ response (type II),SOCS1
+BCR & survival signalling,SYK
+BCR & survival signalling,BTK
+BCR & survival signalling,BLNK
+BCR & survival signalling,PLCG2
+BCR & survival signalling,LYN
+BCR & survival signalling,PIK3AP1
+BCR & survival signalling,CARD11
+BCR & survival signalling,PRKCB
+BCR & survival signalling,VAV1
+BCR & survival signalling,CD22
+BCR & survival signalling,INPP5D
+BCR & survival signalling,BCL2
+BCR & survival signalling,BCL2L1
+BCR & survival signalling,BCL2A1
+BCR & survival signalling,MCL1
+BCR & survival signalling,BAX
+BCR & survival signalling,FAS
+BCR & survival signalling,CASP3
+BCR & survival signalling,TNFAIP3
+Trafficking & B cytokines,CXCR4
+Trafficking & B cytokines,CXCR5
+Trafficking & B cytokines,CCR7
+Trafficking & B cytokines,CCR6
+Trafficking & B cytokines,CXCR3
+Trafficking & B cytokines,SELL
+Trafficking & B cytokines,S1PR1
+Trafficking & B cytokines,S1PR2
+Trafficking & B cytokines,ITGA4
+Trafficking & B cytokines,KLF2
+Trafficking & B cytokines,TNFSF13B
+Trafficking & B cytokines,TNFSF13
+Trafficking & B cytokines,LTA
+Trafficking & B cytokines,LTB
+Trafficking & B cytokines,CCL22
+Trafficking & B cytokines,CCL3
+Trafficking & B cytokines,CCL4
+Trafficking & B cytokines,IL6
+Trafficking & B cytokines,TNF
+Trafficking & B cytokines,CXCL13

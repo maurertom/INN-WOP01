@@ -1,0 +1,295 @@
+{
+ "A": {
+  "panel_id": "treatment_effect/angiogenic_ec_neighbors_fine",
+  "n_patients_range": [
+   18,
+   34
+  ],
+  "n_cell_types": 32,
+  "values_beyond_axis": 16,
+  "axis_clip_log2": 2.75,
+  "rows": {
+   "Epithelial": {
+    "median_pct": 98.5,
+    "agree": "32/34",
+    "p": 2.764863893389702e-07,
+    "q_bh": 2.949188152949015e-06
+   },
+   "COMP$^{+}$ fibro.": {
+    "median_pct": 70.4,
+    "agree": "29/32",
+    "p": 9.476207196712494e-07,
+    "q_bh": 6.064772605895996e-06
+   },
+   "CD8 Tex": {
+    "median_pct": 59.0,
+    "agree": "24/29",
+    "p": 2.114847302436829e-05,
+    "q_bh": 6.767511367797852e-05
+   },
+   "cDC2": {
+    "median_pct": 41.5,
+    "agree": "31/34",
+    "p": 8.149072527885437e-09,
+    "q_bh": 1.30385160446167e-07
+   },
+   "pDC": {
+    "median_pct": 25.5,
+    "agree": "15/25",
+    "p": 0.1266481280326843,
+    "q_bh": 0.2133021103708367
+   },
+   "CXCL9$^{+}$ TAM": {
+    "median_pct": 23.1,
+    "agree": "26/34",
+    "p": 2.205371856689453e-06,
+    "q_bh": 1.1761983235677084e-05
+   },
+   "SPP1$^{+}$ TAM": {
+    "median_pct": 18.4,
+    "agree": "23/34",
+    "p": 0.2628566062776372,
+    "q_bh": 0.4205705700442195
+   },
+   "POSTN$^{+}$ fibro.": {
+    "median_pct": 13.1,
+    "agree": "20/34",
+    "p": 0.0669182633282616,
+    "q_bh": 0.1189658014724652
+   },
+   "cDC1": {
+    "median_pct": 9.1,
+    "agree": "18/32",
+    "p": 0.5239179385825992,
+    "q_bh": 0.5987633583801133
+   },
+   "Pericytes": {
+    "median_pct": 7.4,
+    "agree": "21/34",
+    "p": 0.3879865809576586,
+    "q_bh": 0.5529305542940679
+   },
+   "Plasmablasts": {
+    "median_pct": 4.1,
+    "agree": "11/18",
+    "p": 0.8650436401367188,
+    "q_bh": 0.8739403025247157
+   },
+   "AT1/AT2": {
+    "median_pct": 3.2,
+    "agree": "18/33",
+    "p": 0.8739403025247157,
+    "q_bh": 0.8739403025247157
+   },
+   "Treg": {
+    "median_pct": 2.9,
+    "agree": "19/34",
+    "p": 0.4775884869741276,
+    "q_bh": 0.5987633583801133
+   },
+   "CCL19$^{+}$ fibro.": {
+    "median_pct": 2.8,
+    "agree": "18/32",
+    "p": 0.5239179385825992,
+    "q_bh": 0.5987633583801133
+   },
+   "CD8 Tem": {
+    "median_pct": 1.0,
+    "agree": "18/34",
+    "p": 0.7484260409837589,
+    "q_bh": 0.7983211103826762
+   },
+   "CD4 Tfh": {
+    "median_pct": -0.9,
+    "agree": "16/31",
+    "p": 0.5042768456041813,
+    "q_bh": 0.5987633583801133
+   },
+   "JCHAIN$^{+}$ plasma": {
+    "median_pct": -5.7,
+    "agree": "20/33",
+    "p": 0.3861609615851193,
+    "q_bh": 0.5529305542940679
+   },
+   "Mast cells": {
+    "median_pct": -6.9,
+    "agree": "22/34",
+    "p": 0.0248969827080145,
+    "q_bh": 0.049793965416029
+   },
+   "IgG plasma": {
+    "median_pct": -7.6,
+    "agree": "20/34",
+    "p": 0.3974188358988613,
+    "q_bh": 0.5529305542940679
+   },
+   "Classical mono.": {
+    "median_pct": -10.5,
+    "agree": "24/34",
+    "p": 0.0002908271271735,
+    "q_bh": 0.0008460425517775
+   },
+   "T prolif.": {
+    "median_pct": -10.8,
+    "agree": "18/32",
+    "p": 0.691578262951225,
+    "q_bh": 0.7631208418772139
+   },
+   "B cells": {
+    "median_pct": -12.9,
+    "agree": "19/34",
+    "p": 0.5206828033551574,
+    "q_bh": 0.5987633583801133
+   },
+   "CD8 Trm": {
+    "median_pct": -13.9,
+    "agree": "24/34",
+    "p": 0.004870165605098,
+    "q_bh": 0.010389686624209
+   },
+   "STAB1$^{+}$ mac.": {
+    "median_pct": -15.2,
+    "agree": "27/34",
+    "p": 9.052339009940624e-06,
+    "q_bh": 3.218609425756666e-05
+   },
+   "TCF21$^{+}$ fibro.": {
+    "median_pct": -18.0,
+    "agree": "24/34",
+    "p": 0.0003408484626561,
+    "q_bh": 0.0009089292337497
+   },
+   "CD4 T": {
+    "median_pct": -18.2,
+    "agree": "25/34",
+    "p": 0.0023285130737349,
+    "q_bh": 0.0053223155971084
+   },
+   "MARCO$^{+}$ mac.": {
+    "median_pct": -24.7,
+    "agree": "19/28",
+    "p": 0.0280501991510391,
+    "q_bh": 0.0528003748725442
+   },
+   "NK cells": {
+    "median_pct": -24.9,
+    "agree": "30/34",
+    "p": 2.827262505888939e-06,
+    "q_bh": 1.2924628598349435e-05
+   },
+   "Mature DC": {
+    "median_pct": -39.3,
+    "agree": "24/32",
+    "p": 0.0016667949967086,
+    "q_bh": 0.0041028799918981
+   },
+   "PI16$^{+}$ fibro.": {
+    "median_pct": -47.4,
+    "agree": "23/26",
+    "p": 6.16908073425293e-06,
+    "q_bh": 2.467632293701172e-05
+   },
+   "Neutrophils": {
+    "median_pct": -49.0,
+    "agree": "28/34",
+    "p": 3.740424290299416e-07,
+    "q_bh": 2.9923394322395325e-06
+   },
+   "Smooth muscle": {
+    "median_pct": -81.0,
+    "agree": "34/34",
+    "p": 1.1641532182693479e-10,
+    "q_bh": 3.725290298461914e-09
+   }
+  }
+ },
+ "B": {
+  "panel_id": "treatment_effect/vascular_score_tumor_vs_lung",
+  "n": {
+   "naive": 15,
+   "INNWOP": 22
+  },
+  "median": {
+   "TU naive": -11.84,
+   "GG naive": 0.77,
+   "TU INNWOP": -0.41,
+   "GG INNWOP": 7.86
+  },
+  "p": {
+   "TU naive vs GG naive": 0.00042724609375,
+   "TU INNWOP vs GG INNWOP": 0.0002555847167968,
+   "TU naive vs TU INNWOP": 0.0002782035735119,
+   "GG naive vs GG INNWOP": 0.0074545208258344
+  },
+  "gap_lung_minus_tumor_median": {
+   "naive": 12.7,
+   "INNWOP": 7.0
+  },
+  "gap_between_arms": {
+   "cliffs_delta": -0.3,
+   "p": 0.1335318042272138
+  }
+ },
+ "C": {
+  "panel_id": "treatment_effect/vascular_score_vs_t_cells",
+  "n": {
+   "naive": 12,
+   "INNWOP": 20
+  },
+  "spearman": {
+   "rho": 0.412,
+   "p": 0.0191196324577861
+  },
+  "within_arm": {
+   "naive": {
+    "rho": 0.476,
+    "p": 0.118175957013032
+   },
+   "INNWOP": {
+    "rho": 0.161,
+    "p": 0.4979744144247944
+   }
+  },
+  "partial_rho_adjusted_for_arm": {
+   "rho": 0.241,
+   "p": 0.1920794619333766
+  },
+  "pearson_r": 0.459
+ },
+ "D": {
+  "panel_id": "treatment_effect/tumor_vegfa_by_vessel_distance",
+  "n_xenium_patients": 35,
+  "n_xenium_by_arm": {
+   "naive": 12,
+   "INNWOP": 23
+  },
+  "profile_lines_drawn": 35,
+  "vegfa_log2_median_by_bin": {
+   "0-15": -0.273,
+   "15-30": -0.153,
+   "30-60": -0.077,
+   "60-120": 0.14,
+   ">120": 0.525
+  },
+  "patients_per_bin": {
+   "0-15": 30,
+   "15-30": 33,
+   "30-60": 33,
+   "60-120": 32,
+   ">120": 25
+  },
+  "vegfa_higher_beyond_120_than_within_15": "19 of 23",
+  "share_far_60um_median": [
+   35.3,
+   30.8
+  ],
+  "share_far_p": 0.5663639809874603,
+  "share_far_cliffs_delta": -0.123
+ },
+ "E": {
+  "panel_id": "treatment_effect/malignant_mhc1_hypoxia_hu_cohort",
+  "n_INNWOP_naive": 17,
+  "n_INNWOP_treated": 22,
+  "n_Hu_treated": 10
+ }
+}

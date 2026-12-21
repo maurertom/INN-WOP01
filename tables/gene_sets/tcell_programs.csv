@@ -1,0 +1,213 @@
+set,kind,gene
+Cytotoxic effector,program,GZMA
+Cytotoxic effector,program,GZMB
+Cytotoxic effector,program,GZMH
+Cytotoxic effector,program,GZMK
+Cytotoxic effector,program,GZMM
+Cytotoxic effector,program,PRF1
+Cytotoxic effector,program,GNLY
+Cytotoxic effector,program,NKG7
+Cytotoxic effector,program,KLRD1
+Cytotoxic effector,program,KLRG1
+Cytotoxic effector,program,CTSW
+Cytotoxic effector,program,CST7
+Cytotoxic effector,program,FASLG
+Cytotoxic effector,program,FGFBP2
+Cytotoxic effector,program,IFNG
+Cytotoxic effector,program,TNF
+Cytotoxic effector,program,IL2
+Cytotoxic effector,program,CSF2
+Cytotoxic effector,program,IL21
+Cytotoxic effector,program,IL10
+Cytotoxic effector,program,TGFB1
+Cytotoxic effector,program,LTA
+Cytotoxic effector,program,LTB
+Cytotoxic effector,program,IL17A
+Cytotoxic effector,program,IL32
+Naive / stem-like memory,program,TCF7
+Naive / stem-like memory,program,LEF1
+Naive / stem-like memory,program,SELL
+Naive / stem-like memory,program,CCR7
+Naive / stem-like memory,program,IL7R
+Naive / stem-like memory,program,SLAMF6
+Naive / stem-like memory,program,BACH2
+Naive / stem-like memory,program,MYB
+Naive / stem-like memory,program,ID3
+Naive / stem-like memory,program,S1PR1
+Naive / stem-like memory,program,KLF2
+Naive / stem-like memory,program,NELL2
+Naive / stem-like memory,program,MAL
+Naive / stem-like memory,program,NOSIP
+Exhaustion / checkpoint,program,PDCD1
+Exhaustion / checkpoint,program,CD274
+Exhaustion / checkpoint,program,PDCD1LG2
+Exhaustion / checkpoint,program,CTLA4
+Exhaustion / checkpoint,program,LAG3
+Exhaustion / checkpoint,program,HAVCR2
+Exhaustion / checkpoint,program,TIGIT
+Exhaustion / checkpoint,program,CD96
+Exhaustion / checkpoint,program,BTLA
+Exhaustion / checkpoint,program,VSIR
+Exhaustion / checkpoint,program,CD160
+Exhaustion / checkpoint,program,CD244
+Exhaustion / checkpoint,program,CD101
+Exhaustion / checkpoint,program,KLRB1
+Exhaustion / checkpoint,program,KLRC1
+Exhaustion / checkpoint,program,LILRB1
+Exhaustion / checkpoint,program,CD200R1
+Exhaustion / checkpoint,program,TNFRSF14
+Exhaustion / checkpoint,program,LAYN
+Exhaustion / checkpoint,program,ENTPD1
+Exhaustion / checkpoint,program,NT5E
+Exhaustion / checkpoint,program,CD38
+Exhaustion / checkpoint,program,IDO1
+Exhaustion / checkpoint,program,LGALS9
+Exhaustion / checkpoint,program,CEACAM1
+Exhaustion / checkpoint,program,TOX
+Exhaustion / checkpoint,program,TOX2
+Exhaustion / checkpoint,program,EOMES
+Exhaustion / checkpoint,program,PRDM1
+Exhaustion / checkpoint,program,NR4A1
+Exhaustion / checkpoint,program,NR4A2
+Exhaustion / checkpoint,program,BATF
+Exhaustion / checkpoint,program,ID2
+Exhaustion / checkpoint,program,CD48
+Exhaustion / checkpoint,program,NECTIN2
+Exhaustion / checkpoint,program,CD70
+Exhaustion / checkpoint,program,TNFSF9
+Exhaustion / checkpoint,program,BTN3A1
+Exhaustion / checkpoint,program,BTN2A1
+Exhaustion / checkpoint,program,SLAMF7
+Exhaustion / checkpoint,program,KIR2DL1
+Exhaustion / checkpoint,program,TGFBR2
+Exhaustion / checkpoint,program,IL10RA
+Exhaustion / checkpoint,program,IL2RB
+Exhaustion / checkpoint,program,IFNGR1
+Exhaustion / checkpoint,program,IFNGR2
+Type-I interferon,program,ISG15
+Type-I interferon,program,IFI6
+Type-I interferon,program,IFI27
+Type-I interferon,program,IFIT1
+Type-I interferon,program,IFIT3
+Type-I interferon,program,MX1
+Type-I interferon,program,MX2
+Type-I interferon,program,OAS1
+Type-I interferon,program,OAS2
+Type-I interferon,program,OASL
+Type-I interferon,program,RSAD2
+Type-I interferon,program,USP18
+Type-I interferon,program,HERC5
+Type-I interferon,program,HERC6
+Type-I interferon,program,CMPK2
+Type-I interferon,program,LY6E
+Type-I interferon,program,XAF1
+Type-I interferon,program,IRF7
+Type-I interferon,program,STAT2
+IFN-γ response (type II),program,CXCL9
+IFN-γ response (type II),program,CXCL10
+IFN-γ response (type II),program,CXCL11
+IFN-γ response (type II),program,GBP1
+IFN-γ response (type II),program,GBP2
+IFN-γ response (type II),program,GBP5
+IFN-γ response (type II),program,ICAM1
+IFN-γ response (type II),program,IRF1
+IFN-γ response (type II),program,STAT1
+IFN-γ response (type II),program,TAP1
+IFN-γ response (type II),program,PSMB9
+IFN-γ response (type II),program,NLRC5
+IFN-γ response (type II),program,SOCS1
+IFN-γ response (type II),program,CIITA
+IFN-γ response (type II),program,CD74
+IFN-γ response (type II),program,HLA-DRA
+IFN-γ response (type II),program,HLA-DRB1
+IFN-γ response (type II),program,HLA-DPA1
+IFN-γ response (type II),program,HLA-DPB1
+IFN-γ response (type II),program,HLA-DQA1
+IFN-γ response (type II),program,HLA-DMA
+Regulatory / Treg,program,CCR8
+Regulatory / Treg,program,IL1R2
+Regulatory / Treg,program,TNFRSF1B
+Regulatory / Treg,program,EBI3
+Regulatory / Treg,program,MAGEH1
+Regulatory / Treg,program,IRF4
+Regulatory / Treg,program,LGALS1
+Regulatory / Treg,program,FOXP3
+Regulatory / Treg,program,IL2RA
+Regulatory / Treg,program,IKZF2
+Proliferation,program,MKI67
+Proliferation,program,TOP2A
+Proliferation,program,STMN1
+Proliferation,program,PCNA
+Proliferation,program,TYMS
+Proliferation,program,CCNB1
+Proliferation,program,CDK1
+Proliferation,program,BIRC5
+Proliferation,program,UBE2C
+Proliferation,program,RRM2
+Proliferation,program,HMGB2
+"Residency, trafficking & help",program,ITGAE
+"Residency, trafficking & help",program,ITGA1
+"Residency, trafficking & help",program,CD69
+"Residency, trafficking & help",program,ZNF683
+"Residency, trafficking & help",program,CXCR6
+"Residency, trafficking & help",program,RGS1
+"Residency, trafficking & help",program,RUNX3
+"Residency, trafficking & help",program,DUSP6
+"Residency, trafficking & help",program,CXCR3
+"Residency, trafficking & help",program,CXCR4
+"Residency, trafficking & help",program,CXCR5
+"Residency, trafficking & help",program,CCR4
+"Residency, trafficking & help",program,CCR5
+"Residency, trafficking & help",program,CCR6
+"Residency, trafficking & help",program,CX3CR1
+"Residency, trafficking & help",program,S1PR5
+"Residency, trafficking & help",program,SELPLG
+"Residency, trafficking & help",program,ITGB1
+"Residency, trafficking & help",program,CXCL13
+"Residency, trafficking & help",program,CCL3
+"Residency, trafficking & help",program,CCL4
+"Residency, trafficking & help",program,CCL5
+"Residency, trafficking & help",program,XCL1
+"Residency, trafficking & help",program,XCL2
+"Residency, trafficking & help",program,BCL6
+"Residency, trafficking & help",program,MAF
+"Residency, trafficking & help",program,POU2AF1
+"Residency, trafficking & help",program,ASCL2
+"Residency, trafficking & help",program,CD200
+"Residency, trafficking & help",program,TNFSF13B
+"Residency, trafficking & help",program,ICOS
+"Residency, trafficking & help",program,TNFRSF4
+"Residency, trafficking & help",program,TNFRSF9
+"Residency, trafficking & help",program,TNFRSF18
+"Residency, trafficking & help",program,CD28
+"Residency, trafficking & help",program,CD27
+"Residency, trafficking & help",program,TNFSF8
+"Residency, trafficking & help",program,CD40LG
+"Residency, trafficking & help",program,SLAMF1
+"Residency, trafficking & help",program,CD226
+Housekeeping,control,ACTB
+Housekeeping,control,GAPDH
+Housekeeping,control,UBC
+Housekeeping,control,TPT1
+Housekeeping,control,RPL13A
+Housekeeping,control,RPS27A
+Housekeeping,control,PPIA
+Housekeeping,control,EEF1A1
+Housekeeping,control,TMBIM6
+QC stress (dissociation),control,HSPA1A
+QC stress (dissociation),control,HSPA1B
+QC stress (dissociation),control,DNAJB1
+QC stress (dissociation),control,JUN
+QC stress (dissociation),control,FOS
+QC stress (dissociation),control,FOSB
+QC stress (dissociation),control,EGR1
+QC stress (dissociation),control,ZFP36
+Nuclear lncRNA (capture axis),control,MALAT1
+Nuclear lncRNA (capture axis),control,NEAT1
+Nuclear lncRNA (capture axis),control,TALAM1
+Nuclear lncRNA (capture axis),control,FTX
+Nuclear lncRNA (capture axis),control,LINC-PINT
+Lineage mixture (CD4:CD8),control,CD8A
+Lineage mixture (CD4:CD8),control,CD8B
+Lineage mixture (CD4:CD8),control,CD4
+Lineage mixture (CD4:CD8),control,CD40LG

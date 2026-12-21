@@ -1,0 +1,587 @@
+{
+ "A": {},
+ "B": {
+  "n_cells": 769055,
+  "n_cells_by_tissue": {
+   "GG": 351669,
+   "TU": 307241,
+   "CB": 110145
+  },
+  "n_fine_states": 70,
+  "n_analysis_states": 67,
+  "n_cell_types": 13,
+  "states_not_drawn": [
+   "stressed T cells",
+   "Stressed B cells",
+   "NAN high MT"
+  ],
+  "n_cells_not_drawn": 17275,
+  "n_cells_drawn": 751780,
+  "differs_from_shared_neutrophil_state_palette": [
+   "NAN Classical",
+   "NAN Interferon",
+   "NAN Mature",
+   "Neutrophil Progenitors",
+   "TAN 1",
+   "TAN Angiogenic",
+   "TAN Interferon"
+  ],
+  "names_on_map": {
+   "cell_types": 13,
+   "states": [
+    "NAN Classical",
+    "NAN IFN",
+    "NAN Mature",
+    "TAN IFN",
+    "TAN MHC-II",
+    "TAN\nAngiogenic",
+    "LUAD",
+    "LUSC",
+    "Treg",
+    "Tfh",
+    "CD4 naive",
+    "CD8 Tem",
+    "CD8 Tex",
+    "Alveolar mac.",
+    "SPP1+ TAM",
+    "Monocytes"
+   ]
+  }
+ },
+ "C": {
+  "n_patients": {
+   "tumor": {
+    "naive": 17,
+    "INNWOP": 27
+   },
+   "lung": {
+    "naive": 17,
+    "INNWOP": 30
+   }
+  },
+  "references_fitted": {
+   "tumor": 15,
+   "lung": 40
+  },
+  "fdr": 0.1,
+  "not_drawn": [
+   "stressed T cells"
+  ],
+  "passes_the_filter_not_drawn": {
+   "lung": [
+    "Malignant"
+   ]
+  },
+  "credible_in_both_tissues": [
+   "NAN Classical",
+   "NAN Mature"
+  ],
+  "rows": {
+   "tumor": {
+    "Malignant": {
+     "median_log2fc": -2.685,
+     "min": -2.691,
+     "max": -2.563,
+     "credible": "15/15"
+    },
+    "Macrophages SPP1": {
+     "median_log2fc": -0.804,
+     "min": -0.817,
+     "max": -0.715,
+     "credible": "15/15"
+    },
+    "NAN Mature": {
+     "median_log2fc": 0.597,
+     "min": 0.589,
+     "max": 0.623,
+     "credible": "12/15"
+    },
+    "NAN Classical": {
+     "median_log2fc": 0.7,
+     "min": 0.694,
+     "max": 0.804,
+     "credible": "15/15"
+    },
+    "CD8+ T cells Trm": {
+     "median_log2fc": 0.546,
+     "min": 0.538,
+     "max": 0.559,
+     "credible": "11/15"
+    },
+    "CD8+ T cells Tex": {
+     "median_log2fc": 0.567,
+     "min": 0.559,
+     "max": 0.631,
+     "credible": "14/14"
+    },
+    "CD 4+ T fh": {
+     "median_log2fc": 0.597,
+     "min": 0.589,
+     "max": 0.66,
+     "credible": "13/15"
+    },
+    "CD8+ T cells Tem": {
+     "median_log2fc": 0.983,
+     "min": 0.976,
+     "max": 1.033,
+     "credible": "14/14"
+    },
+    "Naïve B cells": {
+     "median_log2fc": 0.653,
+     "min": 0.644,
+     "max": 0.721,
+     "credible": "12/15"
+    },
+    "B cells": {
+     "median_log2fc": 1.433,
+     "min": 1.425,
+     "max": 1.498,
+     "credible": "14/14"
+    }
+   },
+   "lung": {
+    "NAN Interferon": {
+     "median_log2fc": 0.778,
+     "min": 0.653,
+     "max": 0.785,
+     "credible": "39/39"
+    },
+    "NAN Mature": {
+     "median_log2fc": 0.933,
+     "min": 0.845,
+     "max": 0.941,
+     "credible": "39/39"
+    },
+    "NAN Classical": {
+     "median_log2fc": 1.329,
+     "min": 1.223,
+     "max": 1.34,
+     "credible": "39/39"
+    }
+   }
+  },
+  "credible_share_min_pct": {
+   "tumor": 73,
+   "lung": 100
+  },
+  "references_tested_per_state": {
+   "tumor": [
+    14,
+    15
+   ],
+   "lung": [
+    39,
+    39
+   ]
+  },
+  "malignant_cells_in_adjacent_lung": {
+   "total": 1522,
+   "median_per_patient": 9,
+   "credible": "31/39",
+   "drawn": false
+  }
+ },
+ "D": {
+  "n_patients": {
+   "naive": 19,
+   "INNWOP": 30
+  },
+  "tests": {
+   "lymphocytes_per_mm2": {
+    "median_naive": 537.66059,
+    "median_treated": 1205.00837,
+    "cliffs_delta": 0.50526,
+    "p": 0.00323,
+    "q": 0.00647
+   },
+   "lymphocytes_conic_per_mm2": {
+    "median_naive": 546.30452,
+    "median_treated": 1146.37577,
+    "cliffs_delta": 0.47719,
+    "p": 0.00543,
+    "q": 0.00724
+   },
+   "tls_per_cm2": {
+    "median_naive": 8.00978,
+    "median_treated": 20.35613,
+    "cliffs_delta": 0.5193,
+    "p": 0.00247,
+    "q": 0.00647
+   },
+   "tls_area_pct": {
+    "median_naive": 0.66074,
+    "median_treated": 1.50203,
+    "cliffs_delta": 0.44912,
+    "p": 0.00889,
+    "q": 0.00889
+   }
+  },
+  "examples": [
+   "NSCLC_P11",
+   "NSCLC_P38"
+  ],
+  "render_um_per_px": 11.0,
+  "stars": "Benjamini-Hochberg q",
+  "q_stars": {
+   "lymphocytes_per_mm2": "**",
+   "tls_per_cm2": "**"
+  },
+  "p_stars": {
+   "lymphocytes_per_mm2": "**",
+   "tls_per_cm2": "**"
+  }
+ },
+ "E": {
+  "n_cells": 48323,
+  "n_cells_tumor": 26844,
+  "n_patients": {
+   "naive": 17,
+   "INNWOP": 27
+  },
+  "pooled_pct": {
+   "naive": {
+    "Malignant": 93.3,
+    "AT2": 2.6,
+    "AT1": 0.4,
+    "Club": 0.2,
+    "Goblet": 0.6,
+    "Basal": 0.1,
+    "Ciliated": 2.8
+   },
+   "INNWOP": {
+    "Malignant": 70.3,
+    "AT2": 14.9,
+    "AT1": 1.9,
+    "Club": 1.0,
+    "Goblet": 2.7,
+    "Basal": 1.2,
+    "Ciliated": 8.0
+   }
+  },
+  "per_patient_malignant_share_median": {
+   "naive": 90.0,
+   "INNWOP": 64.3
+  },
+  "per_patient_p": 0.0001698264837748341,
+  "per_patient_q_bh_7_states": 0.0005943926932119194,
+  "per_patient_cliffs_delta": -0.681917211328976
+ },
+ "F": {
+  "n": {
+   "naive": 17,
+   "INNWOP": 22
+  },
+  "hypoxia_3ca_median": [
+   0.218,
+   0.165
+  ],
+  "hypoxia_3ca_p": 0.03249114784660932,
+  "vegfa_median": [
+   0.781,
+   0.464
+  ],
+  "vegfa_p": 0.011250373850974386
+ },
+ "G": {
+  "n_cells": 183015,
+  "n_cells_tumor": 43481,
+  "n_patients": {
+   "naive": 17,
+   "INNWOP": 27
+  },
+  "pooled_pct": {
+   "naive": {
+    "Classical monocytes": 5.1,
+    "Non-classical monocytes": 2.8,
+    "Macrophages": 33.4,
+    "CXCL9 TAM": 0.6,
+    "SPP1 TAM": 32.4,
+    "Cycling macrophages": 4.4,
+    "Alveolar macrophages": 19.2,
+    "Cycling alveolar macrophages": 2.0
+   },
+   "INNWOP": {
+    "Classical monocytes": 9.3,
+    "Non-classical monocytes": 5.8,
+    "Macrophages": 26.3,
+    "CXCL9 TAM": 6.1,
+    "SPP1 TAM": 19.6,
+    "Cycling macrophages": 2.7,
+    "Alveolar macrophages": 28.3,
+    "Cycling alveolar macrophages": 1.9
+   }
+  },
+  "per_patient_pct_of_compartment": {
+   "SPP1 TAM": {
+    "median_naive": 32.3,
+    "median_treated": 20.0,
+    "p": 0.19305906087643554,
+    "q_bh_8_states": 0.30889449740229685
+   },
+   "CXCL9 TAM": {
+    "median_naive": 0.4,
+    "median_treated": 1.7,
+    "p": 0.04248974405102358,
+    "q_bh_8_states": 0.08497948810204715
+   }
+  }
+ },
+ "H": {
+  "n": {
+   "naive": 17,
+   "INNWOP": 27
+  },
+  "stats": {
+   "CXCL9": {
+    "median_naive": 0.201,
+    "median_treated": 0.492,
+    "cliffs_delta": 0.534,
+    "p": 0.0032756363453403806,
+    "q_bh_3_readouts": 0.004913454518010571
+   },
+   "SPP1": {
+    "median_naive": 0.994,
+    "median_treated": 0.616,
+    "cliffs_delta": -0.434,
+    "p": 0.01702186842010649,
+    "q_bh_3_readouts": 0.01702186842010649
+   },
+   "log2_ratio": {
+    "median_naive": -2.798,
+    "median_treated": -0.373,
+    "cliffs_delta": 0.721,
+    "p": 6.977303581413574e-05,
+    "q_bh_3_readouts": 0.00020931910744240723
+   }
+  },
+  "ratio_axis_floor": -6.5,
+  "patients_below_axis": {
+   "naive": 2,
+   "INNWOP": 0
+  }
+ },
+ "I": {
+  "n_cells": 8709,
+  "n_cells_in_bars": 3461,
+  "n_patients": {
+   "naive": 20,
+   "INNWOP": 26
+  },
+  "pooled_pct": {
+   "naive": {
+    "Angiogenic": 65.0,
+    "Capillary": 19.5,
+    "Arterial": 2.8,
+    "Venous": 7.9,
+    "Lymphatic": 4.7
+   },
+   "INNWOP": {
+    "Angiogenic": 28.9,
+    "Capillary": 35.0,
+    "Arterial": 12.3,
+    "Venous": 12.1,
+    "Lymphatic": 11.7
+   }
+  }
+ },
+ "J": {
+  "n": {
+   "naive": 20,
+   "INNWOP": 26
+  },
+  "stats": {
+   "Angiogenic": {
+    "median_naive": 60.9,
+    "median_treated": 29.5,
+    "cliffs_delta": -0.585,
+    "p": 0.0007843677686104195,
+    "q": 0.003921838843052097
+   },
+   "Capillary": {
+    "median_naive": 19.4,
+    "median_treated": 34.8,
+    "cliffs_delta": 0.438,
+    "p": 0.011846110126199839,
+    "q": 0.019743516876999732
+   },
+   "Arterial": {
+    "median_naive": 2.3,
+    "median_treated": 12.2,
+    "cliffs_delta": 0.483,
+    "p": 0.0054310471845606225,
+    "q": 0.013577617961401556
+   },
+   "Venous": {
+    "median_naive": 5.9,
+    "median_treated": 8.9,
+    "cliffs_delta": 0.227,
+    "p": 0.1897920450731334,
+    "q": 0.1897920450731334
+   },
+   "Lymphatic": {
+    "median_naive": 0.5,
+    "median_treated": 8.6,
+    "cliffs_delta": 0.344,
+    "p": 0.04473565615877397,
+    "q": 0.05591957019846746
+   }
+  }
+ },
+ "K": {
+  "n_tumor": {
+   "naive": 17,
+   "INNWOP": 28
+  },
+  "n_margin": {
+   "naive": 13,
+   "INNWOP": 20
+  },
+  "tumor_median": [
+   25.7,
+   28.1
+  ],
+  "tumor_p": 0.08531217407224723,
+  "margin_median": [
+   27.9,
+   34.8
+  ],
+  "margin_p": 0.02026775848820114,
+  "not_shown_vessels_with_asma_coat_median": [
+   44.7,
+   32.7
+  ],
+  "not_shown_vessels_with_asma_coat_p": 0.0005543289911005487,
+  "fields": {
+   "naive": {
+    "patient": "NSCLC_P6",
+    "patient_tumor_pct": 9.1
+   },
+   "INNWOP": {
+    "patient": "NSCLC_P21",
+    "patient_tumor_pct": 38.1
+   }
+  },
+  "field_um": 600.0,
+  "inset_um": {
+   "naive": 149.8,
+   "INNWOP": 149.8
+  }
+ },
+ "L": {
+  "n_proteins": 1034,
+  "n_paired_patients": 30,
+  "n_q_below_0_05": 218,
+  "n_up": 188,
+  "n_down": 30,
+  "p_at_q_0_05": 0.01044,
+  "classes": "assigned after the test",
+  "labeled": [
+   "TMPRSS15",
+   "CRNN",
+   "KDR",
+   "ITGA11",
+   "MUC16",
+   "CXCL11",
+   "CXCL10",
+   "CXCL9",
+   "IL6",
+   "IL10",
+   "IFI30",
+   "IDO1",
+   "CD6",
+   "VEGFA",
+   "IFNG",
+   "PDCD1"
+  ],
+  "class_members_q_below_0_05": {
+   "Soluble PD-1": 1,
+   "IFN-γ axis": 7,
+   "T cell activation": 9,
+   "Inflammation": 10,
+   "VEGF/VEGFR": 4,
+   "Epithelial": 9,
+   "ECM/stroma": 5
+  },
+  "median_delta_npx": {
+   "PDCD1": 2.916,
+   "CXCL9": 1.207,
+   "CXCL10": 1.172,
+   "CXCL11": 0.906,
+   "IDO1": 0.617,
+   "KDR": -0.558,
+   "VEGFA": 0.647,
+   "PGF": 0.774
+  },
+  "halves": {
+   "T1": "Baseline",
+   "T3": "After Pembro + Lenva"
+  }
+ },
+ "M": {
+  "proteins": [
+   "PDCD1",
+   "KDR"
+  ],
+  "n_per_timepoint": {
+   "T1_Baseline": 30,
+   "T3_Post_Neoadjuvant": 31,
+   "T5_Adjuvant": 14
+  },
+  "n_paired_T1_T3": 30,
+  "per_protein": {
+   "PDCD1": {
+    "median_change_T1_T3_NPX": 2.916,
+    "higher_after": "29 of 30",
+    "moved_with_the_median": {
+     "all": "29 of 30",
+     "MPR": "9 of 9",
+     "nonMPR": "20 of 21"
+    },
+    "wilcoxon_p": 3.725290298461914e-09,
+    "q_bh_1034": 3.851950168609619e-06,
+    "stars": "***"
+   },
+   "KDR": {
+    "median_change_T1_T3_NPX": -0.558,
+    "higher_after": "4 of 30",
+    "moved_with_the_median": {
+     "all": "26 of 30",
+     "MPR": "9 of 9",
+     "nonMPR": "17 of 21"
+    },
+    "wilcoxon_p": 7.994472980499268e-06,
+    "q_bh_1034": 0.00034442854424317676,
+    "stars": "***"
+   }
+  }
+ },
+ "N": {
+  "n": 30,
+  "modules": {
+   "T/NK–IFN-γ": {
+    "module": "M02",
+    "median_change": 0.813,
+    "higher_after": "27 of 30",
+    "lower_after": "3 of 30",
+    "wilcoxon_p": 1.30385160446167e-07,
+    "q_bh_14_modules": 1.8253922462463379e-06
+   },
+   "Granulocyte": {
+    "module": "M04",
+    "median_change": 0.672,
+    "higher_after": "22 of 30",
+    "lower_after": "8 of 30",
+    "wilcoxon_p": 0.0007296018302440643,
+    "q_bh_14_modules": 0.00204288512468338
+   },
+   "VEGFR2–RET": {
+    "module": "M06",
+    "median_change": -0.838,
+    "higher_after": "6 of 30",
+    "lower_after": "24 of 30",
+    "wilcoxon_p": 0.0003449581563472748,
+    "q_bh_14_modules": 0.0016098047296206157
+   }
+  }
+ }
+}

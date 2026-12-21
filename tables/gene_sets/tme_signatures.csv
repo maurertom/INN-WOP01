@@ -1,0 +1,183 @@
+set,label,axis,gene
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,CCL5
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,CD27
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,CD274
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,CD276
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,CD8A
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,CMKLR1
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,CXCL9
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,CXCR6
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,HLA-DQA1
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,HLA-DRB1
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,HLA-E
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,IDO1
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,LAG3
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,NKG7
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,PDCD1LG2
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,PSMB10
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,STAT1
+GEP18,T-cell-inflamed GEP,PD-1 / IFN-γ axis,TIGIT
+IFNG6,IFN-γ response,PD-1 / IFN-γ axis,IDO1
+IFNG6,IFN-γ response,PD-1 / IFN-γ axis,CXCL10
+IFNG6,IFN-γ response,PD-1 / IFN-γ axis,CXCL9
+IFNG6,IFN-γ response,PD-1 / IFN-γ axis,HLA-DRA
+IFNG6,IFN-γ response,PD-1 / IFN-γ axis,STAT1
+IFNG6,IFN-γ response,PD-1 / IFN-γ axis,IFNG
+TEFF5,T-effector,PD-1 / IFN-γ axis,CD8A
+TEFF5,T-effector,PD-1 / IFN-γ axis,EOMES
+TEFF5,T-effector,PD-1 / IFN-γ axis,PRF1
+TEFF5,T-effector,PD-1 / IFN-γ axis,IFNG
+TEFF5,T-effector,PD-1 / IFN-γ axis,CD274
+APM6,MHC-I presentation,PD-1 / IFN-γ axis,B2M
+APM6,MHC-I presentation,PD-1 / IFN-γ axis,HLA-A
+APM6,MHC-I presentation,PD-1 / IFN-γ axis,HLA-B
+APM6,MHC-I presentation,PD-1 / IFN-γ axis,HLA-C
+APM6,MHC-I presentation,PD-1 / IFN-γ axis,TAP1
+APM6,MHC-I presentation,PD-1 / IFN-γ axis,TAP2
+APM6,MHC-I presentation,PD-1 / IFN-γ axis,TAPBP
+MHCII9,MHC-II presentation,PD-1 / IFN-γ axis,HLA-DRA
+MHCII9,MHC-II presentation,PD-1 / IFN-γ axis,HLA-DRB1
+MHCII9,MHC-II presentation,PD-1 / IFN-γ axis,HLA-DMA
+MHCII9,MHC-II presentation,PD-1 / IFN-γ axis,HLA-DPA1
+MHCII9,MHC-II presentation,PD-1 / IFN-γ axis,HLA-DPB1
+MHCII9,MHC-II presentation,PD-1 / IFN-γ axis,HLA-DMB
+MHCII9,MHC-II presentation,PD-1 / IFN-γ axis,HLA-DQB1
+MHCII9,MHC-II presentation,PD-1 / IFN-γ axis,HLA-DQA1
+MHCII9,MHC-II presentation,PD-1 / IFN-γ axis,CIITA
+TLS8,Tertiary lymphoid structures,B cells & TLS,CD79B
+TLS8,Tertiary lymphoid structures,B cells & TLS,CD1D
+TLS8,Tertiary lymphoid structures,B cells & TLS,CCR6
+TLS8,Tertiary lymphoid structures,B cells & TLS,LAT
+TLS8,Tertiary lymphoid structures,B cells & TLS,SKAP1
+TLS8,Tertiary lymphoid structures,B cells & TLS,CETP
+TLS8,Tertiary lymphoid structures,B cells & TLS,RBP5
+TLS8,Tertiary lymphoid structures,B cells & TLS,PTGDS
+MYINF6,Myeloid inflammation,Myeloid & neutrophil,IL6
+MYINF6,Myeloid inflammation,Myeloid & neutrophil,CXCL1
+MYINF6,Myeloid inflammation,Myeloid & neutrophil,CXCL2
+MYINF6,Myeloid inflammation,Myeloid & neutrophil,CXCL3
+MYINF6,Myeloid inflammation,Myeloid & neutrophil,CXCL8
+MYINF6,Myeloid inflammation,Myeloid & neutrophil,PTGS2
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,IFIT1
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,MX1
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,HERC5
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,IFI6
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,ISG15
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,IFIT3
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,RSAD2
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,GBP1
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,IFIT2
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,XAF1
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,PARP9
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,UBE2L6
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,IRF7
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,PARP14
+NEUTIFN15,IFN-stimulated neutrophils,Myeloid & neutrophil,APOL6
+TAM8,Tumour-assoc. macrophages,Myeloid & neutrophil,IL10
+TAM8,Tumour-assoc. macrophages,Myeloid & neutrophil,MRC1
+TAM8,Tumour-assoc. macrophages,Myeloid & neutrophil,MSR1
+TAM8,Tumour-assoc. macrophages,Myeloid & neutrophil,CD163
+TAM8,Tumour-assoc. macrophages,Myeloid & neutrophil,CSF1R
+TAM8,Tumour-assoc. macrophages,Myeloid & neutrophil,IL4I1
+TAM8,Tumour-assoc. macrophages,Myeloid & neutrophil,SIGLEC1
+TAM8,Tumour-assoc. macrophages,Myeloid & neutrophil,CD68
+ANGIO16,Angiogenesis,Vessel & stroma,VEGFA
+ANGIO16,Angiogenesis,Vessel & stroma,CD34
+ANGIO16,Angiogenesis,Vessel & stroma,ANGPTL4
+ANGIO16,Angiogenesis,Vessel & stroma,KDR
+ANGIO16,Angiogenesis,Vessel & stroma,TEK
+ANGIO16,Angiogenesis,Vessel & stroma,NDUFA4L2
+ANGIO16,Angiogenesis,Vessel & stroma,ANGPT2
+ANGIO16,Angiogenesis,Vessel & stroma,ESM1
+ANGIO16,Angiogenesis,Vessel & stroma,ACKR3
+ANGIO16,Angiogenesis,Vessel & stroma,SEMA5B
+ANGIO16,Angiogenesis,Vessel & stroma,FLT1
+ANGIO16,Angiogenesis,Vessel & stroma,TIE1
+ANGIO16,Angiogenesis,Vessel & stroma,CDH6
+ANGIO16,Angiogenesis,Vessel & stroma,DLL4
+ANGIO16,Angiogenesis,Vessel & stroma,FLT4
+ANGIO16,Angiogenesis,Vessel & stroma,ENPEP
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,ACTA2
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,ACTG2
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,ADAM12
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,ADAM19
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,CNN1
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,COL4A1
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,CCN2
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,CTPS1
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,RFLNB
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,FSTL3
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,HSPB1
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,IGFBP3
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,PXDC1
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,SEMA7A
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,SH3PXD2A
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,TAGLN
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,TGFBI
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,TNS1
+FTBRS19,Fibroblast TGF-β response,Vessel & stroma,TPM1
+HYPOXIA50,Hypoxia,Tumour state,ACOT7
+HYPOXIA50,Hypoxia,Tumour state,ADM
+HYPOXIA50,Hypoxia,Tumour state,AK4
+HYPOXIA50,Hypoxia,Tumour state,ANKRD37
+HYPOXIA50,Hypoxia,Tumour state,ANLN
+HYPOXIA50,Hypoxia,Tumour state,BNIP3
+HYPOXIA50,Hypoxia,Tumour state,CA9
+HYPOXIA50,Hypoxia,Tumour state,CDKN3
+HYPOXIA50,Hypoxia,Tumour state,CHCHD2
+HYPOXIA50,Hypoxia,Tumour state,CORO1C
+HYPOXIA50,Hypoxia,Tumour state,CTSV
+HYPOXIA50,Hypoxia,Tumour state,DDIT4
+HYPOXIA50,Hypoxia,Tumour state,ENO1
+HYPOXIA50,Hypoxia,Tumour state,ESRP1
+HYPOXIA50,Hypoxia,Tumour state,GAPDH
+HYPOXIA50,Hypoxia,Tumour state,GPI
+HYPOXIA50,Hypoxia,Tumour state,HILPDA
+HYPOXIA50,Hypoxia,Tumour state,HK2
+HYPOXIA50,Hypoxia,Tumour state,KIF20A
+HYPOXIA50,Hypoxia,Tumour state,KIF4A
+HYPOXIA50,Hypoxia,Tumour state,LDHA
+HYPOXIA50,Hypoxia,Tumour state,LRRC42
+HYPOXIA50,Hypoxia,Tumour state,MAD2L2
+HYPOXIA50,Hypoxia,Tumour state,MAP7D1
+HYPOXIA50,Hypoxia,Tumour state,MCTS1
+HYPOXIA50,Hypoxia,Tumour state,MIF
+HYPOXIA50,Hypoxia,Tumour state,MRGBP
+HYPOXIA50,Hypoxia,Tumour state,MRPL13
+HYPOXIA50,Hypoxia,Tumour state,MRPL15
+HYPOXIA50,Hypoxia,Tumour state,MRPS17
+HYPOXIA50,Hypoxia,Tumour state,NDRG1
+HYPOXIA50,Hypoxia,Tumour state,P4HA1
+HYPOXIA50,Hypoxia,Tumour state,PFKP
+HYPOXIA50,Hypoxia,Tumour state,PGAM1
+HYPOXIA50,Hypoxia,Tumour state,PGK1
+HYPOXIA50,Hypoxia,Tumour state,PNP
+HYPOXIA50,Hypoxia,Tumour state,PSMA7
+HYPOXIA50,Hypoxia,Tumour state,PSRC1
+HYPOXIA50,Hypoxia,Tumour state,SEC61G
+HYPOXIA50,Hypoxia,Tumour state,SHCBP1
+HYPOXIA50,Hypoxia,Tumour state,SLC16A1
+HYPOXIA50,Hypoxia,Tumour state,SLC25A32
+HYPOXIA50,Hypoxia,Tumour state,SLC2A1
+HYPOXIA50,Hypoxia,Tumour state,TPI1
+HYPOXIA50,Hypoxia,Tumour state,TUBA1A
+HYPOXIA50,Hypoxia,Tumour state,TUBA1C
+HYPOXIA50,Hypoxia,Tumour state,TUBB6
+HYPOXIA50,Hypoxia,Tumour state,UTP11
+HYPOXIA50,Hypoxia,Tumour state,VEGFA
+HYPOXIA50,Hypoxia,Tumour state,YKT6
+PROLIF15,Proliferation,Tumour state,MKI67
+PROLIF15,Proliferation,Tumour state,ESCO2
+PROLIF15,Proliferation,Tumour state,CETN3
+PROLIF15,Proliferation,Tumour state,CDK2
+PROLIF15,Proliferation,Tumour state,CCND1
+PROLIF15,Proliferation,Tumour state,CCNE1
+PROLIF15,Proliferation,Tumour state,AURKA
+PROLIF15,Proliferation,Tumour state,AURKB
+PROLIF15,Proliferation,Tumour state,E2F1
+PROLIF15,Proliferation,Tumour state,MYBL2
+PROLIF15,Proliferation,Tumour state,BUB1
+PROLIF15,Proliferation,Tumour state,PLK1
+PROLIF15,Proliferation,Tumour state,CCNB1
+PROLIF15,Proliferation,Tumour state,MCM2
+PROLIF15,Proliferation,Tumour state,MCM6

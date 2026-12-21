@@ -1,0 +1,185 @@
+{
+ "A": {
+  "icons": [
+   "crowd",
+   "antibody",
+   "capsule",
+   "scalpel",
+   "lungs",
+   "microscope"
+  ],
+  "icon_pixels": {
+   "crowd": [
+    405,
+    290
+   ],
+   "antibody": [
+    262,
+    273
+   ],
+   "capsule": [
+    247,
+    247
+   ],
+   "scalpel": [
+    335,
+    326
+   ],
+   "lungs": [
+    348,
+    361
+   ],
+   "microscope": [
+    493,
+    604
+   ]
+  },
+  "patient_flow": {
+   "screened": 54,
+   "excluded": 21,
+   "included": 33,
+   "resected": 32,
+   "declined_surgery": 1,
+   "resected_off_protocol": 1,
+   "per_protocol": 31,
+   "adjuvant": 22,
+   "no_adjuvant": 9,
+   "adjuvant_io": 16,
+   "adjuvant_ctx": 1,
+   "adjuvant_ctx_io": 5
+  }
+ },
+ "B": {
+  "n": 31,
+  "n_per_category": {
+   "pCR": 1,
+   "MPR": 9,
+   "pPR": 12,
+   "NR": 9
+  },
+  "mpr_rate": "10/31",
+  "mpr_rate_pct": 32.3,
+  "patients_at_exactly_50pct": 0,
+  "irecist": {
+   "SD": 25,
+   "PR": 6
+  },
+  "metabolic": {
+   "No": 17,
+   "Yes": 14
+  },
+  "histology": {
+   "LUAD": 25,
+   "LUSC": 6
+  },
+  "mpr_with_stable_disease": 7,
+  "mpr_with_metabolic_response": 9,
+  "non_mpr_without_metabolic_response": 16
+ },
+ "C": {
+  "n_patients": 2,
+  "patients": {
+   "non": "NSCLC_P46",
+   "mpr": "NSCLC_P34"
+  },
+  "texts": {
+   "non": [
+    "Ø 23.6 → 22.9 mm",
+    "FDG uptake persists",
+    "RVT 62%"
+   ],
+   "mpr": [
+    "Ø 29.5 → 20.4 mm",
+    "FDG uptake decreased",
+    "RVT 4%"
+   ]
+  },
+  "he_field_um": [
+   500.0,
+   357.2
+  ],
+  "radiology_tile_box_px": {
+   "nonmpr_radiology.png:base:ct": [
+    399,
+    171,
+    1555,
+    997
+   ],
+   "nonmpr_radiology.png:base:pet": [
+    317,
+    1047,
+    1354,
+    1788
+   ],
+   "nonmpr_radiology.png:surg:ct": [
+    2031,
+    174,
+    3180,
+    995
+   ],
+   "nonmpr_radiology.png:surg:pet": [
+    1950,
+    1101,
+    2981,
+    1837
+   ],
+   "mpr_radiology.png:base:ct": [
+    49,
+    185,
+    1498,
+    1220
+   ],
+   "mpr_radiology.png:base:pet": [
+    244,
+    1299,
+    1400,
+    2125
+   ],
+   "mpr_radiology.png:surg:ct": [
+    1683,
+    190,
+    3120,
+    1216
+   ],
+   "mpr_radiology.png:surg:pet": [
+    1950,
+    1438,
+    3096,
+    2257
+   ]
+  }
+ },
+ "D": {
+  "n": 31,
+  "n_per_category": {
+   "pCR": 1,
+   "MPR": 9,
+   "pPR": 12,
+   "NR": 9
+  },
+  "spearman_rho_vs_rvt": 0.698,
+  "spearman_p": 1.283432622511685e-05,
+  "median_change_mpr": -63.7,
+  "median_change_non_mpr": -12.5,
+  "mann_whitney_p": 0.0016,
+  "n_at_or_below_minus50": 11
+ },
+ "E": {
+  "n": 29,
+  "n_per_category": {
+   "pCR": 1,
+   "MPR": 8,
+   "pPR": 12,
+   "NR": 8
+  },
+  "n_without_scan_pair": 2,
+  "youden_cutoff": 0.1694,
+  "youden_cutoff_from_scores": 0.1696,
+  "spearman_rho_vs_rvt": -0.697,
+  "spearman_p": 2.6348417018567108e-05,
+  "n_at_or_above_cutoff": 10,
+  "mpr_at_or_above_cutoff": 9,
+  "median_score_pPR": -1.3,
+  "median_score_NR": -1.13
+ }
+}

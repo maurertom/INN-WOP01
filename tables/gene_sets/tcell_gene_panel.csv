@@ -1,0 +1,234 @@
+block,gene
+T cell identity,CD3D
+T cell identity,CD3E
+T cell identity,CD3G
+T cell identity,CD2
+T cell identity,TRAC
+T cell identity,TRBC2
+T cell identity,CD4
+T cell identity,CD8A
+T cell identity,CD8B
+T cell identity,FOXP3
+T cell identity,IL2RA
+T cell identity,IKZF2
+naive / stem-like,TCF7
+naive / stem-like,LEF1
+naive / stem-like,SELL
+naive / stem-like,CCR7
+naive / stem-like,IL7R
+naive / stem-like,SLAMF6
+naive / stem-like,BACH2
+naive / stem-like,MYB
+naive / stem-like,ID3
+naive / stem-like,S1PR1
+naive / stem-like,KLF2
+naive / stem-like,NELL2
+naive / stem-like,MAL
+naive / stem-like,NOSIP
+cytotoxicity,GZMA
+cytotoxicity,GZMB
+cytotoxicity,GZMH
+cytotoxicity,GZMK
+cytotoxicity,GZMM
+cytotoxicity,PRF1
+cytotoxicity,GNLY
+cytotoxicity,NKG7
+cytotoxicity,KLRD1
+cytotoxicity,KLRG1
+cytotoxicity,CTSW
+cytotoxicity,CST7
+cytotoxicity,FASLG
+cytotoxicity,FGFBP2
+effector cytokines,IFNG
+effector cytokines,TNF
+effector cytokines,IL2
+effector cytokines,CSF2
+effector cytokines,IL21
+effector cytokines,IL10
+effector cytokines,TGFB1
+effector cytokines,LTA
+effector cytokines,LTB
+effector cytokines,IL17A
+effector cytokines,IL32
+inhibitory checkpoints (pembro axis),PDCD1
+inhibitory checkpoints (pembro axis),CD274
+inhibitory checkpoints (pembro axis),PDCD1LG2
+inhibitory checkpoints (pembro axis),CTLA4
+inhibitory checkpoints (pembro axis),LAG3
+inhibitory checkpoints (pembro axis),HAVCR2
+inhibitory checkpoints (pembro axis),TIGIT
+inhibitory checkpoints (pembro axis),CD96
+inhibitory checkpoints (pembro axis),BTLA
+inhibitory checkpoints (pembro axis),VSIR
+inhibitory checkpoints (pembro axis),CD160
+inhibitory checkpoints (pembro axis),CD244
+inhibitory checkpoints (pembro axis),CD101
+inhibitory checkpoints (pembro axis),KLRB1
+inhibitory checkpoints (pembro axis),KLRC1
+inhibitory checkpoints (pembro axis),LILRB1
+inhibitory checkpoints (pembro axis),CD200R1
+inhibitory checkpoints (pembro axis),TNFRSF14
+inhibitory checkpoints (pembro axis),LAYN
+inhibitory checkpoints (pembro axis),ENTPD1
+inhibitory checkpoints (pembro axis),NT5E
+inhibitory checkpoints (pembro axis),CD38
+inhibitory checkpoints (pembro axis),IDO1
+inhibitory checkpoints (pembro axis),LGALS9
+inhibitory checkpoints (pembro axis),CEACAM1
+checkpoint ligands & partners,CD48
+checkpoint ligands & partners,NECTIN2
+checkpoint ligands & partners,CD70
+checkpoint ligands & partners,TNFSF9
+checkpoint ligands & partners,BTN3A1
+checkpoint ligands & partners,BTN2A1
+checkpoint ligands & partners,SLAMF7
+checkpoint ligands & partners,KIR2DL1
+suppressive cytokine receptors,TGFBR2
+suppressive cytokine receptors,IL10RA
+suppressive cytokine receptors,IL2RB
+suppressive cytokine receptors,IFNGR1
+suppressive cytokine receptors,IFNGR2
+exhaustion TFs,TOX
+exhaustion TFs,TOX2
+exhaustion TFs,EOMES
+exhaustion TFs,PRDM1
+exhaustion TFs,NR4A1
+exhaustion TFs,NR4A2
+exhaustion TFs,BATF
+exhaustion TFs,ID2
+co-stimulation,ICOS
+co-stimulation,TNFRSF4
+co-stimulation,TNFRSF9
+co-stimulation,TNFRSF18
+co-stimulation,CD28
+co-stimulation,CD27
+co-stimulation,TNFSF8
+co-stimulation,CD40LG
+co-stimulation,SLAMF1
+co-stimulation,CD226
+tissue residency,ITGAE
+tissue residency,ITGA1
+tissue residency,CD69
+tissue residency,ZNF683
+tissue residency,CXCR6
+tissue residency,RGS1
+tissue residency,RUNX3
+tissue residency,DUSP6
+trafficking,CXCR3
+trafficking,CXCR4
+trafficking,CXCR5
+trafficking,CCR4
+trafficking,CCR5
+trafficking,CCR6
+trafficking,CX3CR1
+trafficking,S1PR5
+trafficking,SELPLG
+trafficking,ITGB1
+T-cell-derived chemokines,CXCL13
+T-cell-derived chemokines,CCL3
+T-cell-derived chemokines,CCL4
+T-cell-derived chemokines,CCL5
+T-cell-derived chemokines,XCL1
+T-cell-derived chemokines,XCL2
+type-I interferon (Aybey I),ISG15
+type-I interferon (Aybey I),IFI6
+type-I interferon (Aybey I),IFI27
+type-I interferon (Aybey I),IFIT1
+type-I interferon (Aybey I),IFIT3
+type-I interferon (Aybey I),MX1
+type-I interferon (Aybey I),MX2
+type-I interferon (Aybey I),OAS1
+type-I interferon (Aybey I),OAS2
+type-I interferon (Aybey I),OASL
+type-I interferon (Aybey I),RSAD2
+type-I interferon (Aybey I),USP18
+type-I interferon (Aybey I),HERC5
+type-I interferon (Aybey I),HERC6
+type-I interferon (Aybey I),CMPK2
+type-I interferon (Aybey I),LY6E
+type-I interferon (Aybey I),XAF1
+type-I interferon (Aybey I),IRF7
+type-I interferon (Aybey I),STAT2
+type-II interferon (Aybey II / IFN-g),CXCL9
+type-II interferon (Aybey II / IFN-g),CXCL10
+type-II interferon (Aybey II / IFN-g),CXCL11
+type-II interferon (Aybey II / IFN-g),GBP1
+type-II interferon (Aybey II / IFN-g),GBP2
+type-II interferon (Aybey II / IFN-g),GBP5
+type-II interferon (Aybey II / IFN-g),ICAM1
+type-II interferon (Aybey II / IFN-g),IRF1
+type-II interferon (Aybey II / IFN-g),STAT1
+type-II interferon (Aybey II / IFN-g),TAP1
+type-II interferon (Aybey II / IFN-g),PSMB9
+type-II interferon (Aybey II / IFN-g),NLRC5
+type-II interferon (Aybey II / IFN-g),SOCS1
+type-II interferon (Aybey II / IFN-g),CIITA
+MHC-II (T-cell activation),CD74
+MHC-II (T-cell activation),HLA-DRA
+MHC-II (T-cell activation),HLA-DRB1
+MHC-II (T-cell activation),HLA-DPA1
+MHC-II (T-cell activation),HLA-DPB1
+MHC-II (T-cell activation),HLA-DQA1
+MHC-II (T-cell activation),HLA-DMA
+Treg programme,CCR8
+Treg programme,IL1R2
+Treg programme,TNFRSF1B
+Treg programme,EBI3
+Treg programme,MAGEH1
+Treg programme,IRF4
+Treg programme,LGALS1
+Tfh / B-cell help,BCL6
+Tfh / B-cell help,MAF
+Tfh / B-cell help,POU2AF1
+Tfh / B-cell help,ASCL2
+Tfh / B-cell help,CD200
+Tfh / B-cell help,TNFSF13B
+proliferation,MKI67
+proliferation,TOP2A
+proliferation,STMN1
+proliferation,PCNA
+proliferation,TYMS
+proliferation,CCNB1
+proliferation,CDK1
+proliferation,BIRC5
+proliferation,UBE2C
+proliferation,RRM2
+proliferation,HMGB2
+survival / apoptosis,BCL2
+survival / apoptosis,BCL2L11
+survival / apoptosis,MCL1
+survival / apoptosis,BAX
+survival / apoptosis,FAS
+survival / apoptosis,CASP3
+survival / apoptosis,TNFAIP3
+lenvatinib targets (RTK / angiogenic),FLT1
+lenvatinib targets (RTK / angiogenic),KDR
+lenvatinib targets (RTK / angiogenic),FLT4
+lenvatinib targets (RTK / angiogenic),FGFR1
+lenvatinib targets (RTK / angiogenic),FGFR2
+lenvatinib targets (RTK / angiogenic),FGFR3
+lenvatinib targets (RTK / angiogenic),FGFR4
+lenvatinib targets (RTK / angiogenic),RET
+lenvatinib targets (RTK / angiogenic),KIT
+lenvatinib targets (RTK / angiogenic),PDGFRA
+lenvatinib targets (RTK / angiogenic),PDGFRB
+lenvatinib targets (RTK / angiogenic),NRP1
+lenvatinib targets (RTK / angiogenic),NRP2
+lenvatinib targets (RTK / angiogenic),VEGFA
+lenvatinib targets (RTK / angiogenic),VEGFB
+lenvatinib targets (RTK / angiogenic),PGF
+lenvatinib targets (RTK / angiogenic),HIF1A
+QC stress (artefact control),HSPA1A
+QC stress (artefact control),HSPA1B
+QC stress (artefact control),DNAJB1
+QC stress (artefact control),JUN
+QC stress (artefact control),FOS
+QC stress (artefact control),FOSB
+QC stress (artefact control),EGR1
+QC stress (artefact control),ZFP36
+housekeeping (must be flat),ACTB
+housekeeping (must be flat),GAPDH
+housekeeping (must be flat),B2M
+housekeeping (must be flat),RPL13A
+housekeeping (must be flat),TPT1
+housekeeping (must be flat),UBC

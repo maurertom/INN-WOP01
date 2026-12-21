@@ -1,0 +1,539 @@
+{
+ "A": {
+  "n_cells": 88192,
+  "n_samples": 58,
+  "n_patients": 50,
+  "cells_by_tissue": {
+   "CB": 4580,
+   "GG": 53346,
+   "TU": 30266
+  },
+  "samples_by_tissue": {
+   "CB": 11,
+   "GG": 47,
+   "TU": 44
+  },
+  "tumor_samples_per_group": {
+   "not treated": 16,
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "min_tumor_neutrophils": 20,
+  "mean_of_per_sample_fractions_pct": {
+   "Treatment-naive": {
+    "Neutrophil Progenitors": 0.2,
+    "NAN Classical": 6.8,
+    "NAN Mature": 33.2,
+    "NAN Interferon": 15.4,
+    "TAN Interferon": 3.2,
+    "TAN MHC-II": 11.6,
+    "TAN Angiogenic": 29.5
+   },
+   "non-MPR": {
+    "Neutrophil Progenitors": 0.6,
+    "NAN Classical": 12.4,
+    "NAN Mature": 33.4,
+    "NAN Interferon": 13.8,
+    "TAN Interferon": 1.8,
+    "TAN MHC-II": 20.9,
+    "TAN Angiogenic": 17.2
+   },
+   "MPR": {
+    "Neutrophil Progenitors": 0.7,
+    "NAN Classical": 22.5,
+    "NAN Mature": 45.4,
+    "NAN Interferon": 11.6,
+    "TAN Interferon": 0.4,
+    "TAN MHC-II": 7.6,
+    "TAN Angiogenic": 11.8
+   }
+  }
+ },
+ "B": {
+  "n_cells": 30266,
+  "n_samples": 44,
+  "n_genes": 28,
+  "genes_peaking_in_own_state": 28,
+  "genes": {
+   "Neutrophil Progenitors": [
+    "MPO",
+    "LTF",
+    "BPI",
+    "CEACAM8"
+   ],
+   "NAN Classical": [
+    "S100A12",
+    "MME",
+    "CR1",
+    "MMP9"
+   ],
+   "NAN Mature": [
+    "ADGRE2",
+    "THBD",
+    "CASS4",
+    "PLAUR"
+   ],
+   "NAN Interferon": [
+    "GBP2",
+    "FFAR2",
+    "FGL2",
+    "VMP1"
+   ],
+   "TAN Interferon": [
+    "ISG15",
+    "RSAD2",
+    "IFIT1",
+    "MX1"
+   ],
+   "TAN MHC-II": [
+    "HLA-DRA",
+    "HLA-DQB1",
+    "ICAM1",
+    "CCL3"
+   ],
+   "TAN Angiogenic": [
+    "VEGFA",
+    "PLAU",
+    "PPIF",
+    "CCRL2"
+   ]
+  }
+ },
+ "C": {
+  "n_cells": 29151,
+  "n_samples": 42,
+  "n_patients": 42,
+  "n_transitions": 10,
+  "transition_confidence": {
+   "Neutrophil Progenitors -> NAN Classical": 0.062,
+   "NAN Classical -> NAN Mature": 0.823,
+   "NAN Classical -> NAN Interferon": 0.384,
+   "NAN Mature -> TAN MHC-II": 0.191,
+   "NAN Mature -> TAN Angiogenic": 0.412,
+   "NAN Interferon -> NAN Mature": 0.165,
+   "NAN Interferon -> TAN Interferon": 0.366,
+   "NAN Interferon -> TAN MHC-II": 0.171,
+   "TAN MHC-II -> TAN Interferon": 0.11,
+   "TAN MHC-II -> TAN Angiogenic": 0.226
+  },
+  "drawn_with_arrowhead": [
+   "Neutrophil Progenitors -> NAN Classical",
+   "NAN Classical -> NAN Mature",
+   "NAN Classical -> NAN Interferon",
+   "NAN Interferon -> TAN Interferon",
+   "NAN Mature -> TAN MHC-II",
+   "NAN Interferon -> TAN MHC-II",
+   "NAN Mature -> TAN Angiogenic"
+  ],
+  "drawn_two_headed": [
+   "TAN MHC-II <-> TAN Angiogenic"
+  ],
+  "drawn_without_head": [
+   "NAN Interferon - NAN Mature",
+   "TAN MHC-II - TAN Interferon"
+  ],
+  "arrows_with_same_direction_in_dynamical_model": "6 of 7",
+  "reversed_in_dynamical_model": [
+   "TAN MHC-II -> TAN Angiogenic",
+   "TAN MHC-II -> TAN Interferon"
+  ]
+ },
+ "D": {
+  "n_units": 177,
+  "n_samples": 42,
+  "min_cells_per_unit": 10,
+  "n_columns": 34,
+  "n_columns_scored": 35,
+  "not_drawn": [
+   "PD-1 co-inhibition"
+  ],
+  "columns_highest_in_own_state_by_t": 34,
+  "largest_q_of_own_state": 0.0071,
+  "columns_with_highest_mean_in_another_state": {
+   "Degranulation": "Neutrophil Progenitors",
+   "Response to fungus": "Neutrophil Progenitors",
+   "IRF3": "TAN Interferon",
+   "NF-kB": "TAN Interferon"
+  }
+ },
+ "E": {
+  "n_samples": {
+   "not treated": 16,
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "n_cells": {
+   "not treated": 10650,
+   "nonMPR": 14849,
+   "MPR": 4764
+  },
+  "weighting": "each sample weighs 1",
+  "density": {
+   "bins": 180,
+   "gaussian_sigma_bins": 5.0,
+   "bands_hold_share_of_group_density": [
+    0.9,
+    0.75,
+    0.5,
+    0.25
+   ],
+   "share_held_by_each_band_area": {
+    "Treatment-naive": [
+     0.9,
+     0.75,
+     0.5,
+     0.25
+    ],
+    "non-MPR": [
+     0.9,
+     0.75,
+     0.5,
+     0.2501
+    ],
+    "MPR": [
+     0.9,
+     0.75,
+     0.5,
+     0.2501
+    ]
+   },
+   "peak_relative_to_highest_map": {
+    "Treatment-naive": 0.765,
+    "non-MPR": 1.0,
+    "MPR": 0.969
+   }
+  },
+  "median_of_per_sample_fractions_pct": {
+   "Treatment-naive": {
+    "Neutrophil Progenitors": 0.0,
+    "NAN Classical": 4.7,
+    "NAN Mature": 25.8,
+    "NAN Interferon": 8.2,
+    "TAN Interferon": 0.5,
+    "TAN MHC-II": 7.5,
+    "TAN Angiogenic": 13.9
+   },
+   "non-MPR": {
+    "Neutrophil Progenitors": 0.2,
+    "NAN Classical": 10.9,
+    "NAN Mature": 33.4,
+    "NAN Interferon": 10.5,
+    "TAN Interferon": 0.7,
+    "TAN MHC-II": 18.5,
+    "TAN Angiogenic": 13.8
+   },
+   "MPR": {
+    "Neutrophil Progenitors": 0.3,
+    "NAN Classical": 28.4,
+    "NAN Mature": 43.2,
+    "NAN Interferon": 6.2,
+    "TAN Interferon": 0.0,
+    "TAN MHC-II": 3.5,
+    "TAN Angiogenic": 0.7
+   }
+  },
+  "sum_of_medians_pct": {
+   "Treatment-naive": 60.6,
+   "non-MPR": 88.1,
+   "MPR": 82.3
+  },
+  "tan_states_together_median_pct": {
+   "Treatment-naive": 37.6,
+   "non-MPR": 34.2,
+   "MPR": 3.5
+  },
+  "tan_states_together_q": {
+   "MPR vs non-MPR": 0.049,
+   "MPR vs treatment-naive": 0.049,
+   "non-MPR vs treatment-naive": 0.666
+  },
+  "top_sample_share_of_group_sum_pct": {
+   "MPR, TAN MHC-II": 55.9,
+   "MPR, TAN Angiogenic": 73.2
+  }
+ },
+ "F": {
+  "n": {
+   "not treated": 13,
+   "nonMPR": 16,
+   "MPR": 9
+  },
+  "median_pct_of_all_cells": {
+   "Treatment-naive": 0.258,
+   "non-MPR": 0.494,
+   "MPR": 0.095
+  },
+  "p": {
+   "Treatment-naive vs non-MPR": 0.13029868963438998,
+   "non-MPR vs MPR": 0.0016775862850038194,
+   "Treatment-naive vs MPR": 0.0026556990473244895
+  },
+  "q": {
+   "Treatment-naive vs non-MPR": 0.13029868963438998,
+   "non-MPR vs MPR": 0.003983548570986734,
+   "Treatment-naive vs MPR": 0.003983548570986734
+  },
+  "kruskal_wallis_p": 0.0011544626304667467,
+  "other_denominator_pct_of_neutrophils": {
+   "median": {
+    "Treatment-naive": 4.9,
+    "non-MPR": 8.15,
+    "MPR": 3.57
+   },
+   "p": {
+    "Treatment-naive vs non-MPR": 0.554,
+    "non-MPR vs MPR": 0.165,
+    "Treatment-naive vs MPR": 0.64
+   },
+   "q": {
+    "Treatment-naive vs non-MPR": 0.64,
+    "non-MPR vs MPR": 0.496,
+    "Treatment-naive vs MPR": 0.64
+   }
+  }
+ },
+ "G": {
+  "n_cells": 29033,
+  "n_samples": 42,
+  "cells_per_group": {
+   "not treated": 10642,
+   "nonMPR": 13664,
+   "MPR": 4727
+  },
+  "density": "pooled over cells",
+  "kde_bandwidth_factor": 0.1804,
+  "nan_tan_boundary": 0.4455,
+  "youden_j": 0.9326,
+  "n_genes": 87,
+  "n_labeled": 20,
+  "labeled_genes": [
+   "S100A8",
+   "SELL",
+   "MNDA",
+   "CXCR2",
+   "IRF1",
+   "LGALS9",
+   "HIF1A",
+   "CIITA",
+   "CD74",
+   "PDCD1LG2",
+   "HLA-DRA",
+   "ISG15",
+   "GBP5",
+   "GBP1",
+   "CD274",
+   "IDO1",
+   "PHACTR1",
+   "CXCL8",
+   "VEGFA",
+   "CXCR4"
+  ],
+  "late_genes_named": [
+   "VEGFA"
+  ],
+  "smoothing_cells": 250,
+  "per_sample_pct_cells_beyond_boundary": {
+   "median": {
+    "Treatment-naive": 37.4,
+    "non-MPR": 42.5,
+    "MPR": 4.8
+   },
+   "n": {
+    "not treated": 16,
+    "nonMPR": 16,
+    "MPR": 9
+   },
+   "p": {
+    "not treated->nonMPR": 0.985,
+    "not treated->MPR": 0.0188,
+    "nonMPR->MPR": 0.0253
+   },
+   "q": {
+    "not treated->nonMPR": 1.0,
+    "not treated->MPR": 0.0488,
+    "nonMPR->MPR": 0.0488
+   }
+  }
+ },
+ "H": {
+  "n_mpr": 9,
+  "n_non_mpr": 18,
+  "n_genes": 21995,
+  "genes_q_below_005": 1,
+  "genes_with_a_p_value": 21991,
+  "y_axis_ends_at": 5.0,
+  "q_005_at_minus_log10_p": 5.64,
+  "largest_program_gene_minus_log10_p": 4.46,
+  "beyond_the_axis": {
+   "GRIP1": {
+    "minus_log10_p": 5.71,
+    "q": 0.043,
+    "log2fc": -2.71,
+    "program_gene": false
+   }
+  },
+  "program_genes_q_below_005": 0,
+  "named_genes": [
+   "OLR1",
+   "MMP9",
+   "IDO1",
+   "CD274",
+   "CD86",
+   "CD74",
+   "OAS1",
+   "IFIT2",
+   "STAT2",
+   "CYBB",
+   "NCF1",
+   "LGALS9",
+   "SPP1",
+   "CXCR2",
+   "MME",
+   "FCGR3B"
+  ],
+  "picked_by_rule_not_named": {
+   "NECTIN2": {
+    "program": "Checkpoint",
+    "log2fc": 1.11,
+    "p": 0.0123,
+    "q": 0.71
+   }
+  },
+  "circled": {
+   "CD274": {
+    "log2fc": -1.38,
+    "p": 0.0284,
+    "q": 0.81
+   },
+   "IDO1": {
+    "log2fc": -2.34,
+    "p": 0.0078,
+    "q": 0.65
+   },
+   "LGALS9": {
+    "log2fc": -0.67,
+    "p": 0.0347,
+    "q": 0.81
+   },
+   "SPP1": {
+    "log2fc": -1.12,
+    "p": 0.1945,
+    "q": 0.97
+   },
+   "CXCR2": {
+    "log2fc": 0.4,
+    "p": 0.1036,
+    "q": 0.92
+   },
+   "MME": {
+    "log2fc": 0.21,
+    "p": 0.5492,
+    "q": 1.0
+   },
+   "FCGR3B": {
+    "log2fc": 0.09,
+    "p": 0.7092,
+    "q": 1.0
+   }
+  },
+  "programs": {
+   "Angiogenic": "Hypoxia and angiogenesis",
+   "Checkpoint": "Checkpoint and exhaustion",
+   "MHC class I": "Antigen presentation",
+   "MHC class II": "Antigen presentation",
+   "IFN-stimulated genes": "Interferon",
+   "IFN signaling": "Interferon",
+   "Maturation": "Granules and effector function",
+   "Granules, NETs, ROS": "Granules and effector function"
+  }
+ },
+ "I": {
+  "n_mpr": 9,
+  "n_non_mpr": 18,
+  "n_rows": 15,
+  "n_sets_scored": 84,
+  "n_sets_q_below_005": 31,
+  "rows_q_below_005": 13,
+  "family": "Benjamini-Hochberg across 84 sets",
+  "rows": {
+   "Degranulation (R)": {
+    "score": 4.65,
+    "q": 2e-05
+   },
+   "Azurophil (primary) granule": {
+    "score": 3.81,
+    "q": 0.000694
+   },
+   "Specific (secondary) granule": {
+    "score": 2.64,
+    "q": 0.0264
+   },
+   "IFN feedback (SOCS, USP18)": {
+    "score": -3.47,
+    "q": 0.0023
+   },
+   "Type II IFN (Aybey)": {
+    "score": -3.9,
+    "q": 0.000499
+   },
+   "NF-κB (P)": {
+    "score": -8.12,
+    "q": 7.01e-15
+   },
+   "Type I IFN (Aybey)": {
+    "score": -9.8,
+    "q": 2.57e-21
+   },
+   "JAK-STAT (P)": {
+    "score": -19.49,
+    "q": 0.0
+   },
+   "MHC class I and loading": {
+    "score": -2.37,
+    "q": 0.0481
+   },
+   "MHC class II": {
+    "score": -3.4,
+    "q": 0.00288
+   },
+   "OXPHOS (H)": {
+    "score": 3.14,
+    "q": 0.00651
+   },
+   "Angiogenesis (H)": {
+    "score": -2.94,
+    "q": 0.0119
+   },
+   "Neg. immune regulation (GO)": {
+    "score": -3.22,
+    "q": 0.00508
+   },
+   "FcγR phagocytosis (R)": {
+    "score": 1.8,
+    "q": 0.148
+   },
+   "Leukocyte immunity (GO)": {
+    "score": 0.79,
+    "q": 0.574
+   }
+  },
+  "rows_drawn_although_not_significant": [
+   "FcγR phagocytosis (R)",
+   "Leukocyte immunity (GO)"
+  ],
+  "rows_expressed_mainly_outside_neutrophils": [
+   "MHC class II",
+   "OXPHOS (H)",
+   "Angiogenesis (H)"
+  ],
+  "housekeeping_control_not_drawn": 2.01,
+  "block_family": {
+   "Core function": "Granules and effector function",
+   "Interferon, inflammation": "Interferon",
+   "Antigen presentation": "Antigen presentation",
+   "Angiogenesis, metabolism": "Hypoxia and angiogenesis",
+   "Checkpoint, suppression": "Checkpoint and exhaustion",
+   "Responder direction": "Immune activation"
+  }
+ }
+}

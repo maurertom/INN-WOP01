@@ -1,0 +1,36 @@
+label,block,collection,set
+IFN-α response (H),Interferon,hallmark,INTERFERON_ALPHA_RESPONSE
+IFN-γ response (H),Interferon,hallmark,INTERFERON_GAMMA_RESPONSE
+Type-I IFN · Aybey,Interferon,interferon_signatures,aybey_ifn_I
+Type-II IFN · Aybey,Interferon,interferon_signatures,aybey_ifn_II
+ISG core (Benci-like),Interferon,tcell_signatures,isg_type1
+IFN receptors / JAK-STAT,Interferon,interferon_signatures,ifn_machinery
+IFN brakes (SOCS/USP18),Interferon,interferon_signatures,ifn_brakes
+JAK-STAT (P),Interferon,progeny_top500,JAK-STAT
+Cytotoxic granule,Effector function,tcell_signatures,cytotoxicity
+GZMK⁺ cytokine effector,Effector function,tcell_signatures,cytokine_eff
+T-cell-mediated cytotoxicity (GO),Effector function,msigdb_tcell,GOBP_T_CELL_MEDIATED_CYTOTOXICITY
+Allograft rejection (H),Effector function,hallmark,ALLOGRAFT_REJECTION
+Stem-like / Tpex,Differentiation,tcell_signatures,stem_like
+Naive,Differentiation,tcell_signatures,naive
+Tissue residency (Trm),Differentiation,tcell_signatures,trm
+Terminal exhaustion,Exhaustion & checkpoint,tcell_signatures,terminal_exh
+Exhausted CD8 (GSE9650),Exhaustion & checkpoint,msigdb_tcell,GSE9650_EFFECTOR_VS_EXHAUSTED_CD8_TCELL_DN
+Inhibitory checkpoints,Exhaustion & checkpoint,tcell_programs,Exhaustion / checkpoint
+Treg program,Regulatory & suppression,tcell_programs,Regulatory / Treg
+Treg differentiation (GO),Regulatory & suppression,msigdb_tcell,GOBP_REGULATORY_T_CELL_DIFFERENTIATION
+TGF-β signaling (H),Regulatory & suppression,hallmark,TGF_BETA_SIGNALING
+TGFb (P),Regulatory & suppression,progeny_top500,TGFb
+E2F targets (H),Proliferation & metabolism,hallmark,E2F_TARGETS
+G2M checkpoint (H),Proliferation & metabolism,hallmark,G2M_CHECKPOINT
+Oxidative phosphorylation (H),Proliferation & metabolism,hallmark,OXIDATIVE_PHOSPHORYLATION
+Glycolysis (H),Proliferation & metabolism,hallmark,GLYCOLYSIS
+IL-2 / STAT5 (H),Signaling,hallmark,IL2_STAT5_SIGNALING
+PI3K-AKT-mTOR (H),Signaling,hallmark,PI3K_AKT_MTOR_SIGNALING
+TNF-α via NF-κB (H),Signaling,hallmark,TNFA_SIGNALING_VIA_NFKB
+PI3K (P),Signaling,progeny_top500,PI3K
+Housekeeping (control),Controls,tcell_programs,Housekeeping
+Dissociation stress (control),Controls,tcell_programs,QC stress (dissociation)
+NK-like effector (FGFBP2+),Effector function,tcell_signatures,nk_like_effector
+Effector-memory differentiation,Differentiation,tcell_signatures,effector_memory
+TCR signaling machinery,Signaling,tcell_signatures,tcr_signaling

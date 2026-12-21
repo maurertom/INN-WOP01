@@ -1,0 +1,683 @@
+{
+ "A": {
+  "panel_id": "stool/selected_genera_by_response",
+  "n_patients": 24,
+  "n_per_group": {
+   "nonMPR": 16,
+   "MPR": 8
+  },
+  "upper_block": {
+   "genera": {
+    "Bifidobacterium": {
+     "n_up": 17,
+     "n_down": 7,
+     "p_core": 0.009575724601745605,
+     "q_core": 0.17053909528823125,
+     "q_scan883": 0.23110707239671185,
+     "median_pct_T1": 0.17608609634609124,
+     "median_pct_T3": 1.2941008856648197
+    },
+    "Clostridium": {
+     "n_up": 20,
+     "n_down": 4,
+     "p_core": 0.008714795112609863,
+     "q_core": 0.16296666860580444,
+     "q_scan883": 0.23110707239671185,
+     "median_pct_T1": 0.019099581757973112,
+     "median_pct_T3": 0.06438247200825266
+    },
+    "Intestinibacter": {
+     "n_up": 17,
+     "n_down": 7,
+     "p_core": 0.005897641181945801,
+     "q_core": 0.1581587791442871,
+     "q_scan883": 0.21159727573394777,
+     "median_pct_T1": 0.028551525281418168,
+     "median_pct_T3": 0.09107343807684254
+    },
+    "Eggerthella": {
+     "n_up": 19,
+     "n_down": 5,
+     "p_core": 0.0008462667465209961,
+     "q_core": 0.10550125439961751,
+     "q_scan883": 0.09363789217812675,
+     "median_pct_T1": 0.06301720083490447,
+     "median_pct_T3": 0.1559875647142535
+    },
+    "Anaerotruncus": {
+     "n_up": 19,
+     "n_down": 5,
+     "p_core": 0.006516098976135254,
+     "q_core": 0.1581587791442871,
+     "q_scan883": 0.2185563966631889,
+     "median_pct_T1": 0.03056978635842742,
+     "median_pct_T3": 0.06909553315653583
+    },
+    "Akkermansia": {
+     "n_up": 15,
+     "n_down": 9,
+     "p_core": 0.06910169124603271,
+     "q_core": 0.3780605988959744,
+     "q_scan883": 0.4615003679230896,
+     "median_pct_T1": 0.10678349055920736,
+     "median_pct_T3": 1.0653314562697531
+    },
+    "Streptococcus": {
+     "n_up": 12,
+     "n_down": 12,
+     "p_core": 0.6431422233581543,
+     "q_core": 0.9042676373531945,
+     "q_scan883": 0.8803076557159424,
+     "median_pct_T1": 0.33807878471563035,
+     "median_pct_T3": 0.37630951726253503
+    },
+    "Bacteroides": {
+     "n_up": 6,
+     "n_down": 18,
+     "p_core": 0.013779282569885254,
+     "q_core": 0.19820968004373404,
+     "q_scan883": 0.2285233736038208,
+     "median_pct_T1": 7.289059828358143,
+     "median_pct_T3": 4.477163672218819
+    },
+    "Prevotella": {
+     "n_up": 6,
+     "n_down": 18,
+     "p_core": 0.008714795112609863,
+     "q_core": 0.16296666860580444,
+     "q_scan883": 0.21159727573394777,
+     "median_pct_T1": 0.43489798688722425,
+     "median_pct_T3": 0.30112218287855175
+    },
+    "Oscillibacter": {
+     "n_up": 7,
+     "n_down": 17,
+     "p_core": 0.017870306968688965,
+     "q_core": 0.22278316020965575,
+     "q_scan883": 0.23110707239671185,
+     "median_pct_T1": 0.9577836243210006,
+     "median_pct_T3": 0.5749372529182181
+    },
+    "Lawsonibacter": {
+     "n_up": 5,
+     "n_down": 19,
+     "p_core": 0.0005675554275512695,
+     "q_core": 0.10550125439961751,
+     "q_scan883": 0.09363789217812675,
+     "median_pct_T1": 0.5852170828811438,
+     "median_pct_T3": 0.4570873233364109
+    },
+    "Flavonifractor": {
+     "n_up": 7,
+     "n_down": 17,
+     "p_core": 0.005330443382263184,
+     "q_core": 0.1581587791442871,
+     "q_scan883": 0.1734582930803299,
+     "median_pct_T1": 0.20904675714615062,
+     "median_pct_T3": 0.0879460050313175
+    },
+    "Agathobacter": {
+     "n_up": 7,
+     "n_down": 17,
+     "p_core": 0.036649227142333984,
+     "q_core": 0.31417304911512006,
+     "q_scan883": 0.3702651384549263,
+     "median_pct_T1": 2.663811216105477,
+     "median_pct_T3": 1.6967461319149315
+    }
+   },
+   "group": {
+    "name": "Bacteroidales_Eisenbergiella",
+    "median_change_pct_points": -4.123017930984345,
+    "n_up": 6,
+    "p": 0.008714795112609863,
+    "q": 0.043573975563049316
+   }
+  },
+  "lower_block": {
+   "genera": [
+    "Prevotella",
+    "Bacteroides",
+    "Agathobacter",
+    "Akkermansia",
+    "Streptococcus"
+   ],
+   "Prevotella|T1 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     0.951,
+     0.2935
+    ],
+    "cliffs_delta": -0.391,
+    "p": 0.13583,
+    "q": 0.5838
+   },
+   "Prevotella|T3 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     1.1575,
+     0.2595
+    ],
+    "cliffs_delta": -0.25,
+    "p": 0.35028,
+    "q": 0.5838
+   },
+   "Bacteroides|T1 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     5.8035,
+     10.233
+    ],
+    "cliffs_delta": 0.344,
+    "p": 0.19236,
+    "q": 0.5838
+   },
+   "Bacteroides|T3 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     6.628,
+     2.078
+    ],
+    "cliffs_delta": -0.203,
+    "p": 0.4523,
+    "q": 0.6461
+   },
+   "Agathobacter|T1 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     3.462,
+     1.221
+    ],
+    "cliffs_delta": -0.25,
+    "p": 0.35028,
+    "q": 0.5838
+   },
+   "Agathobacter|T3 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     2.6085,
+     0.523
+    ],
+    "cliffs_delta": -0.609,
+    "p": 0.01591,
+    "q": 0.1591
+   },
+   "Akkermansia|T1 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     0.0965,
+     0.106
+    ],
+    "cliffs_delta": -0.016,
+    "p": 0.97553,
+    "q": 0.9755
+   },
+   "Akkermansia|T3 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     0.6785,
+     1.0835
+    ],
+    "cliffs_delta": 0.148,
+    "p": 0.58138,
+    "q": 0.6779
+   },
+   "Streptococcus|T1 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     0.4055,
+     0.254
+    ],
+    "cliffs_delta": -0.25,
+    "p": 0.35028,
+    "q": 0.5838
+   },
+   "Streptococcus|T3 | nonMPR vs MPR": {
+    "n": [
+     16,
+     8
+    ],
+    "median": [
+     0.324,
+     0.395
+    ],
+    "cliffs_delta": 0.141,
+    "p": 0.61009,
+    "q": 0.6779
+   },
+   "test": "two-sided Mann-Whitney U"
+  }
+ },
+ "B": {
+  "panel_id": "stool/response_species_lollipops",
+  "n_patients": 24,
+  "n_per_group": {
+   "nonMPR": 16,
+   "MPR": 8
+  },
+  "n_rows_per_time_point": 15,
+  "T1": {
+   "n": [
+    16,
+    8
+   ],
+   "n_tests": 530,
+   "n_nominal_p_below_0_05": 9,
+   "expected_by_chance": 26.5,
+   "lowest_q": 0.992,
+   "q_below_0_05": [],
+   "lowest_p": [
+    {
+     "taxon": "Eubacterium_G sp000435815",
+     "log2fc": 1.5,
+     "p": 0.0064,
+     "q": 0.992
+    },
+    {
+     "taxon": "Butyricimonas sp019423345",
+     "log2fc": 2.39,
+     "p": 0.0077,
+     "q": 0.992
+    },
+    {
+     "taxon": "Blautia_A sp900120195",
+     "log2fc": -1.89,
+     "p": 0.0077,
+     "q": 0.992
+    },
+    {
+     "taxon": "Bacteroides nordii",
+     "log2fc": 1.49,
+     "p": 0.0156,
+     "q": 0.992
+    },
+    {
+     "taxon": "Dialister succinatiphilus",
+     "log2fc": 2.25,
+     "p": 0.0217,
+     "q": 0.992
+    }
+   ]
+  },
+  "T3": {
+   "n": [
+    16,
+    8
+   ],
+   "n_tests": 530,
+   "n_nominal_p_below_0_05": 37,
+   "expected_by_chance": 26.5,
+   "lowest_q": 0.467,
+   "q_below_0_05": [],
+   "lowest_p": [
+    {
+     "taxon": "Prevotella sp015074785",
+     "log2fc": -3.86,
+     "p": 0.0024,
+     "q": 0.467
+    },
+    {
+     "taxon": "Bilophila wadsworthia",
+     "log2fc": 3.88,
+     "p": 0.0024,
+     "q": 0.467
+    },
+    {
+     "taxon": "Prevotella copri_E",
+     "log2fc": -5.56,
+     "p": 0.0036,
+     "q": 0.467
+    },
+    {
+     "taxon": "Fusicatenibacter sp900543115",
+     "log2fc": 1.78,
+     "p": 0.0044,
+     "q": 0.467
+    },
+    {
+     "taxon": "Prevotella sinensis",
+     "log2fc": -4.04,
+     "p": 0.0044,
+     "q": 0.467
+    }
+   ]
+  },
+  "rows": {
+   "T1": [
+    {
+     "species": "Eubacterium_G sp000435815",
+     "log2fc": 1.5,
+     "p": 0.00643,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Butyricimonas sp019423345",
+     "log2fc": 2.39,
+     "p": 0.00773,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Blautia_A sp900120195",
+     "log2fc": -1.89,
+     "p": 0.00773,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Bacteroides nordii",
+     "log2fc": 1.49,
+     "p": 0.01557,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Dialister succinatiphilus",
+     "log2fc": 2.25,
+     "p": 0.02165,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Eubacterium_G ventriosum",
+     "log2fc": 1.21,
+     "p": 0.02165,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Prevotella sp900546535",
+     "log2fc": -2.77,
+     "p": 0.04022,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Bacteroides zhangwenhongii",
+     "log2fc": 1.5,
+     "p": 0.04657,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Evtepia gabavorous",
+     "log2fc": 4.44,
+     "p": 0.04657,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "CAG-882 sp003486385",
+     "log2fc": 0.75,
+     "p": 0.05373,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Ruminococcoides sp003438075",
+     "log2fc": -0.96,
+     "p": 0.05373,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Faecalibacillus faecis",
+     "log2fc": -1.7,
+     "p": 0.05373,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Scatomonas hejianensis",
+     "log2fc": -1.32,
+     "p": 0.05373,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Blautia_A sp003471165",
+     "log2fc": -1.13,
+     "p": 0.07084,
+     "q": 0.992,
+     "detected_in": 24
+    },
+    {
+     "species": "Blautia_A sp005848555",
+     "log2fc": 1.49,
+     "p": 0.07084,
+     "q": 0.992,
+     "detected_in": 24
+    }
+   ],
+   "T3": [
+    {
+     "species": "Prevotella sp015074785",
+     "log2fc": -3.86,
+     "p": 0.00244,
+     "q": 0.467,
+     "detected_in": 24
+    },
+    {
+     "species": "Bilophila wadsworthia",
+     "log2fc": 3.88,
+     "p": 0.00244,
+     "q": 0.467,
+     "detected_in": 24
+    },
+    {
+     "species": "Prevotella copri_E",
+     "log2fc": -5.56,
+     "p": 0.00362,
+     "q": 0.467,
+     "detected_in": 22
+    },
+    {
+     "species": "Fusicatenibacter sp900543115",
+     "log2fc": 1.78,
+     "p": 0.00441,
+     "q": 0.467,
+     "detected_in": 24
+    },
+    {
+     "species": "Prevotella sinensis",
+     "log2fc": -4.04,
+     "p": 0.00441,
+     "q": 0.467,
+     "detected_in": 24
+    },
+    {
+     "species": "Prevotella copri_G",
+     "log2fc": -5.82,
+     "p": 0.00532,
+     "q": 0.47,
+     "detected_in": 22
+    },
+    {
+     "species": "Prevotella copri_K",
+     "log2fc": -3.66,
+     "p": 0.00773,
+     "q": 0.513,
+     "detected_in": 24
+    },
+    {
+     "species": "Enterocloster excrementigallinarum",
+     "log2fc": 2.43,
+     "p": 0.01104,
+     "q": 0.513,
+     "detected_in": 24
+    },
+    {
+     "species": "Agathobacter sp000434275",
+     "log2fc": -1.44,
+     "p": 0.01104,
+     "q": 0.513,
+     "detected_in": 24
+    },
+    {
+     "species": "Prevotella copri_F",
+     "log2fc": -4.6,
+     "p": 0.01557,
+     "q": 0.513,
+     "detected_in": 23
+    },
+    {
+     "species": "Prevotella copri_B",
+     "log2fc": -2.93,
+     "p": 0.01557,
+     "q": 0.513,
+     "detected_in": 24
+    },
+    {
+     "species": "Lentihominibacter excrementipullorum",
+     "log2fc": 3.51,
+     "p": 0.01557,
+     "q": 0.513,
+     "detected_in": 24
+    },
+    {
+     "species": "Faecalicatena contorta",
+     "log2fc": 2.59,
+     "p": 0.01839,
+     "q": 0.513,
+     "detected_in": 24
+    },
+    {
+     "species": "Phocaeicola sp000434735",
+     "log2fc": -1.86,
+     "p": 0.01839,
+     "q": 0.513,
+     "detected_in": 24
+    },
+    {
+     "species": "Faecalimonas sp900556835",
+     "log2fc": 0.97,
+     "p": 0.01839,
+     "q": 0.513,
+     "detected_in": 24
+    }
+   ]
+  }
+ },
+ "C": {
+  "panel_id": "plasma_olink/granulopoiesis_proteins_t1_t3",
+  "n_patients": 23,
+  "median_T1": -0.1988,
+  "median_T3": 0.1385,
+  "patients_higher_T3": 16,
+  "p_wilcoxon_signed_rank": 0.01487,
+  "proteins": [
+   "CSF3",
+   "CSF3R",
+   "CSF2",
+   "CSF2RB",
+   "IL6",
+   "IL1B",
+   "KITLG",
+   "CEBPA",
+   "CEBPB",
+   "IL17A"
+  ],
+  "y_axis": {
+   "label": "Granulopoiesis (mean z of 10)",
+   "limits": [
+    -1.0,
+    1.68
+   ],
+   "ticks": [
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    1.5
+   ]
+  }
+ },
+ "D": {
+  "panel_id": "plasma_olink/granulopoiesis_score_by_stool_group",
+  "n": {
+   "Prevotella-high": 8,
+   "Prevotella-low": 8,
+   "MPR": 7
+  },
+  "median": {
+   "Prevotella-high": 0.0996,
+   "Prevotella-low": -0.4322,
+   "MPR": -0.3709
+  },
+  "p_mannwhitney_two_sided": {
+   "Prevotella-high vs Prevotella-low": 0.02813,
+   "Prevotella-high vs MPR": 0.05408,
+   "Prevotella-low vs MPR": 0.61259
+  },
+  "y_axis": {
+   "label": "Granulopoiesis (mean z of 10)",
+   "limits": [
+    -1.0,
+    1.68
+   ],
+   "ticks": [
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    1.5
+   ]
+  }
+ },
+ "E": {
+  "panel_id": "plasma_olink/granulocyte_module_by_response",
+  "module": "M04 (granulocyte-associated)",
+  "n": {
+   "non-MPR": 21,
+   "MPR": 9
+  },
+  "median": {
+   "non-MPR": {
+    "T1": -0.406,
+    "T3": 0.692,
+    "delta": 0.721
+   },
+   "MPR": {
+    "T1": -0.194,
+    "T3": -0.344,
+    "delta": -0.14
+   }
+  },
+  "p_paired_wilcoxon": {
+   "non-MPR": 0.000241,
+   "MPR": 0.91
+  },
+  "p_change_MPR_vs_nonMPR": 0.0374,
+  "q_change_bh_13_modules": 0.486
+ }
+}

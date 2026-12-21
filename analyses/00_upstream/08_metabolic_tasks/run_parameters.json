@@ -1,0 +1,26 @@
+{
+  "object": "/path/to/data/INNWOP/adata_epi_temp.h5ad",
+  "min_cells": 1,
+  "n_perm": 2000,
+  "fdr": 0.05,
+  "graph": "stored",
+  "out": "/path/to/data/INNWOP/12_Metabolism_ScCellFie/rerun_stored_min1",
+  "n_samples": 43,
+  "arms": {
+    "INNWOP": 26,
+    "naive": 17
+  },
+  "sccellfie": "0.4.8",
+  "smoothing_graph": "stored scVI kNN (k=20, across patients and arms), one pooled call \u2014 as drafted",
+  "sccellfie_db": {
+    "source": "https://github.com/earmingol/scCellFie/raw/refs/heads/main/task_data/homo_sapiens/",
+    "md5": {
+      "Rxn-Info-Recon2-2.json": "42d00547b2ad03ee61e1f29bb8cbf0fb",
+      "Task-Info.csv": "f2d446bdf6492fe07f75f2c48cdcabc9",
+      "Task_by_Rxn.csv": "45d3fe984cf9ada73ecdc76847ca148e",
+      "Task_by_Gene.csv": "9c3928f5ebddc50c1db87a6c3a196fe1",
+      "Rxn_by_Gene.csv": "f5a2caf813417b6b5b38f126602a1506",
+      "Thresholds.csv": "c42e53b7807c8282aea7825b64cd4e6b"
+    }
+  }
+}

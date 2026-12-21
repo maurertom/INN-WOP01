@@ -1,0 +1,344 @@
+{
+ "A": {
+  "panel_id": "neutrophil_pdl1_ifng/cd274_residual_given_ifng_supply",
+  "n": {
+   "not treated": 16,
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "n_fit": 43,
+  "fit": {
+   "slope": 0.6527,
+   "intercept": 1.3038
+  },
+  "residual_median": {
+   "nonMPR": 0.65,
+   "MPR": -1.43
+  },
+  "p": 0.0051,
+  "cliffs_delta": -0.68
+ },
+ "B": {
+  "panel_id": "neutrophil_pdl1_ifng/cd274_ifng_not_gmcsf",
+  "n": 30,
+  "n_per_group": {
+   "not treated": 12,
+   "nonMPR": 15,
+   "MPR": 3
+  },
+  "tests": {
+   "CD274 vs IFN-γ": {
+    "rho": 0.733,
+    "p": 4.2e-06,
+    "pearson_r": 0.666,
+    "r2": 0.444,
+    "housekeeping": [
+     -0.4,
+     0.04
+    ]
+   },
+   "CD274 vs GM-CSF": {
+    "rho": 0.199,
+    "p": 0.29,
+    "pearson_r": 0.054,
+    "r2": 0.003,
+    "housekeeping": [
+     -0.25,
+     0.26
+    ]
+   },
+   "residual vs GM-CSF": {
+    "rho": -0.189,
+    "p": 0.32,
+    "pearson_r": -0.154,
+    "r2": 0.024,
+    "housekeeping": null
+   }
+  },
+  "csf2_counts_per_tumor_median": 45.0
+ },
+ "C": {
+  "panel_id": "neutrophil_pdl1_ifng/ifng_response_near_t_cells",
+  "contrasts": {
+   "left": "T cell near",
+   "right": "IFNG+ T cell near"
+  },
+  "genes": {
+   "Neutrophil": [
+    "CXCL9",
+    "GBP1",
+    "GBP5",
+    "IDO1",
+    "IRF1",
+    "NLRC5",
+    "STAT1",
+    "TAP1",
+    "TAP2"
+   ],
+   "Monocyte": [
+    "CXCL10",
+    "CXCL9",
+    "GBP1",
+    "GBP5",
+    "IDO1",
+    "IRF1",
+    "NLRC5",
+    "SOCS1",
+    "STAT1",
+    "TAP1",
+    "TAP2"
+   ],
+   "Mac CXCL9": [
+    "CXCL10",
+    "CXCL9",
+    "GBP1",
+    "GBP5",
+    "IDO1",
+    "IRF1",
+    "NLRC5",
+    "SOCS1",
+    "STAT1",
+    "TAP1",
+    "TAP2"
+   ]
+  },
+  "per_cell_type": {
+   "left": {
+    "Neutrophil": {
+     "n": 32,
+     "median_log2": 0.3232,
+     "fold": 1.2511,
+     "patients_higher": 25,
+     "p": 0.0002,
+     "null": [
+      -0.212,
+      0.325
+     ],
+     "null_percentile": 97.3,
+     "p_null": 0.0775,
+     "housekeeping_median_log2": 0.0309,
+     "housekeeping_p": 0.6247,
+     "cells_near": 34544,
+     "cells_far": 20151
+    },
+    "Monocyte": {
+     "n": 19,
+     "median_log2": 0.6301,
+     "fold": 1.5477,
+     "patients_higher": 17,
+     "p": 0.0008,
+     "null": [
+      -0.123,
+      0.195
+     ],
+     "null_percentile": 100.0,
+     "p_null": 0.0005,
+     "housekeeping_median_log2": -0.0074,
+     "housekeeping_p": 0.6226,
+     "cells_near": 19460,
+     "cells_far": 1462
+    },
+    "Mac CXCL9": {
+     "n": 19,
+     "median_log2": 0.9854,
+     "fold": 1.9799,
+     "patients_higher": 17,
+     "p": 0.0003,
+     "null": [
+      -0.154,
+      0.252
+     ],
+     "null_percentile": 100.0,
+     "p_null": 0.0005,
+     "housekeeping_median_log2": 0.0325,
+     "housekeeping_p": 0.768,
+     "cells_near": 20741,
+     "cells_far": 1191
+    }
+   },
+   "right": {
+    "Neutrophil": {
+     "n": 19,
+     "median_log2": 0.1392,
+     "fold": 1.1013,
+     "patients_higher": 13,
+     "p": 0.0323,
+     "null": [
+      -0.186,
+      0.136
+     ],
+     "null_percentile": 97.75,
+     "p_null": 0.052,
+     "housekeeping_median_log2": 0.073,
+     "housekeeping_p": 0.953,
+     "cells_near": 2060,
+     "cells_far": 27513
+    },
+    "Monocyte": {
+     "n": 22,
+     "median_log2": 0.651,
+     "fold": 1.5703,
+     "patients_higher": 21,
+     "p": 0.0,
+     "null": [
+      -0.102,
+      0.095
+     ],
+     "null_percentile": 100.0,
+     "p_null": 0.0005,
+     "housekeeping_median_log2": 0.0383,
+     "housekeeping_p": 0.5879,
+     "cells_near": 2727,
+     "cells_far": 26666
+    },
+    "Mac CXCL9": {
+     "n": 25,
+     "median_log2": 0.699,
+     "fold": 1.6234,
+     "patients_higher": 22,
+     "p": 0.0,
+     "null": [
+      -0.148,
+      0.131
+     ],
+     "null_percentile": 100.0,
+     "p_null": 0.0005,
+     "housekeeping_median_log2": 0.0247,
+     "housekeeping_p": 0.615,
+     "cells_near": 11712,
+     "cells_far": 42827
+    }
+   }
+  }
+ },
+ "D": {
+  "panel_id": "neutrophil_pdl1_ifng/t_cells_near_cd274_neutrophils",
+  "neutrophils": 95529,
+  "cd274_pos_neutrophils": 1306,
+  "cd274_pos_used_after_matching": 1226,
+  "mean_transcripts_pos_vs_weighted_neg": [
+   107.1,
+   106.9
+  ],
+  "n_patients": 15,
+  "min_cd274_pos_per_patient": 10,
+  "groups_descriptive": {
+   "Treatment-naive": 3,
+   "non-MPR": 10,
+   "MPR": 2
+  },
+  "median_T_cells_within_30um": {
+   "cd274_pos": 2.18,
+   "cd274_neg_matched": 2.15
+  },
+  "median_log2_ratio": 0.303,
+  "patients_higher": 12,
+  "p_wilcoxon": 0.0413,
+  "q_BH_10_readouts": 0.206
+ },
+ "E": {
+  "panel_id": "neutrophil_pdl1_ifng/cd274_neighbors_vs_rare_genes",
+  "readouts": {
+   "T cells": {
+    "median_log2": 0.303,
+    "p": 0.0413,
+    "q": 0.206,
+    "pct_of_rare_genes": 100.0
+   },
+   "CD8$^{+}$ T cells": {
+    "median_log2": 0.209,
+    "p": 0.0103,
+    "q": 0.103,
+    "pct_of_rare_genes": 97.2
+   },
+   "CD4$^{+}$ T cells": {
+    "median_log2": 0.3,
+    "p": 0.0833,
+    "q": 0.278,
+    "pct_of_rare_genes": 99.2
+   },
+   "$\\it{IFNG}$$^{+}$ T cells": {
+    "median_log2": 0.0,
+    "p": 0.9032,
+    "q": 0.903,
+    "pct_of_rare_genes": 87.6
+   },
+   "CXCL9$^{+}$ TAM": {
+    "median_log2": 0.164,
+    "p": 0.3028,
+    "q": 0.413,
+    "pct_of_rare_genes": 89.6
+   },
+   "Dendritic cells": {
+    "median_log2": 0.162,
+    "p": 0.2293,
+    "q": 0.382,
+    "pct_of_rare_genes": 93.2
+   },
+   "Classical mono.": {
+    "median_log2": 0.242,
+    "p": 0.1688,
+    "q": 0.338,
+    "pct_of_rare_genes": 95.6
+   },
+   "Epithelial cells": {
+    "median_log2": -0.044,
+    "p": 0.3303,
+    "q": 0.413,
+    "pct_of_rare_genes": 43.8
+   },
+   "All cells": {
+    "median_log2": 0.003,
+    "p": 0.6788,
+    "q": 0.754,
+    "pct_of_rare_genes": 55.8
+   }
+  },
+  "rare_genes": 251,
+  "distance_to_nearest_T_cell": {
+   "median_um": -0.93,
+   "p": 0.135
+  },
+  "rare_gene_distribution": {
+   "cd274_t_cells_log2": 0.303,
+   "rare_genes_at_or_above": 0,
+   "percentile": 100.0,
+   "rare_gene_median": -0.065,
+   "rare_gene_central_95": [
+    -0.3,
+    0.18
+   ]
+  }
+ },
+ "F": {
+  "panel_id": "neutrophil_pdl1_ifng/cd274_neutrophil_example_field_i",
+  "fields": {
+   "i": {
+    "section": "NSCLC_P36",
+    "patient": "NSCLC_P36",
+    "group_descriptive": "nonMPR",
+    "field_um": 100.0,
+    "centre": [
+     4986.4,
+     6511.9
+    ],
+    "t_cells_within_30um_of_centre": 14,
+    "cd274_transcripts_in_centre": 2,
+    "cd274_neg_neutrophils_without_t_cell_in_field": 1
+   },
+   "ii": {
+    "section": "NSCLC_P8",
+    "patient": "NSCLC_P8",
+    "group_descriptive": "not treated",
+    "field_um": 100.0,
+    "centre": [
+     20601.6,
+     979.6
+    ],
+    "t_cells_within_30um_of_centre": 11,
+    "cd274_transcripts_in_centre": 1,
+    "cd274_neg_neutrophils_without_t_cell_in_field": 4
+   }
+  }
+ }
+}

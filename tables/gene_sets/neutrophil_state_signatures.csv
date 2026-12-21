@@ -1,0 +1,102 @@
+state,gene
+Neutrophil Progenitors,LYZ
+Neutrophil Progenitors,BPI
+Neutrophil Progenitors,LTF
+Neutrophil Progenitors,PKM
+Neutrophil Progenitors,HMGN2
+Neutrophil Progenitors,CD24
+Neutrophil Progenitors,CEACAM8
+Neutrophil Progenitors,STOM
+Neutrophil Progenitors,EMB
+Neutrophil Progenitors,ANXA1
+NAN Classical,S100A12
+NAN Classical,MME
+NAN Classical,S100A6
+NAN Classical,MEGF9
+NAN Classical,MMP9
+NAN Classical,QPCT
+NAN Classical,CRISPLD2
+NAN Classical,VNN2
+NAN Classical,CR1
+NAN Classical,ADAM19
+NAN Classical,CMTM2
+NAN Classical,USP10
+NAN Classical,F5
+NAN Classical,MAP4K4
+NAN Classical,MGAM
+NAN Mature,CPPED1
+NAN Mature,ADGRE2
+NAN Mature,PLAUR
+NAN Mature,SCLT1
+NAN Mature,PECAM1
+NAN Mature,AMPD2
+NAN Mature,ARHGEF40
+NAN Mature,THBD
+NAN Mature,CASS4
+NAN Mature,MPZL1
+NAN Mature,LINC02289
+NAN high MT,PTMA
+NAN high MT,TRBC2
+NAN high MT,ETS1
+NAN high MT,CCL5
+NAN high MT,CD2
+NAN high MT,FYN
+NAN high MT,ARL4C
+NAN high MT,TRBC1
+NAN high MT,SKAP1
+NAN high MT,GNLY
+NAN high MT,CD3E
+NAN high MT,CNOT6L
+NAN high MT,AHNAK
+NAN high MT,SOD1
+NAN high MT,PYHIN1
+NAN Interferon,GBP2
+NAN Interferon,SMCHD1
+NAN Interferon,FFAR2
+NAN Interferon,FGL2
+NAN Interferon,VMP1
+NAN Interferon,KCNJ15
+NAN Interferon,TUT7
+NAN Interferon,USP15
+NAN Interferon,CREB5
+NAN Interferon,SLC25A37
+TAN Interferon,IFIT3
+TAN Interferon,MX1
+TAN Interferon,CREM
+TAN Interferon,CXCL16
+TAN Interferon,PARP14
+TAN Interferon,RSAD2
+TAN Interferon,IL1RN
+TAN Interferon,IFIT2
+TAN Interferon,IFITM3
+TAN Interferon,IFIT1
+TAN 1,HLA-DRA
+TAN 1,ICAM1
+TAN 1,CCL3
+TAN 1,P2RY14
+TAN 1,ACSL5
+TAN 1,MAILR
+TAN 1,FCGR2B
+TAN 1,GSAP
+TAN 1,TANK
+TAN 1,SNX10
+TAN 1,HLA-DQB1
+TAN 1,PTPN12
+TAN 1,KCNJ2
+TAN 1,ARFIP1
+TAN 1,TNFAIP2
+TAN Angiogenic,VEGFA
+TAN Angiogenic,PHACTR1
+TAN Angiogenic,CCRL2
+TAN Angiogenic,PPIF
+TAN Angiogenic,PLAU
+TAN Angiogenic,RAB20
+TAN Angiogenic,HIF1A-AS3
+TAN Angiogenic,SGK1
+TAN Angiogenic,GNPDA1
+TAN Angiogenic,HCAR2
+TAN Angiogenic,MGAT1
+TAN Angiogenic,PLEKHB2
+TAN Angiogenic,RALGDS
+TAN Angiogenic,FAM210A
+TAN Angiogenic,PLPP3

@@ -1,0 +1,52 @@
+cluster,label,markers
+0,Monocytes/Macrophages,HLA-DRA CD74 C1QC
+1,Neutrophils,CSF3R CXCR2 S100A8 S100A9
+2,T cells,CD40LG CCR7 TRBC1
+3,T cells,CD8A GZMK EOMES
+4,B cells,MS4A1 CD79A
+5,unknown,LSAMP LRMDA
+6,NK cells,NKG7 GNLY FCGR3A
+7,Monocytes/Macrophages,HLA-DRA CD74 FTH1
+8,T cells,CD8A NKG7 TRGC2
+9,Monocytes/Macrophages,FCN1 S100A4 VCAN
+10,T cells,CD40LG THEMIS TRBC1
+11,T cells,FOXP3 TIGIT CTLA4
+12,Monocytes/Macrophages,C1QB MRC1 MSR1
+13,T cells,CD8A TRGC2 KLRD1
+14,T cells,CD8A GZMA CTLA4
+15,Neutrophils,CSF3R CXCL8 FCGR3B
+16,Epithelial,EPCAM KRT8 KRT19
+17,Plasma cells,JCHAIN IGKC XBP1
+18,T cells,CD40LG TIGIT ICOS
+19,T cells,CD247 THEMIS STAT4
+20,Monocytes/Macrophages,FTL HLA-DRA MRC1
+21,Monocytes/Macrophages,C1QC C1QB HLA-DRA
+22,T cells,TRDC KLRD1 NKG7
+23,Mast cells,TPSB2 CPA3 MS4A2
+24,Epithelial,SFTPB EPCAM
+25,Stroma (Fibro/SMC/Pericyte),COL1A1 SPARC
+26,unknown,SFTPB DNAH5
+27,Endothelial,CDH5 VWF CAV1
+28,unknown,DNAH5 DNAH12
+29,Epithelial,KRT19 SFN EPCAM
+30,unknown,IGKC JCHAIN MZB1
+31,Epithelial,RSPH1 DNAH5
+32,T cells,MKI67 TOP2A TUBB
+33,Monocytes/Macrophages,C1QB C1QC HLA-DRA
+34,pDCs,TCF4 IRF8 BCL11A LILRA4
+35,Neutrophils,CSF3R CXCR2 S100A8
+36,unknown,EPCAM HOPX
+37,Epithelial,MUC1 KRT19
+38,cDCs,FLT3 IRF8 HLA-DRA
+39,Monocytes/Macrophages,MRC1 C1QC CST3
+40,Endothelial,PROX1 FLT4
+41,unknown,NR4A3 NFKB1
+42,Epithelial,EPCAM PROX1
+43,Epithelial,AGER CAV1 EMP2
+44,Epithelial,SFTPB HLA-DRA
+45,unknown,EPCAM ANXA2
+46,Neutrophils,CSF3R IL1R2 ADGRG3
+47,B cells,CD79A MKI67
+48,Neutrophils,S100A8 S100A9 CSF3R ARG1
+49,Stroma (Fibro/SMC/Pericyte),PDGFRB COL15A1
+50,Monocytes/Macrophages,C1QB C1QC HLA-DRA

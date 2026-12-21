@@ -1,0 +1,9 @@
+cluster,label,markers
+0,EC_capillary,CA4 AGER CD34
+1,EC_angiogenic,
+2,EC_arterial,GJA5 EFNB2
+3,Pericytes,
+4,EC_venous,CCL14 VWF SELP PLVAP
+5,EC_lymphatic,PROX1 FLT4
+6,EC_capillary,CA4 AGER CD34
+7,EC_venous,CCL14 VWF SELP PLVAP

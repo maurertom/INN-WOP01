@@ -1,0 +1,708 @@
+{
+ "A": {
+  "panel_id": "neutrophil_pdl1_ifng/cd274_by_neutrophil_state",
+  "states": {
+   "NAN Classical": {
+    "n": [
+     11,
+     18,
+     8
+    ],
+    "median_pct": [
+     0.0,
+     1.2,
+     0.7
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.0949,
+     "nonMPR vs MPR": 0.3753,
+     "not treated vs MPR": 0.2905
+    },
+    "q": {
+     "not treated vs nonMPR": 0.142,
+     "nonMPR vs MPR": 0.554,
+     "not treated vs MPR": 0.815
+    },
+    "delta_naive_vs_nonMPR": 0.354,
+    "housekeeping_delta_interval": [
+     -0.434,
+     0.556
+    ],
+    "side_of_the_band": "inside"
+   },
+   "NAN Mature": {
+    "n": [
+     15,
+     18,
+     9
+    ],
+    "median_pct": [
+     2.1,
+     4.2,
+     1.3
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.2619,
+     "nonMPR vs MPR": 0.0758,
+     "not treated vs MPR": 0.7192
+    },
+    "q": {
+     "not treated vs nonMPR": 0.262,
+     "nonMPR vs MPR": 0.379,
+     "not treated vs MPR": 0.815
+    },
+    "delta_naive_vs_nonMPR": 0.233,
+    "housekeeping_delta_interval": [
+     -0.496,
+     -0.052
+    ],
+    "side_of_the_band": "against drift"
+   },
+   "NAN Interferon": {
+    "n": [
+     14,
+     18,
+     8
+    ],
+    "median_pct": [
+     4.0,
+     8.0,
+     6.9
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.2166,
+     "nonMPR vs MPR": 0.6436,
+     "not treated vs MPR": 0.5155
+    },
+    "q": {
+     "not treated vs nonMPR": 0.26,
+     "nonMPR vs MPR": 0.644,
+     "not treated vs MPR": 0.815
+    },
+    "delta_naive_vs_nonMPR": 0.262,
+    "housekeeping_delta_interval": [
+     -0.103,
+     0.254
+    ],
+    "side_of_the_band": "with drift"
+   },
+   "TAN Angiogenic": {
+    "n": [
+     14,
+     14,
+     5
+    ],
+    "median_pct": [
+     3.8,
+     12.0,
+     8.5
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.0426,
+     "nonMPR vs MPR": 0.2451,
+     "not treated vs MPR": 0.8154
+    },
+    "q": {
+     "not treated vs nonMPR": 0.085,
+     "nonMPR vs MPR": 0.554,
+     "not treated vs MPR": 0.815
+    },
+    "delta_naive_vs_nonMPR": 0.454,
+    "housekeeping_delta_interval": [
+     -0.332,
+     -0.056
+    ],
+    "side_of_the_band": "against drift"
+   },
+   "TAN 1": {
+    "n": [
+     16,
+     18,
+     6
+    ],
+    "median_pct": [
+     19.4,
+     39.2,
+     35.5
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.0091,
+     "nonMPR vs MPR": 0.4432,
+     "not treated vs MPR": 0.4792
+    },
+    "q": {
+     "not treated vs nonMPR": 0.037,
+     "nonMPR vs MPR": 0.554,
+     "not treated vs MPR": 0.815
+    },
+    "delta_naive_vs_nonMPR": 0.528,
+    "housekeeping_delta_interval": [
+     -0.323,
+     0.243
+    ],
+    "side_of_the_band": "against drift"
+   },
+   "TAN Interferon": {
+    "n": [
+     5,
+     11,
+     1
+    ],
+    "median_pct": [
+     14.0,
+     40.0,
+     80.0
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.0124,
+     "nonMPR vs MPR": null,
+     "not treated vs MPR": null
+    },
+    "q": {
+     "not treated vs nonMPR": 0.037,
+     "nonMPR vs MPR": null,
+     "not treated vs MPR": null
+    },
+    "delta_naive_vs_nonMPR": 0.818,
+    "housekeeping_delta_interval": [
+     -0.4,
+     0.091
+    ],
+    "side_of_the_band": "against drift"
+   },
+   "NAN (pooled)": {
+    "n": [
+     16,
+     18,
+     9
+    ],
+    "median_pct": [
+     2.7,
+     4.2,
+     2.2
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.1623,
+     "nonMPR vs MPR": 0.0946,
+     "not treated vs MPR": 0.8428
+    },
+    "q": {
+     "not treated vs nonMPR": 0.162,
+     "nonMPR vs MPR": 0.095,
+     "not treated vs MPR": 0.902
+    },
+    "delta_naive_vs_nonMPR": 0.285,
+    "housekeeping_delta_interval": [
+     -0.507,
+     0.181
+    ],
+    "side_of_the_band": "against drift"
+   },
+   "TAN (pooled)": {
+    "n": [
+     16,
+     18,
+     8
+    ],
+    "median_pct": [
+     10.0,
+     31.7,
+     13.9
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.002,
+     "nonMPR vs MPR": 0.0625,
+     "not treated vs MPR": 0.9023
+    },
+    "q": {
+     "not treated vs nonMPR": 0.006,
+     "nonMPR vs MPR": 0.094,
+     "not treated vs MPR": 0.902
+    },
+    "delta_naive_vs_nonMPR": 0.625,
+    "housekeeping_delta_interval": [
+     -0.361,
+     0.083
+    ],
+    "side_of_the_band": "against drift"
+   }
+  },
+  "housekeeping_genes": [
+   "ACTB",
+   "GAPDH",
+   "TPT1",
+   "UBC",
+   "RPL13A"
+  ]
+ },
+ "B": {
+  "panel_id": "neutrophil_pdl1_ifng/ifng_by_t_nk_state",
+  "unit": "tumor (scRNA-seq sample)",
+  "states": {
+   "CD8+ T cells Tex": {
+    "share_of_tumor_IFNG_pct": 29.0,
+    "n": {
+     "not treated": 16,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median_mean_log1p": {
+     "not treated": 0.561,
+     "nonMPR": 0.794,
+     "MPR": 0.548
+    },
+    "median_pct_positive": {
+     "not treated": 41.0,
+     "nonMPR": 57.7,
+     "MPR": 47.8
+    },
+    "p_mean": {
+     "not treated vs nonMPR": 0.0473,
+     "nonMPR vs MPR": 0.0422,
+     "not treated vs MPR": 0.9774
+    },
+    "p_pct": {
+     "not treated vs nonMPR": 0.0238,
+     "nonMPR vs MPR": 0.0538,
+     "not treated vs MPR": 0.4447
+    }
+   },
+   "CD8+ T cells Tem": {
+    "share_of_tumor_IFNG_pct": 18.9,
+    "n": {
+     "not treated": 17,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median_mean_log1p": {
+     "not treated": 0.284,
+     "nonMPR": 0.369,
+     "MPR": 0.356
+    },
+    "median_pct_positive": {
+     "not treated": 20.2,
+     "nonMPR": 28.6,
+     "MPR": 28.5
+    },
+    "p_mean": {
+     "not treated vs nonMPR": 0.0892,
+     "nonMPR vs MPR": 0.6997,
+     "not treated vs MPR": 0.2811
+    },
+    "p_pct": {
+     "not treated vs nonMPR": 0.0306,
+     "nonMPR vs MPR": 0.662,
+     "not treated vs MPR": 0.1313
+    }
+   },
+   "CD 4+ T cells m": {
+    "share_of_tumor_IFNG_pct": 8.8,
+    "n": {
+     "not treated": 15,
+     "nonMPR": 17,
+     "MPR": 9
+    },
+    "median_mean_log1p": {
+     "not treated": 0.245,
+     "nonMPR": 0.327,
+     "MPR": 0.283
+    },
+    "median_pct_positive": {
+     "not treated": 16.5,
+     "nonMPR": 28.7,
+     "MPR": 29.6
+    },
+    "p_mean": {
+     "not treated vs nonMPR": 0.1408,
+     "nonMPR vs MPR": 0.7876,
+     "not treated vs MPR": 0.2831
+    },
+    "p_pct": {
+     "not treated vs nonMPR": 0.0414,
+     "nonMPR vs MPR": 0.957,
+     "not treated vs MPR": 0.0838
+    }
+   },
+   "NK cells": {
+    "share_of_tumor_IFNG_pct": 7.9,
+    "n": {
+     "not treated": 17,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median_mean_log1p": {
+     "not treated": 0.186,
+     "nonMPR": 0.23,
+     "MPR": 0.219
+    },
+    "median_pct_positive": {
+     "not treated": 13.2,
+     "nonMPR": 20.4,
+     "MPR": 22.2
+    },
+    "p_mean": {
+     "not treated vs nonMPR": 0.4,
+     "nonMPR vs MPR": 0.6251,
+     "not treated vs MPR": 0.706
+    },
+    "p_pct": {
+     "not treated vs nonMPR": 0.0721,
+     "nonMPR vs MPR": 0.6251,
+     "not treated vs MPR": 0.1313
+    }
+   },
+   "CD 4+ T th1-like_CXCL13": {
+    "share_of_tumor_IFNG_pct": 6.2,
+    "n": {
+     "not treated": 15,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median_mean_log1p": {
+     "not treated": 0.386,
+     "nonMPR": 0.405,
+     "MPR": 0.294
+    },
+    "median_pct_positive": {
+     "not treated": 26.2,
+     "nonMPR": 30.6,
+     "MPR": 22.5
+    },
+    "p_mean": {
+     "not treated vs nonMPR": 0.8424,
+     "nonMPR vs MPR": 0.2268,
+     "not treated vs MPR": 0.6333
+    },
+    "p_pct": {
+     "not treated vs nonMPR": 0.4056,
+     "nonMPR vs MPR": 0.3681,
+     "not treated vs MPR": 0.9051
+    }
+   },
+   "CD8+ T cells Trm": {
+    "share_of_tumor_IFNG_pct": 6.1,
+    "n": {
+     "not treated": 16,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median_mean_log1p": {
+     "not treated": 0.204,
+     "nonMPR": 0.275,
+     "MPR": 0.237
+    },
+    "median_pct_positive": {
+     "not treated": 15.5,
+     "nonMPR": 22.5,
+     "MPR": 20.6
+    },
+    "p_mean": {
+     "not treated vs nonMPR": 0.2926,
+     "nonMPR vs MPR": 0.6997,
+     "not treated vs MPR": 0.4117
+    },
+    "p_pct": {
+     "not treated vs nonMPR": 0.0756,
+     "nonMPR vs MPR": 0.5892,
+     "not treated vs MPR": 0.1833
+    }
+   },
+   "CD 8+ T prolif": {
+    "share_of_tumor_IFNG_pct": 5.7,
+    "n": {
+     "not treated": 11,
+     "nonMPR": 14,
+     "MPR": 6
+    },
+    "median_mean_log1p": {
+     "not treated": 0.751,
+     "nonMPR": 0.788,
+     "MPR": 0.668
+    },
+    "median_pct_positive": {
+     "not treated": 60.0,
+     "nonMPR": 74.8,
+     "MPR": 63.3
+    },
+    "p_mean": {
+     "not treated vs nonMPR": 1.0,
+     "nonMPR vs MPR": 0.7791,
+     "not treated vs MPR": 0.9612
+    },
+    "p_pct": {
+     "not treated vs nonMPR": 0.0231,
+     "nonMPR vs MPR": 0.3858,
+     "not treated vs MPR": 0.3654
+    }
+   },
+   "CD 4+ T cells n": {
+    "share_of_tumor_IFNG_pct": 3.6,
+    "n": {
+     "not treated": 17,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median_mean_log1p": {
+     "not treated": 0.057,
+     "nonMPR": 0.062,
+     "MPR": 0.056
+    },
+    "median_pct_positive": {
+     "not treated": 4.9,
+     "nonMPR": 5.9,
+     "MPR": 6.8
+    },
+    "p_mean": {
+     "not treated vs nonMPR": 0.8301,
+     "nonMPR vs MPR": 0.8571,
+     "not treated vs MPR": 0.8715
+    },
+    "p_pct": {
+     "not treated vs nonMPR": 0.586,
+     "nonMPR vs MPR": 1.0,
+     "not treated vs MPR": 0.6276
+    }
+   }
+  },
+  "right_plots": {
+   "tex_pct_of_t_cells": {
+    "n": {
+     "not treated": 17,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 9.11,
+     "nonMPR": 8.857,
+     "MPR": 16.598
+    },
+    "p": {
+     "not treated vs nonMPR": 0.7539,
+     "nonMPR vs MPR": 0.0168,
+     "not treated vs MPR": 0.0311
+    }
+   },
+   "ifng_supply_cpm": {
+    "n": {
+     "not treated": 17,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 14.568,
+     "nonMPR": 39.452,
+     "MPR": 70.783
+    },
+    "p": {
+     "not treated vs nonMPR": 0.0139,
+     "nonMPR vs MPR": 0.2472,
+     "not treated vs MPR": 0.006
+    }
+   },
+   "tex_housekeeping": {
+    "n": {
+     "not treated": 16,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 6.571,
+     "nonMPR": 6.338,
+     "MPR": 6.361
+    },
+    "p": {
+     "not treated vs nonMPR": 0.0002,
+     "nonMPR vs MPR": 0.5892,
+     "not treated vs MPR": 0.0009
+    }
+   }
+  },
+  "tex_housekeeping_delta_naive_vs_nonMPR": -0.75
+ },
+ "C": {
+  "panel_id": "plasma_olink/plasma_interferons_paired",
+  "scores": {
+   "type_I nonMPR": {
+    "n": 21,
+    "up": 14,
+    "p": 0.4319114685058594
+   },
+   "type_I MPR": {
+    "n": 9,
+    "up": 4,
+    "p": 0.91015625
+   },
+   "type_II nonMPR": {
+    "n": 21,
+    "up": 18,
+    "p": 8.392333984375e-05
+   },
+   "type_II MPR": {
+    "n": 9,
+    "up": 8,
+    "p": 0.01171875
+   }
+  },
+  "type_I_all_p": 0.584,
+  "proteins_q05": {
+   "nonMPR": [
+    "CXCL10",
+    "CXCL11",
+    "CXCL9",
+    "IDO1",
+    "IFNG"
+   ],
+   "MPR": [
+    "CXCL10",
+    "CXCL11",
+    "CXCL9"
+   ]
+  },
+  "plasma_vs_tumor": {
+   "spearman_rho": 0.154,
+   "p": 0.444,
+   "n": 27,
+   "drawn": false
+  }
+ },
+ "D": {
+  "panel_id": "neutrophil_pdl1_ifng/cd274_ifng_dose_response_robustness",
+  "n": 35,
+  "n_per_group": {
+   "not treated": 12,
+   "nonMPR": 18,
+   "MPR": 5
+  },
+  "rho": {
+   "all": 0.4927,
+   "not treated": 0.4685,
+   "nonMPR": 0.581,
+   "MPR": 0.4
+  },
+  "matched_null": {
+   "genes": 1815,
+   "percentile": 98.5,
+   "p": 0.0149
+  },
+  "robustness": {
+   "As published": 0.4927,
+   "Adj. arm": 0.5071,
+   "Adj. depth": 0.5023,
+   "Adj. cell number": 0.4885,
+   "Adj. all three": 0.4957,
+   "Leave one out, lowest": 0.4478,
+   "Leave one out, highest": 0.5807
+  },
+  "leave_one_out_runs_p05": "35/35",
+  "housekeeping_rho": [
+   -0.378,
+   0.19
+  ],
+  "predictor_grid": {
+   "T+NK delivered | TAN 1": 0.59,
+   "T+NK delivered | TAN (pooled)": 0.73,
+   "T+NK delivered | NAN (pooled)": 0.32,
+   "T+NK delivered | Neutrophils (all)": 0.48,
+   "T-cell rate (compartment) | TAN 1": 0.52,
+   "T-cell rate (compartment) | TAN (pooled)": 0.55,
+   "T-cell rate (compartment) | NAN (pooled)": 0.55,
+   "T-cell rate (compartment) | Neutrophils (all)": 0.55,
+   "Tex rate (within CD8 Tex) | TAN 1": 0.46,
+   "Tex rate (within CD8 Tex) | TAN (pooled)": 0.45,
+   "Tex rate (within CD8 Tex) | NAN (pooled)": 0.62,
+   "Tex rate (within CD8 Tex) | Neutrophils (all)": 0.62,
+   "Tex delivered (whole library) | TAN 1": 0.38,
+   "Tex delivered (whole library) | TAN (pooled)": 0.44,
+   "Tex delivered (whole library) | NAN (pooled)": 0.2,
+   "Tex delivered (whole library) | Neutrophils (all)": 0.35
+  },
+  "residual_neutrophils": {
+   "n_fit": 43,
+   "n": [
+    18,
+    9
+   ],
+   "cliffs_delta": -0.679,
+   "p": 0.0051
+  },
+  "residual_tan_mhc2": {
+   "n": [
+    18,
+    5
+   ],
+   "cliffs_delta": -0.16,
+   "p": 0.64
+  }
+ },
+ "E": {
+  "panel_id": "neutrophil_pdl1_ifng/mhc2_vs_ifng_supply",
+  "n_dose_frame": 35,
+  "cascade_rho": {
+   "STAT1": 0.526,
+   "IRF1": 0.497,
+   "JAK2": 0.186,
+   "GBP1": 0.511,
+   "GBP5": 0.419,
+   "SOCS1": 0.043,
+   "CD274": 0.493,
+   "PDCD1LG2": 0.454,
+   "IDO1": 0.411,
+   "LGALS9": -0.102,
+   "VSIR": -0.606,
+   "HLA-DRA": -0.111,
+   "HLA-DRB1": -0.032,
+   "HLA-DQB1": 0.104,
+   "CD74": -0.259,
+   "CIITA": -0.181
+  },
+  "cascade_null_percentile": {
+   "STAT1": 99.0,
+   "IRF1": 98.6,
+   "JAK2": 73.2,
+   "GBP1": 98.8,
+   "GBP5": 95.8,
+   "SOCS1": 52.1,
+   "CD274": 98.5,
+   "PDCD1LG2": 96.9,
+   "IDO1": 95.5,
+   "LGALS9": 33.8,
+   "VSIR": 0.2,
+   "HLA-DRA": 32.7,
+   "HLA-DRB1": 42.1,
+   "HLA-DQB1": 61.6,
+   "CD74": 15.5,
+   "CIITA": 24.3
+  },
+  "housekeeping_band": [
+   -0.378,
+   0.19
+  ],
+  "module_vs_supply": {
+   "CD274": {
+    "rho": 0.493,
+    "p": 0.0026
+   },
+   "MHC-II module": {
+    "rho": -0.071,
+    "p": 0.6858
+   }
+  },
+  "module_by_group": {
+   "n": [
+    16,
+    18,
+    9
+   ],
+   "medians": [
+    6.682,
+    6.221,
+    5.423
+   ],
+   "p": {
+    "not treated vs nonMPR": 0.0068,
+    "nonMPR vs MPR": 0.1292,
+    "not treated vs MPR": 0.006
+   }
+  }
+ }
+}

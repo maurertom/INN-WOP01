@@ -1,0 +1,22 @@
+parent_label,resolution,cluster,label
+Fibroblast_2,0.35,0,Fibroblast_2
+Fibroblast_2,0.35,1,Fibroblast_Exclude
+Fibroblast_2,0.35,2,Fibroblast_2
+Fibroblast_2,0.35,3,Fibroblast_2
+Fibroblast_2,0.35,4,Fibroblast_2
+Fibroblast_2,0.35,5,Fibroblast_2
+Fibroblast_2,0.35,6,Fibroblast_2
+Fibroblast_2,0.35,7,Fibroblast_2
+Fibroblast_2,0.35,8,Fibroblast_2
+Fibroblast_2,0.35,9,Fibroblast_2
+Fibroblast_2,0.35,10,Fibroblast_2
+inflammatory Fibroblast,0.5,0,Fibroblast_2
+inflammatory Fibroblast,0.5,1,inflammatory Fibroblast
+inflammatory Fibroblast,0.5,2,Fibroblast_2
+inflammatory Fibroblast,0.5,3,Fibroblast_2
+inflammatory Fibroblast,0.5,4,inflammatory Fibroblast
+inflammatory Fibroblast,0.5,5,Fibroblast_2
+inflammatory Fibroblast,0.5,6,Fibroblast_2
+inflammatory Fibroblast,0.5,7,Fibroblast_2
+inflammatory Fibroblast,0.5,8,Fibroblast_2
+inflammatory Fibroblast,0.5,9,Fibroblast_2

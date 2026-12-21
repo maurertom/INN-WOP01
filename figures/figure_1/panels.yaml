@@ -1,0 +1,26 @@
+figure: 1
+title: Two cycles of neoadjuvant pembrolizumab plus lenvatinib induce major pathological response in one-third of early-stage NSCLC
+page: {width_mm: 174.0, height_mm: 245.0}
+
+panels:
+  A:
+    box: [0.0, 0.0, 174.0, 48.7]
+    title: Study design and patient flow
+    stem: study_design
+  B:
+    box: [0.0, 50.2, 174.0, 80.3]
+    title: Pathological response
+    stem: residual_viable_tumor
+    side_free_mm: 10.5
+  C:
+    box: [0.0, 132.0, 174.0, 56.8]
+    title: Imaging and histology
+    stem: imaging_histology_examples
+  D:
+    box: [0.0, 190.2, 85.5, 52.5]
+    title: Metabolic response on FDG-PET
+    stem: suvmax_change
+  E:
+    box: [88.5, 190.2, 85.5, 52.5]
+    title: Change in CT radiomic features
+    stem: delta_radiomics_score

@@ -1,0 +1,175 @@
+{
+ "A": {
+  "panel_id": "neutrophil_pdl1_ifng/tan_mhc2_class2_costimulation",
+  "tan_mhc2_cells": 4485,
+  "detected_pct": {
+   "HLA-DRA": 68.81,
+   "HLA-DRB1": 52.02,
+   "HLA-DQB1": 35.18,
+   "CD74": 88.41,
+   "CIITA": 7.83,
+   "CD274": 36.01,
+   "PDCD1LG2": 5.62,
+   "ICAM1": 82.63,
+   "CD58": 50.26,
+   "CD86": 2.43,
+   "CD40": 1.81,
+   "CD80": 0.94
+  },
+  "excess_over_nan_median_log1p": {
+   "HLA-DRA": 1.102,
+   "HLA-DRB1": 0.416,
+   "HLA-DQB1": 0.477,
+   "CD74": 1.165,
+   "CIITA": 0.078,
+   "CD274": 0.428,
+   "PDCD1LG2": 0.051,
+   "ICAM1": 0.785,
+   "CD58": 0.201,
+   "CD86": -0.001,
+   "CD40": 0.0
+  },
+  "pct_patients_higher": {
+   "HLA-DRA": 100.0,
+   "HLA-DRB1": 97.4,
+   "HLA-DQB1": 86.8,
+   "CD74": 100.0,
+   "CIITA": 89.5,
+   "CD274": 86.8,
+   "PDCD1LG2": 68.4,
+   "ICAM1": 94.7,
+   "CD58": 76.3,
+   "CD86": 36.8,
+   "CD40": 47.4
+  },
+  "housekeeping_interval": [
+   -0.841,
+   0.016
+  ],
+  "n_patients": 38
+ },
+ "B": {
+  "panel_id": "neutrophil_pdl1_ifng/hu_cohort_cd274",
+  "n": {
+   "nonMPR": 7,
+   "MPR": 4
+  },
+  "nonMPR_vs_MPR": {
+   "tan_pct": {
+    "cliffs_delta": -0.357,
+    "p": 0.412
+   },
+   "cd274": {
+    "cliffs_delta": -0.357,
+    "p": 0.412
+   },
+   "ifng_module": {
+    "cliffs_delta": -0.286,
+    "p": 0.527
+   },
+   "housekeeping": {
+    "cliffs_delta": -0.214,
+    "p": 0.648
+   }
+  },
+  "spearman_with_module": {
+   "cd274": {
+    "rho": 0.727,
+    "p": 0.0112
+   },
+   "housekeeping": {
+    "rho": -0.227,
+    "p": 0.5015
+   }
+  }
+ },
+ "C": {
+  "panel_id": "neutrophil_pdl1_ifng/liu_cohort_sensitivity",
+  "patients_with_10_neutrophils": {
+   "nonMPR": "22/59",
+   "MPR": "9/23",
+   "pCR": "20/47"
+  },
+  "dose_response": {
+   "n": 22,
+   "by_group": {
+    "nonMPR": 15,
+    "MPR": 5,
+    "pCR": 2
+   },
+   "spearman_rho": 0.504,
+   "p": 0.0169,
+   "min_cells": "> 5"
+  },
+  "survival_sweep": {
+   "Clean >= 1": {
+    "n": 90,
+    "events": 15,
+    "hr": 1.29,
+    "logrank_p": 0.6408,
+    "q": 0.64
+   },
+   "Clean >= 5": {
+    "n": 51,
+    "events": 9,
+    "hr": 0.55,
+    "logrank_p": 0.3892,
+    "q": 0.64
+   },
+   "Clean >= 10": {
+    "n": 37,
+    "events": 6,
+    "hr": 0.68,
+    "logrank_p": 0.6404,
+    "q": 0.64
+   },
+   "All >= 1": {
+    "n": 136,
+    "events": 28,
+    "hr": 2.07,
+    "logrank_p": 0.0511,
+    "q": 0.19
+   },
+   "All >= 5": {
+    "n": 97,
+    "events": 20,
+    "hr": 2.26,
+    "logrank_p": 0.0629,
+    "q": 0.19
+   },
+   "All >= 10": {
+    "n": 75,
+    "events": 16,
+    "hr": 1.32,
+    "logrank_p": 0.5771,
+    "q": 0.64
+   }
+  },
+  "cox_all_floor_1": {
+   "unadjusted": {
+    "hr": 2.07,
+    "ci": [
+     0.98,
+     4.38
+    ],
+    "p": 0.056
+   },
+   "adjusted for MPR": {
+    "hr": 1.96,
+    "ci": [
+     0.93,
+     4.15
+    ],
+    "p": 0.079
+   },
+   "adjusted for MPR and histology": {
+    "hr": 2.04,
+    "ci": [
+     0.96,
+     4.36
+    ],
+    "p": 0.065
+   }
+  }
+ }
+}

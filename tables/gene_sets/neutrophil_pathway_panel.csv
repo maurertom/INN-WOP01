@@ -1,0 +1,85 @@
+label,block,collection,set
+Neutrophil Progenitors,Neutrophil states,neutrophil_state_signatures,Neutrophil Progenitors
+NAN Classical,Neutrophil states,neutrophil_state_signatures,NAN Classical
+NAN Mature,Neutrophil states,neutrophil_state_signatures,NAN Mature
+NAN Interferon,Neutrophil states,neutrophil_state_signatures,NAN Interferon
+TAN Interferon,Neutrophil states,neutrophil_state_signatures,TAN Interferon
+TAN 1,Neutrophil states,neutrophil_state_signatures,TAN 1
+TAN Angiogenic,Neutrophil states,neutrophil_state_signatures,TAN Angiogenic
+NAN high MT,Neutrophil states,neutrophil_state_signatures,NAN high MT
+Neutrophil degranulation (R),Neutrophil core function,msigdb_selected,REACTOME_NEUTROPHIL_DEGRANULATION
+Neutrophil chemotaxis (GO),Neutrophil core function,msigdb_selected,GOBP_NEUTROPHIL_CHEMOTAXIS
+Neutrophil migration (GO),Neutrophil core function,msigdb_selected,GOBP_NEUTROPHIL_MIGRATION
+Neutrophil-mediated immunity (GO),Neutrophil core function,msigdb_selected,GOBP_NEUTROPHIL_MEDIATED_IMMUNITY
+Azurophil (primary) granule,Neutrophil core function,msigdb_selected,GOCC_AZUROPHIL_GRANULE
+Specific (secondary) granule,Neutrophil core function,msigdb_selected,GOCC_SPECIFIC_GRANULE
+Tertiary granule,Neutrophil core function,msigdb_selected,GOCC_TERTIARY_GRANULE
+Ficolin-1-rich granule,Neutrophil core function,msigdb_selected,GOCC_FICOLIN_1_RICH_GRANULE
+Respiratory burst (GO),Neutrophil core function,msigdb_selected,GOBP_RESPIRATORY_BURST
+Granulocyte differentiation (GO),Neutrophil core function,msigdb_selected,GOBP_GRANULOCYTE_DIFFERENTIATION
+Maturation / circulating (declared),Neutrophil core function,neutrophil_programs,Maturation / circulating
+Type-I IFN · Aybey,Interferon,interferon_signatures,aybey_ifn_I
+Type-II IFN · Aybey,Interferon,interferon_signatures,aybey_ifn_II
+IFN-α response (H),Interferon,hallmark,INTERFERON_ALPHA_RESPONSE
+IFN-γ response (H),Interferon,hallmark,INTERFERON_GAMMA_RESPONSE
+IFN-α/β signalling (R),Interferon,msigdb_selected,REACTOME_INTERFERON_ALPHA_BETA_SIGNALING
+IFN-γ signalling (R),Interferon,msigdb_selected,REACTOME_INTERFERON_GAMMA_SIGNALING
+ISG output (declared),Interferon,neutrophil_programs,ISG output
+IFN receptors / JAK-STAT,Interferon,interferon_signatures,ifn_machinery
+IFN brakes (SOCS/USP18),Interferon,interferon_signatures,ifn_brakes
+JAK-STAT (P),Interferon,progeny_top500,JAK-STAT
+MHC-I peptide loading (R),Antigen presentation,msigdb_selected,REACTOME_ANTIGEN_PRESENTATION_FOLDING_ASSEMBLY_AND_PEPTIDE_LOADING_OF_CLASS_I_MHC
+MHC-I & loading (declared),Antigen presentation,neutrophil_programs,MHC-I & peptide loading
+MHC-II presentation (R),Antigen presentation,msigdb_selected,REACTOME_MHC_CLASS_II_ANTIGEN_PRESENTATION
+MHC-II (declared),Antigen presentation,neutrophil_programs,MHC-II antigen presentation
+Angiogenic TAN (declared),Angiogenesis & metabolism,neutrophil_programs,Angiogenic (TAN terminus)
+Angiogenesis (H),Angiogenesis & metabolism,hallmark,ANGIOGENESIS
+Sprouting angiogenesis (GO),Angiogenesis & metabolism,msigdb_selected,GOBP_SPROUTING_ANGIOGENESIS
+Hypoxia (H),Angiogenesis & metabolism,hallmark,HYPOXIA
+Cellular response to hypoxia (R),Angiogenesis & metabolism,msigdb_selected,REACTOME_CELLULAR_RESPONSE_TO_HYPOXIA
+Glycolysis (H),Angiogenesis & metabolism,hallmark,GLYCOLYSIS
+OXPHOS (H),Angiogenesis & metabolism,hallmark,OXIDATIVE_PHOSPHORYLATION
+VEGF (P),Angiogenesis & metabolism,progeny_top500,VEGF
+Hypoxia (P),Angiogenesis & metabolism,progeny_top500,Hypoxia
+IL-1 / NF-κB (declared),Inflammation & innate,neutrophil_programs,IL-1 / NF-κB inflammatory
+Chemokine output (declared),Inflammation & innate,neutrophil_programs,Chemokine output
+TNF-α via NF-κB (H),Inflammation & innate,hallmark,TNFA_SIGNALING_VIA_NFKB
+Inflammatory response (H),Inflammation & innate,hallmark,INFLAMMATORY_RESPONSE
+IL-6 / JAK / STAT3 (H),Inflammation & innate,hallmark,IL6_JAK_STAT3_SIGNALING
+IL-1 signalling (R),Inflammation & innate,msigdb_selected,REACTOME_INTERLEUKIN_1_SIGNALING
+TLR cascades (R),Inflammation & innate,msigdb_selected,REACTOME_TOLL_LIKE_RECEPTOR_CASCADES
+NF-κB (P),Inflammation & innate,progeny_top500,NFkB
+TNFα (P),Inflammation & innate,progeny_top500,TNFa
+Checkpoint ligands (declared),Checkpoint & suppression,neutrophil_programs,Checkpoint & immunoregulatory
+Negative regulation of immune response (GO),Checkpoint & suppression,msigdb_selected,GOBP_NEGATIVE_REGULATION_OF_IMMUNE_RESPONSE
+IL-10 signalling (R),Checkpoint & suppression,msigdb_selected,REACTOME_INTERLEUKIN_10_SIGNALING
+TGF-β signalling (H),Checkpoint & suppression,hallmark,TGF_BETA_SIGNALING
+TGFβ (P),Checkpoint & suppression,progeny_top500,TGFb
+Survival / G-CSF (declared),Survival & stress,neutrophil_programs,"Survival, G-CSF & metabolism"
+CSF3 / G-CSF signalling (R),Survival & stress,msigdb_selected,REACTOME_SIGNALING_BY_CSF3_G_CSF
+Apoptosis (H),Survival & stress,hallmark,APOPTOSIS
+Unfolded protein response (H),Survival & stress,hallmark,UNFOLDED_PROTEIN_RESPONSE
+"Granule, NETosis & ROS (declared)",Survival & stress,neutrophil_programs,"Granule, NETosis & ROS"
+E2F targets (H),Growth & proliferation,hallmark,E2F_TARGETS
+G2M checkpoint (H),Growth & proliferation,hallmark,G2M_CHECKPOINT
+MYC targets V1 (H),Growth & proliferation,hallmark,MYC_TARGETS_V1
+PI3K (P),Growth & proliferation,progeny_top500,PI3K
+MAPK (P),Growth & proliferation,progeny_top500,MAPK
+PD-1 co-inhibition (R),Checkpoint & suppression,msigdb_selected,REACTOME_CO_INHIBITION_BY_PD_1
+TCR signalling (R),Checkpoint & suppression,msigdb_selected,REACTOME_TCR_SIGNALING
+Fc receptors & phagocytosis (declared),Responder-direction,neutrophil_programs,Fc receptors & phagocytosis
+FcγR activation (R),Responder-direction,msigdb_selected,REACTOME_FCGR_ACTIVATION
+FcγR-dependent phagocytosis (R),Responder-direction,msigdb_selected,REACTOME_FCGAMMA_RECEPTOR_FCGR_DEPENDENT_PHAGOCYTOSIS
+ADCC (GO),Responder-direction,msigdb_selected,GOBP_ANTIBODY_DEPENDENT_CELLULAR_CYTOTOXICITY
+Phagocytosis (GO),Responder-direction,msigdb_selected,GOBP_PHAGOCYTOSIS
+Co-stimulation & TNFSF (declared),Responder-direction,neutrophil_programs,Co-stimulation & TNFSF ligands
+TNFSF cytokine production (GO),Responder-direction,msigdb_selected,GOBP_TUMOR_NECROSIS_FACTOR_SUPERFAMILY_CYTOKINE_PRODUCTION
+Pos. reg. of leukocyte-mediated immunity (GO),Responder-direction,msigdb_selected,GOBP_POSITIVE_REGULATION_OF_LEUKOCYTE_MEDIATED_IMMUNITY
+Resolution & efferocytosis (declared),Responder-direction,neutrophil_programs,Resolution & efferocytosis
+Apoptotic cell clearance (GO),Responder-direction,msigdb_selected,GOBP_APOPTOTIC_CELL_CLEARANCE
+Neg. reg. of inflammatory response (GO),Responder-direction,msigdb_selected,GOBP_NEGATIVE_REGULATION_OF_INFLAMMATORY_RESPONSE
+Housekeeping (control),Controls,neutrophil_programs,Housekeeping
+Dissociation stress (control),Controls,neutrophil_programs,QC stress (dissociation)
+Capture axis (control),Controls,neutrophil_programs,Nuclear lncRNA (capture axis)
+TAN:NAN mixture (control),Controls,neutrophil_programs,Lineage mixture (TAN:NAN)
+Lymphocyte doublet (control),Controls,neutrophil_programs,Lymphocyte doublet (NAN high MT)

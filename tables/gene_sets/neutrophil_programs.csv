@@ -1,0 +1,283 @@
+set,kind,gene
+Angiogenic (TAN terminus),program,VEGFA
+Angiogenic (TAN terminus),program,SPP1
+Angiogenic (TAN terminus),program,PROK2
+Angiogenic (TAN terminus),program,OLR1
+Angiogenic (TAN terminus),program,MMP9
+Angiogenic (TAN terminus),program,ADM
+Angiogenic (TAN terminus),program,PLAU
+Angiogenic (TAN terminus),program,PLAUR
+Angiogenic (TAN terminus),program,HIF1A
+Angiogenic (TAN terminus),program,PHACTR1
+Angiogenic (TAN terminus),program,CCRL2
+Angiogenic (TAN terminus),program,PPIF
+Angiogenic (TAN terminus),program,HCAR2
+Angiogenic (TAN terminus),program,THBS1
+Checkpoint & immunoregulatory,program,CD274
+Checkpoint & immunoregulatory,program,PDCD1LG2
+Checkpoint & immunoregulatory,program,LGALS9
+Checkpoint & immunoregulatory,program,IDO1
+Checkpoint & immunoregulatory,program,CD47
+Checkpoint & immunoregulatory,program,VSIR
+Checkpoint & immunoregulatory,program,NECTIN2
+Checkpoint & immunoregulatory,program,PVR
+Checkpoint & immunoregulatory,program,CD276
+Checkpoint & immunoregulatory,program,HAVCR2
+Checkpoint & immunoregulatory,program,SIGLEC9
+Checkpoint & immunoregulatory,program,LILRB2
+MHC-II antigen presentation,program,CIITA
+MHC-II antigen presentation,program,CD74
+MHC-II antigen presentation,program,HLA-DRA
+MHC-II antigen presentation,program,HLA-DRB1
+MHC-II antigen presentation,program,HLA-DRB5
+MHC-II antigen presentation,program,HLA-DPA1
+MHC-II antigen presentation,program,HLA-DPB1
+MHC-II antigen presentation,program,HLA-DQA1
+MHC-II antigen presentation,program,HLA-DQB1
+MHC-II antigen presentation,program,HLA-DMA
+MHC-II antigen presentation,program,HLA-DMB
+MHC-II antigen presentation,program,CD83
+MHC-II antigen presentation,program,CD86
+MHC-I & peptide loading,program,NLRC5
+MHC-I & peptide loading,program,B2M
+MHC-I & peptide loading,program,HLA-A
+MHC-I & peptide loading,program,HLA-B
+MHC-I & peptide loading,program,HLA-C
+MHC-I & peptide loading,program,HLA-E
+MHC-I & peptide loading,program,HLA-F
+MHC-I & peptide loading,program,TAP1
+MHC-I & peptide loading,program,TAP2
+MHC-I & peptide loading,program,TAPBP
+MHC-I & peptide loading,program,PSMB8
+MHC-I & peptide loading,program,PSMB9
+MHC-I & peptide loading,program,ERAP1
+MHC-I & peptide loading,program,CALR
+MHC-I & peptide loading,program,PDIA3
+Interferon signalling (receiver),program,STAT1
+Interferon signalling (receiver),program,STAT2
+Interferon signalling (receiver),program,IRF1
+Interferon signalling (receiver),program,IRF9
+Interferon signalling (receiver),program,JAK1
+Interferon signalling (receiver),program,JAK2
+Interferon signalling (receiver),program,TYK2
+Interferon signalling (receiver),program,IFNGR1
+Interferon signalling (receiver),program,IFNGR2
+Interferon signalling (receiver),program,IFNAR1
+Interferon signalling (receiver),program,IFNAR2
+ISG output,program,GBP1
+ISG output,program,GBP2
+ISG output,program,GBP4
+ISG output,program,GBP5
+ISG output,program,CXCL9
+ISG output,program,CXCL10
+ISG output,program,CXCL11
+ISG output,program,IFIT1
+ISG output,program,IFIT2
+ISG output,program,IFIT3
+ISG output,program,ISG15
+ISG output,program,MX1
+ISG output,program,MX2
+ISG output,program,RSAD2
+ISG output,program,OAS1
+ISG output,program,IFI6
+ISG output,program,IFITM3
+ISG output,program,XAF1
+ISG output,program,PARP14
+IL-1 / NF-κB inflammatory,program,IL1B
+IL-1 / NF-κB inflammatory,program,IL1A
+IL-1 / NF-κB inflammatory,program,IL1RN
+IL-1 / NF-κB inflammatory,program,NFKB1
+IL-1 / NF-κB inflammatory,program,NFKB2
+IL-1 / NF-κB inflammatory,program,RELB
+IL-1 / NF-κB inflammatory,program,REL
+IL-1 / NF-κB inflammatory,program,TNFAIP3
+IL-1 / NF-κB inflammatory,program,TNFAIP6
+IL-1 / NF-κB inflammatory,program,TNF
+IL-1 / NF-κB inflammatory,program,PTGS2
+IL-1 / NF-κB inflammatory,program,OSM
+IL-1 / NF-κB inflammatory,program,TREM1
+IL-1 / NF-κB inflammatory,program,SOD2
+IL-1 / NF-κB inflammatory,program,CCL20
+IL-1 / NF-κB inflammatory,program,NFKBIA
+Chemokine output,program,CXCL1
+Chemokine output,program,CXCL2
+Chemokine output,program,CXCL3
+Chemokine output,program,CXCL5
+Chemokine output,program,CXCL6
+Chemokine output,program,CXCL8
+Chemokine output,program,CXCL16
+Chemokine output,program,CCL2
+Chemokine output,program,CCL3
+Chemokine output,program,CCL3L1
+Chemokine output,program,CCL4
+Chemokine output,program,CCL4L2
+Chemokine output,program,CCL5
+Chemokine output,program,PPBP
+Maturation / circulating,program,S100A8
+Maturation / circulating,program,S100A9
+Maturation / circulating,program,S100A12
+Maturation / circulating,program,FCGR3B
+Maturation / circulating,program,CXCR1
+Maturation / circulating,program,CXCR2
+Maturation / circulating,program,SELL
+Maturation / circulating,program,MME
+Maturation / circulating,program,MNDA
+Maturation / circulating,program,CEACAM3
+Maturation / circulating,program,FPR1
+Maturation / circulating,program,BST1
+Maturation / circulating,program,VNN2
+"Granule, NETosis & ROS",program,MPO
+"Granule, NETosis & ROS",program,ELANE
+"Granule, NETosis & ROS",program,PRTN3
+"Granule, NETosis & ROS",program,AZU1
+"Granule, NETosis & ROS",program,CTSG
+"Granule, NETosis & ROS",program,BPI
+"Granule, NETosis & ROS",program,DEFA3
+"Granule, NETosis & ROS",program,DEFA4
+"Granule, NETosis & ROS",program,LTF
+"Granule, NETosis & ROS",program,LCN2
+"Granule, NETosis & ROS",program,CAMP
+"Granule, NETosis & ROS",program,OLFM4
+"Granule, NETosis & ROS",program,MMP8
+"Granule, NETosis & ROS",program,MMP25
+"Granule, NETosis & ROS",program,PADI4
+"Granule, NETosis & ROS",program,CEACAM8
+"Granule, NETosis & ROS",program,NCF1
+"Granule, NETosis & ROS",program,NCF2
+"Granule, NETosis & ROS",program,NCF4
+"Granule, NETosis & ROS",program,CYBB
+"Granule, NETosis & ROS",program,CYBA
+"Granule, NETosis & ROS",program,RAC2
+"Granule, NETosis & ROS",program,NOS2
+"Survival, G-CSF & metabolism",program,BCL2A1
+"Survival, G-CSF & metabolism",program,MCL1
+"Survival, G-CSF & metabolism",program,BIRC3
+"Survival, G-CSF & metabolism",program,XIAP
+"Survival, G-CSF & metabolism",program,CSF3R
+"Survival, G-CSF & metabolism",program,CSF2RB
+"Survival, G-CSF & metabolism",program,STAT3
+"Survival, G-CSF & metabolism",program,SOCS3
+"Survival, G-CSF & metabolism",program,CEBPB
+"Survival, G-CSF & metabolism",program,CEBPD
+"Survival, G-CSF & metabolism",program,BAX
+"Survival, G-CSF & metabolism",program,FAS
+"Survival, G-CSF & metabolism",program,BCL2L1
+"Survival, G-CSF & metabolism",program,SLC2A1
+"Survival, G-CSF & metabolism",program,LDHA
+"Survival, G-CSF & metabolism",program,PGK1
+"Survival, G-CSF & metabolism",program,ENO1
+"Survival, G-CSF & metabolism",program,PKM
+"Survival, G-CSF & metabolism",program,ALDOA
+"Survival, G-CSF & metabolism",program,BNIP3
+"Survival, G-CSF & metabolism",program,NDRG1
+"Survival, G-CSF & metabolism",program,CA9
+"Survival, G-CSF & metabolism",program,P4HA1
+"Survival, G-CSF & metabolism",program,EGLN3
+"Survival, G-CSF & metabolism",program,PFKFB3
+Fc receptors & phagocytosis,program,FCAR
+Fc receptors & phagocytosis,program,FCGR1A
+Fc receptors & phagocytosis,program,FCGR1B
+Fc receptors & phagocytosis,program,FCGR2A
+Fc receptors & phagocytosis,program,FCGR2C
+Fc receptors & phagocytosis,program,FCGR3A
+Fc receptors & phagocytosis,program,FCER1G
+Fc receptors & phagocytosis,program,TYROBP
+Fc receptors & phagocytosis,program,C5AR1
+Fc receptors & phagocytosis,program,C3AR1
+Fc receptors & phagocytosis,program,ITGAM
+Fc receptors & phagocytosis,program,ITGB2
+Fc receptors & phagocytosis,program,MSR1
+Fc receptors & phagocytosis,program,CD93
+Fc receptors & phagocytosis,program,CD36
+Fc receptors & phagocytosis,program,SIRPA
+Fc receptors & phagocytosis,program,MERTK
+Co-stimulation & TNFSF ligands,program,CD40
+Co-stimulation & TNFSF ligands,program,ICOSLG
+Co-stimulation & TNFSF ligands,program,TNFSF13B
+Co-stimulation & TNFSF ligands,program,TNFSF9
+Co-stimulation & TNFSF ligands,program,TNFSF14
+Co-stimulation & TNFSF ligands,program,TNFSF15
+Co-stimulation & TNFSF ligands,program,TNFSF10
+Co-stimulation & TNFSF ligands,program,FASLG
+Co-stimulation & TNFSF ligands,program,CD58
+Co-stimulation & TNFSF ligands,program,CD70
+Co-stimulation & TNFSF ligands,program,IL12A
+Co-stimulation & TNFSF ligands,program,IL12B
+Co-stimulation & TNFSF ligands,program,IL15
+Co-stimulation & TNFSF ligands,program,IL18
+Co-stimulation & TNFSF ligands,program,IL23A
+Co-stimulation & TNFSF ligands,program,LTA
+Co-stimulation & TNFSF ligands,program,LTB
+Resolution & efferocytosis,program,ANXA1
+Resolution & efferocytosis,program,ALOX5
+Resolution & efferocytosis,program,ALOX5AP
+Resolution & efferocytosis,program,ALOX15
+Resolution & efferocytosis,program,LTA4H
+Resolution & efferocytosis,program,CD55
+Resolution & efferocytosis,program,PTGER4
+Resolution & efferocytosis,program,GAS6
+Resolution & efferocytosis,program,TIMD4
+Resolution & efferocytosis,program,SERPINB1
+Resolution & efferocytosis,program,CHST2
+Resolution & efferocytosis,program,SLC2A3
+Resolution & efferocytosis,program,ITGAX
+Resolution & efferocytosis,program,TREM2
+Housekeeping,control,ACTB
+Housekeeping,control,GAPDH
+Housekeeping,control,UBC
+Housekeeping,control,TPT1
+Housekeeping,control,RPL13A
+Housekeeping,control,RPS27A
+Housekeeping,control,PPIA
+Housekeeping,control,EEF1A1
+Housekeeping,control,TMBIM6
+QC stress (dissociation),control,HSPA1A
+QC stress (dissociation),control,HSPA1B
+QC stress (dissociation),control,DNAJB1
+QC stress (dissociation),control,JUN
+QC stress (dissociation),control,JUNB
+QC stress (dissociation),control,FOS
+QC stress (dissociation),control,FOSB
+QC stress (dissociation),control,EGR1
+QC stress (dissociation),control,ZFP36
+Nuclear lncRNA (capture axis),control,MALAT1
+Nuclear lncRNA (capture axis),control,NEAT1
+Nuclear lncRNA (capture axis),control,TALAM1
+Nuclear lncRNA (capture axis),control,FTX
+Nuclear lncRNA (capture axis),control,LINC-PINT
+Lineage mixture (TAN:NAN),control,P2RY14
+Lineage mixture (TAN:NAN),control,ACSL5
+Lineage mixture (TAN:NAN),control,FCGR2B
+Lineage mixture (TAN:NAN),control,TNFAIP2
+Lineage mixture (TAN:NAN),control,SNX10
+Lineage mixture (TAN:NAN),control,RAB20
+Lineage mixture (TAN:NAN),control,SGK1
+Lineage mixture (TAN:NAN),control,GNPDA1
+Lineage mixture (TAN:NAN),control,PLPP3
+Lineage mixture (TAN:NAN),control,KCNJ2
+Lineage mixture (TAN:NAN),control,CPPED1
+Lineage mixture (TAN:NAN),control,ADGRE2
+Lineage mixture (TAN:NAN),control,SCLT1
+Lineage mixture (TAN:NAN),control,AMPD2
+Lineage mixture (TAN:NAN),control,THBD
+Lineage mixture (TAN:NAN),control,CASS4
+Lineage mixture (TAN:NAN),control,MPZL1
+Lineage mixture (TAN:NAN),control,MEGF9
+Lineage mixture (TAN:NAN),control,QPCT
+Lineage mixture (TAN:NAN),control,CRISPLD2
+Lineage mixture (TAN:NAN),control,CR1
+Lineage mixture (TAN:NAN),control,ADAM19
+Lineage mixture (TAN:NAN),control,CMTM2
+Lineage mixture (TAN:NAN),control,F5
+Lymphocyte doublet (NAN high MT),control,CD3E
+Lymphocyte doublet (NAN high MT),control,CD3D
+Lymphocyte doublet (NAN high MT),control,TRAC
+Lymphocyte doublet (NAN high MT),control,TRBC1
+Lymphocyte doublet (NAN high MT),control,TRBC2
+Lymphocyte doublet (NAN high MT),control,CD2
+Lymphocyte doublet (NAN high MT),control,IL7R
+Lymphocyte doublet (NAN high MT),control,SKAP1
+Lymphocyte doublet (NAN high MT),control,GNLY
+Lymphocyte doublet (NAN high MT),control,IL32
+Lymphocyte doublet (NAN high MT),control,FYN
+Lymphocyte doublet (NAN high MT),control,PYHIN1

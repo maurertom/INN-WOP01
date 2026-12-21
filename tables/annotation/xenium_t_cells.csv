@@ -1,0 +1,12 @@
+cluster,label,markers,description
+0,T_CD4,TCF7 CCR7,central memory / naive
+1,T_reg,CTLA4 BATF,regulatory T cells
+2,NK/T,NKG7 ITGAE,"high cytotoxicity, NK-like features"
+3,T_CD8,GZMK,pre-exhausted / transitional
+4,Fibroblast/Stroma,,fibroblast contamination
+5,Doublet_Plasma_Neutrophil,IGHG1 S100A8,IGHG+ mixed with S100A8+
+6,T_Prolif,PCNA TYMS,cycling T cells
+7,T_CD8,CD8B IL32,activated effector memory
+8,Exclude_LowQC,,low quality / mixed signal
+9,T_CD8,CXCR4 KLF2,naive / recirculating
+10,Exclude_Macrophage,LYZ C1QB,myeloid contamination

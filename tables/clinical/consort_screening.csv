@@ -1,0 +1,9 @@
+stage,reason,patients
+screened,,54
+excluded,patient withdrawal,5
+excluded,genetic driver mutation,5
+excluded,metastatic disease,3
+excluded,inadequate lung function,3
+excluded,study medication unavailable,3
+excluded,small tumor size,1
+excluded,benign histology,1

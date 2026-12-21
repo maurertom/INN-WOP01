@@ -1,0 +1,71 @@
+cell_type_fine,cell_type
+LUAD,Epithelial
+LUSC,Epithelial
+LUAD MSLN,Epithelial
+Alveolar cell type 2,Epithelial
+Alveolar cell type 1,Epithelial
+Ciliated,Epithelial
+Goblet cells,Epithelial
+Club cells,Epithelial
+Basal cells,Epithelial
+Neuroendocrine,Epithelial
+CD 4+ T cells n,T cells
+CD 4+ T cells m,T cells
+CD 4+ T cells reg,T cells
+CD 4+ T fh,T cells
+CD 4+ T cells em,T cells
+CD 4+ T prolif,T cells
+CD 4+ T th1-like_CXCL13,T cells
+CD 4+ T regs prolif,T cells
+CD8+ T cells Tem,T cells
+CD8+ T cells Tex,T cells
+CD8+ T cells Trm,T cells
+CD8+ T cells MAIT,T cells
+CD8+ T cells TISG,T cells
+CD 8+ T prolif,T cells
+stressed T cells,T cells
+NKT cells/TEMRA,T cells
+NK cells,NK cells
+NK cells prolif,NK cells
+ILC,NK cells
+B cells,B cells
+Stressed B cells,B cells
+Naïve B cells,B cells
+B cells FCRL4+,B cells
+B cells proliferating,B cells
+Plasma cells,Plasma cells
+Plasma Proliferating,Plasma cells
+Macrophages alveolar,Monocytes/Macrophages
+Macrophages,Monocytes/Macrophages
+Macrophages SPP1,Monocytes/Macrophages
+Macrophage alveolar dividing,Monocytes/Macrophages
+Macrophages dividing,Monocytes/Macrophages
+Macrophages CXCL9,Monocytes/Macrophages
+Monocyte classical,Monocytes/Macrophages
+Monocyte non-classical,Monocytes/Macrophages
+Neutrophil Progenitors,Neutrophils
+NAN Classical,Neutrophils
+NAN Mature,Neutrophils
+NAN Interferon,Neutrophils
+NAN high MT,Neutrophils
+TAN Interferon,Neutrophils
+TAN 1,Neutrophils
+TAN Angiogenic,Neutrophils
+cDC1,cDCs
+cDC2,cDCs
+cDC Mature LAMP3,cDCs
+pDCs,pDCs
+Mast cells,Mast cells
+Mast cells APC,Mast cells
+Eosinophils,Eosinophils
+Fibroblasts,Stroma (Fibro/SMC/Pericyte)
+Fibroblasts adventitial,Stroma (Fibro/SMC/Pericyte)
+Fibroblasts alveolar,Stroma (Fibro/SMC/Pericyte)
+Pericytes,Stroma (Fibro/SMC/Pericyte)
+Smooth Muscle cells,Stroma (Fibro/SMC/Pericyte)
+Mesothelial cells,Stroma (Fibro/SMC/Pericyte)
+Endothelial cells angiogenic,Endothelial
+Endothelial cells capillary,Endothelial
+Endothelial cells lymphatic,Endothelial
+Endothelial cells venous,Endothelial
+Endothelial cells arterial,Endothelial

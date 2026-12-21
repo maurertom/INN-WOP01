@@ -1,0 +1,394 @@
+{
+ "A": {
+  "panel_id": "cohort_clinical/sex_cell_types_treated_tumors",
+  "n_women": 11,
+  "n_men": 16,
+  "family": "Benjamini-Hochberg over 13 cell types",
+  "q": {
+   "B cells": 0.98,
+   "Endothelial": 0.626,
+   "Eosinophils": 0.898,
+   "Epithelial": 0.43,
+   "Mast cells": 0.234,
+   "Monocytes/Macrophages": 0.898,
+   "NK cells": 0.98,
+   "Neutrophils": 0.98,
+   "Plasma cells": 0.589,
+   "Stroma (Fibro/SMC/Pericyte)": 0.234,
+   "T cells": 0.98,
+   "cDCs": 0.43,
+   "pDCs": 0.898
+  },
+  "smallest_q": 0.23
+ },
+ "B": {
+  "panel_id": "cohort_clinical/sex_response_readouts",
+  "readouts_differing_by_sex": "0 of 14",
+  "min_q": 0.36,
+  "rows": {
+   "tan": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": -0.0455,
+    "ci": [
+     -0.5227,
+     0.4318
+    ],
+    "p": 0.8629,
+    "q": 1.0
+   },
+   "tan_mhc2": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": 0.0,
+    "ci": [
+     -0.4662,
+     0.4545
+    ],
+    "p": 1.0,
+    "q": 1.0
+   },
+   "pdl1_positive_neutrophils": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": -0.0341,
+    "ci": [
+     -0.4886,
+     0.4091
+    ],
+    "p": 0.9018,
+    "q": 1.0
+   },
+   "pdl1_for_ifng_dose": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": -0.0114,
+    "ci": [
+     -0.4548,
+     0.4432
+    ],
+    "p": 0.9803,
+    "q": 1.0
+   },
+   "cd8_tem_of_t": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": 0.125,
+    "ci": [
+     -0.3295,
+     0.5795
+    ],
+    "p": 0.6044,
+    "q": 1.0
+   },
+   "cd8_tem_of_all": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": 0.0227,
+    "ci": [
+     -0.4318,
+     0.4886
+    ],
+    "p": 0.941,
+    "q": 1.0
+   },
+   "type1_ifn_tone": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": -0.2273,
+    "ci": [
+     -0.6477,
+     0.2386
+    ],
+    "p": 0.3359,
+    "q": 1.0
+   },
+   "memory_b_of_all": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": 0.1023,
+    "ci": [
+     -0.3298,
+     0.5344
+    ],
+    "p": 0.6749,
+    "q": 1.0
+   },
+   "plasma_igg_share": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": -0.1932,
+    "ci": [
+     -0.625,
+     0.2841
+    ],
+    "p": 0.4155,
+    "q": 1.0
+   },
+   "he_lymphocytes_bed": {
+    "n_female": 14,
+    "n_male": 16,
+    "cliffs_delta": 0.0982,
+    "ci": [
+     -0.3304,
+     0.5
+    ],
+    "p": 0.6625,
+    "q": 1.0
+   },
+   "plasma_granulocyte_module_change": {
+    "n_female": 15,
+    "n_male": 15,
+    "cliffs_delta": -0.0133,
+    "ci": [
+     -0.4311,
+     0.4044
+    ],
+    "p": 0.9669,
+    "q": 1.0
+   },
+   "cd8_tex_of_t": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": -0.1364,
+    "ci": [
+     -0.5682,
+     0.3295
+    ],
+    "p": 0.5704,
+    "q": 0.8556
+   },
+   "treg_of_t": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": 0.0455,
+    "ci": [
+     -0.3866,
+     0.5
+    ],
+    "p": 0.8629,
+    "q": 0.8629
+   },
+   "znf683_cd8": {
+    "n_female": 11,
+    "n_male": 16,
+    "cliffs_delta": -0.3636,
+    "ci": [
+     -0.7503,
+     0.0909
+    ],
+    "p": 0.1201,
+    "q": 0.3603
+   }
+  }
+ },
+ "C": {
+  "panel_id": "cohort_clinical/sex_response_within_each_sex",
+  "same_direction_in_women_and_men": "11 of 11",
+  "rows": {
+   "tan": {
+    "all_treated": -0.5185,
+    "women": -0.3333,
+    "men": -0.6667,
+    "p_van_elteren": 0.0261
+   },
+   "tan_mhc2": {
+    "all_treated": -0.5802,
+    "women": -0.75,
+    "men": -0.5333,
+    "p_van_elteren": 0.0127
+   },
+   "pdl1_positive_neutrophils": {
+    "all_treated": -0.5556,
+    "women": -0.5833,
+    "men": -0.5667,
+    "p_van_elteren": 0.0197
+   },
+   "pdl1_for_ifng_dose": {
+    "all_treated": -0.679,
+    "women": -0.75,
+    "men": -0.6667,
+    "p_van_elteren": 0.0045
+   },
+   "cd8_tem_of_t": {
+    "all_treated": 0.8148,
+    "women": 0.9167,
+    "men": 0.7667,
+    "p_van_elteren": 0.0008
+   },
+   "cd8_tem_of_all": {
+    "all_treated": 0.8642,
+    "women": 0.9167,
+    "men": 0.8333,
+    "p_van_elteren": 0.0004
+   },
+   "type1_ifn_tone": {
+    "all_treated": -0.6173,
+    "women": -0.4167,
+    "men": -0.7667,
+    "p_van_elteren": 0.0091
+   },
+   "memory_b_of_all": {
+    "all_treated": 0.6049,
+    "women": 0.5833,
+    "men": 0.5667,
+    "p_van_elteren": 0.0197
+   },
+   "plasma_igg_share": {
+    "all_treated": 0.6296,
+    "women": 0.6667,
+    "men": 0.6333,
+    "p_van_elteren": 0.0086
+   },
+   "he_lymphocytes_bed": {
+    "all_treated": 0.5767,
+    "women": 0.8182,
+    "men": 0.4,
+    "p_van_elteren": 0.0201
+   },
+   "plasma_granulocyte_module_change": {
+    "all_treated": -0.4921,
+    "women": -0.2727,
+    "men": -0.64,
+    "p_van_elteren": 0.0494
+   },
+   "cd8_tex_of_t": {
+    "all_treated": 0.5802,
+    "women": 0.5833,
+    "men": 0.5667,
+    "p_van_elteren": 0.0197
+   },
+   "treg_of_t": {
+    "all_treated": -0.4198,
+    "women": 0.0833,
+    "men": -0.6,
+    "p_van_elteren": 0.1507
+   },
+   "znf683_cd8": {
+    "all_treated": -0.3086,
+    "women": -0.3333,
+    "men": -0.1667,
+    "p_van_elteren": 0.3553
+   }
+  }
+ },
+ "D": {
+  "panel_id": "cohort_clinical/sex_plasma_proteins_baseline",
+  "n_women": 15,
+  "n_men": 15,
+  "proteins": 1034,
+  "q_below_005": [
+   "ACRV1",
+   "PSPN"
+  ],
+  "top10": {
+   "ACRV1": {
+    "log2_diff": 2.55,
+    "p": 1.94e-05,
+    "q": 0.02,
+    "module": "M07"
+   },
+   "PSPN": {
+    "log2_diff": 1.801,
+    "p": 6.84e-05,
+    "q": 0.035,
+    "module": "M07"
+   },
+   "PROK1": {
+    "log2_diff": 0.928,
+    "p": 0.000422,
+    "q": 0.101,
+    "module": "M07"
+   },
+   "CALCA": {
+    "log2_diff": 1.375,
+    "p": 0.000422,
+    "q": 0.101,
+    "module": "M07"
+   },
+   "OBP2B": {
+    "log2_diff": 1.069,
+    "p": 0.000494,
+    "q": 0.101,
+    "module": "M07"
+   },
+   "THPO": {
+    "log2_diff": -0.55,
+    "p": 0.000671,
+    "q": 0.101,
+    "module": "M01"
+   },
+   "PGLYRP3": {
+    "log2_diff": 0.695,
+    "p": 0.00078,
+    "q": 0.101,
+    "module": "M07"
+   },
+   "RECK": {
+    "log2_diff": -0.37,
+    "p": 0.00078,
+    "q": 0.101,
+    "module": "M14"
+   },
+   "IL3RA": {
+    "log2_diff": 0.636,
+    "p": 0.000906,
+    "q": 0.104,
+    "module": "M07"
+   },
+   "IL22RA1": {
+    "log2_diff": -0.419,
+    "p": 0.00105,
+    "q": 0.109,
+    "module": "M01"
+   }
+  },
+  "modules_baseline_q": {
+   "T/NK-IFNγ (M02)": 0.4057,
+   "IL-cytokine (M03)": 0.4154,
+   "Granulocyte (M04)": 0.4272,
+   "Stress-DR (M05)": 0.4057,
+   "VEGFR2–RET (M06)": 0.4057,
+   "Sex-linked (M07)": 0.0002,
+   "Neuronal (M08)": 0.1088,
+   "Hepatic (M09)": 0.4057,
+   "Lymphocyte (M10)": 0.4057,
+   "BMP-ERBB4 (M11)": 0.7716,
+   "Neutrophil-granule (M12)": 0.4407,
+   "LY96-FCRL (M13)": 0.4057,
+   "Integrin-ECM (M14)": 0.0274
+  },
+  "modules_change_q": {
+   "T/NK-IFNγ (M02)": 0.967,
+   "IL-cytokine (M03)": 0.967,
+   "Granulocyte (M04)": 0.967,
+   "Stress-DR (M05)": 0.967,
+   "VEGFR2–RET (M06)": 0.967,
+   "Sex-linked (M07)": 0.687,
+   "Neuronal (M08)": 0.967,
+   "Hepatic (M09)": 0.687,
+   "Lymphocyte (M10)": 0.967,
+   "BMP-ERBB4 (M11)": 0.967,
+   "Neutrophil-granule (M12)": 0.687,
+   "LY96-FCRL (M13)": 0.967,
+   "Integrin-ECM (M14)": 0.967
+  },
+  "modules_q_below_005": {
+   "baseline": [
+    "M07",
+    "M14"
+   ],
+   "change": []
+  }
+ },
+ "E": {
+  "panel_id": "cohort_clinical/sex_stool_microbiome",
+  "n_female": 10,
+  "n_male": 14,
+  "p": {
+   "shannon_T1": 0.6187,
+   "prevotella_pct_T1": 0.4642,
+   "shared_shift_cosine": 0.3959
+  }
+ }
+}

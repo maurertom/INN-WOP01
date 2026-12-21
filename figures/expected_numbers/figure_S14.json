@@ -1,0 +1,638 @@
+{
+ "A": {
+  "panel_id": "response/tcell_volcano",
+  "n": {
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "n_genes": 19878,
+  "genes_q_below_005": [
+   "CCL22",
+   "CEACAM5",
+   "DTX1",
+   "ENSG00000224988",
+   "FOXD1",
+   "GRIP1",
+   "LYRM4"
+  ],
+  "program_genes": 185,
+  "program_genes_q_below_005": 0,
+  "named_program_genes": [
+   "LTA",
+   "IL32",
+   "KLRG1",
+   "GZMK",
+   "CCR7",
+   "MAL",
+   "LGALS9",
+   "CEACAM1",
+   "ID2",
+   "IFIT1",
+   "OAS1",
+   "EBI3",
+   "FOXP3",
+   "MKI67",
+   "TNFRSF4",
+   "TNFRSF18",
+   "CCL4"
+  ],
+  "named_gray": [
+   "CCL22",
+   "GRIP1",
+   "LYRM4",
+   "FOXD1",
+   "DTX1",
+   "CEACAM5"
+  ],
+  "t_cell_share_of_atlas_expression_pct": {
+   "CCL22": 2.1,
+   "GRIP1": 6.1,
+   "LYRM4": 9.2,
+   "FOXD1": 28.5,
+   "DTX1": 7.8,
+   "CEACAM5": 0.1
+  },
+  "clipped_to_axis": [
+   "CEACAM5",
+   "MMP7"
+  ],
+  "housekeeping_band_percentile": [
+   6.539,
+   88.229
+  ],
+  "programs": {
+   "Cytotoxic effector": "Granules and effector function",
+   "Naive, stem-like": "Differentiation",
+   "Exhaustion, checkpoint": "Checkpoint and exhaustion",
+   "Type I interferon": "Interferon",
+   "IFN-γ response": "Interferon",
+   "Regulatory, Treg": "Regulatory",
+   "Proliferation": "Proliferation",
+   "Residency, help": "Immune activation"
+  }
+ },
+ "B": {
+  "panel_id": "response/tcell_gene_sets",
+  "n": {
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "n_shown": 30,
+  "n_shown_q_lt_0_05": 27,
+  "rows": {
+   "Aybey (20)": {
+    "t": -8.57,
+    "q": 6.2e-17,
+    "fdr_family": "F35",
+    "set": "Type-I IFN · Aybey",
+    "block": "Type I IFN"
+   },
+   "Curated ISG (23)": {
+    "t": -9.81,
+    "q": 9.83e-22,
+    "fdr_family": "F35",
+    "set": "ISG core (Benci-like)",
+    "block": "Type I IFN"
+   },
+   "Hallmark IFN-α (97)": {
+    "t": -9.86,
+    "q": 8.37e-22,
+    "fdr_family": "F35",
+    "set": "IFN-α response (H)",
+    "block": "Type I IFN"
+   },
+   "Benci ISG.RS (24)": {
+    "t": -10.22,
+    "q": 4.95e-23,
+    "fdr_family": "F53",
+    "set": "benci_isg_rs",
+    "block": "Type I IFN"
+   },
+   "Curated IFN-γ (14)": {
+    "t": -1.4,
+    "q": 0.307,
+    "fdr_family": "F53",
+    "set": "ifng_gs",
+    "block": "Type II IFN"
+   },
+   "Aybey (6)": {
+    "t": -1.5,
+    "q": 0.213,
+    "fdr_family": "F35",
+    "set": "Type-II IFN · Aybey",
+    "block": "Type II IFN"
+   },
+   "Benci IFNG.GS (15)": {
+    "t": -1.69,
+    "q": 0.18,
+    "fdr_family": "F53",
+    "set": "benci_ifng_gs",
+    "block": "Type II IFN"
+   },
+   "Hallmark IFN-γ (200)": {
+    "t": -8.48,
+    "q": 1.24e-16,
+    "fdr_family": "F35",
+    "set": "IFN-γ response (H)",
+    "block": "Type II IFN"
+   },
+   "JAK-STAT": {
+    "t": -14.44,
+    "q": 1.4e-45,
+    "fdr_family": "F35",
+    "set": "JAK-STAT (P)",
+    "block": "JAK-STAT"
+   },
+   "GZMK$^{+}$ effector": {
+    "t": 4.9,
+    "q": 3.75e-06,
+    "fdr_family": "F35",
+    "set": "GZMK⁺ cytokine effector",
+    "block": "Effector"
+   },
+   "Effector memory": {
+    "t": 2.82,
+    "q": 0.0129,
+    "fdr_family": "F35",
+    "set": "Effector-memory differentiation",
+    "block": "Differen-tiation"
+   },
+   "Naive": {
+    "t": -3.61,
+    "q": 0.000985,
+    "fdr_family": "F35",
+    "set": "Naive",
+    "block": "Differen-tiation"
+   },
+   "Exhausted CD8": {
+    "t": -2.34,
+    "q": 0.0421,
+    "fdr_family": "F35",
+    "set": "Exhausted CD8 (GSE9650)",
+    "block": "Exhaustion"
+   },
+   "Treg differentiation": {
+    "t": -2.91,
+    "q": 0.0104,
+    "fdr_family": "F35",
+    "set": "Treg differentiation (GO)",
+    "block": "Regulatory"
+   },
+   "Treg program": {
+    "t": -4.44,
+    "q": 3.16e-05,
+    "fdr_family": "F35",
+    "set": "Treg program",
+    "block": "Regulatory"
+   },
+   "MYC targets V2": {
+    "t": -3.45,
+    "q": 0.00212,
+    "fdr_family": "F53",
+    "set": "MYC_TARGETS_V2",
+    "block": "Prolifer-ation"
+   },
+   "MYC targets V1": {
+    "t": -4.82,
+    "q": 6.84e-06,
+    "fdr_family": "F53",
+    "set": "MYC_TARGETS_V1",
+    "block": "Prolifer-ation"
+   },
+   "Mitotic spindle": {
+    "t": -6.72,
+    "q": 1.65e-10,
+    "fdr_family": "F53",
+    "set": "MITOTIC_SPINDLE",
+    "block": "Prolifer-ation"
+   },
+   "G2M checkpoint": {
+    "t": -9.78,
+    "q": 1.12e-21,
+    "fdr_family": "F35",
+    "set": "G2M checkpoint (H)",
+    "block": "Prolifer-ation"
+   },
+   "E2F targets": {
+    "t": -12.2,
+    "q": 7.26e-33,
+    "fdr_family": "F35",
+    "set": "E2F targets (H)",
+    "block": "Prolifer-ation"
+   },
+   "p53 pathway": {
+    "t": -2.75,
+    "q": 0.0184,
+    "fdr_family": "F53",
+    "set": "P53_PATHWAY",
+    "block": "Signaling"
+   },
+   "mTORC1": {
+    "t": -2.85,
+    "q": 0.0146,
+    "fdr_family": "F53",
+    "set": "MTORC1_SIGNALING",
+    "block": "Signaling"
+   },
+   "Estrogen, early": {
+    "t": -3.33,
+    "q": 0.00307,
+    "fdr_family": "F53",
+    "set": "ESTROGEN_RESPONSE_EARLY",
+    "block": "Signaling"
+   },
+   "IL-6/JAK/STAT3": {
+    "t": -3.59,
+    "q": 0.00136,
+    "fdr_family": "F53",
+    "set": "IL6_JAK_STAT3_SIGNALING",
+    "block": "Signaling"
+   },
+   "KRAS signaling up": {
+    "t": -4.3,
+    "q": 7.49e-05,
+    "fdr_family": "F53",
+    "set": "KRAS_SIGNALING_UP",
+    "block": "Signaling"
+   },
+   "Estrogen, late": {
+    "t": -5.76,
+    "q": 5.69e-08,
+    "fdr_family": "F53",
+    "set": "ESTROGEN_RESPONSE_LATE",
+    "block": "Signaling"
+   },
+   "IL-2/STAT5": {
+    "t": -6.02,
+    "q": 7.72e-09,
+    "fdr_family": "F35",
+    "set": "IL-2 / STAT5 (H)",
+    "block": "Signaling"
+   },
+   "Glycolysis": {
+    "t": -2.59,
+    "q": 0.0283,
+    "fdr_family": "F53",
+    "set": "GLYCOLYSIS",
+    "block": "Other"
+   },
+   "Apical junction": {
+    "t": -4.96,
+    "q": 3.86e-06,
+    "fdr_family": "F53",
+    "set": "APICAL_JUNCTION",
+    "block": "Other"
+   },
+   "Inflammatory response": {
+    "t": -5.51,
+    "q": 2.09e-07,
+    "fdr_family": "F53",
+    "set": "INFLAMMATORY_RESPONSE",
+    "block": "Other"
+   }
+  }
+ },
+ "C": {
+  "panel_id": "response/treg_states_and_cd8_ratio",
+  "n": {
+   "not treated": 17,
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "min_Tregs_per_patient": 20,
+  "n_tregs_on_the_map": 27553,
+  "median_pct_of_Tregs": {
+   "not treated": {
+    "Treg CCR8+, % of Tregs": 14.73,
+    "Treg prolif, % of Tregs": 3.12
+   },
+   "nonMPR": {
+    "Treg CCR8+, % of Tregs": 8.84,
+    "Treg prolif, % of Tregs": 1.97
+   },
+   "MPR": {
+    "Treg CCR8+, % of Tregs": 5.22,
+    "Treg prolif, % of Tregs": 0.8
+   }
+  },
+  "median_pct_of_cells_in_tumor": {
+   "not treated": {
+    "Treg CCR8+, % of all cells": 0.572,
+    "Treg prolif, % of all cells": 0.111
+   },
+   "nonMPR": {
+    "Treg CCR8+, % of all cells": 0.477,
+    "Treg prolif, % of all cells": 0.085
+   },
+   "MPR": {
+    "Treg CCR8+, % of all cells": 0.287,
+    "Treg prolif, % of all cells": 0.049
+   }
+  },
+  "stats_pct_of_Tregs": {
+   "Treg CCR8-, % of Tregs | not treated vs nonMPR": {
+    "n": [
+     17,
+     18
+    ],
+    "median": [
+     81.4815,
+     86.0883
+    ],
+    "cliffs_delta": 0.412,
+    "p": 0.03913,
+    "q": 0.0587
+   },
+   "Treg CCR8-, % of Tregs | nonMPR vs MPR": {
+    "n": [
+     18,
+     9
+    ],
+    "median": [
+     86.0883,
+     94.2708
+    ],
+    "cliffs_delta": 0.519,
+    "p": 0.0328,
+    "q": 0.0587
+   },
+   "Treg CCR8-, % of Tregs | not treated vs MPR": {
+    "n": [
+     17,
+     9
+    ],
+    "median": [
+     81.4815,
+     94.2708
+    ],
+    "cliffs_delta": 0.621,
+    "p": 0.0113,
+    "q": 0.0344
+   },
+   "Treg CCR8+, % of Tregs | not treated vs nonMPR": {
+    "n": [
+     17,
+     18
+    ],
+    "median": [
+     14.7287,
+     8.8351
+    ],
+    "cliffs_delta": -0.395,
+    "p": 0.04765,
+    "q": 0.0613
+   },
+   "Treg CCR8+, % of Tregs | nonMPR vs MPR": {
+    "n": [
+     18,
+     9
+    ],
+    "median": [
+     8.8351,
+     5.2209
+    ],
+    "cliffs_delta": -0.444,
+    "p": 0.06786,
+    "q": 0.0679
+   },
+   "Treg CCR8+, % of Tregs | not treated vs MPR": {
+    "n": [
+     17,
+     9
+    ],
+    "median": [
+     14.7287,
+     5.2209
+    ],
+    "cliffs_delta": -0.595,
+    "p": 0.01529,
+    "q": 0.0344
+   },
+   "Treg prolif, % of Tregs | not treated vs nonMPR": {
+    "n": [
+     17,
+     18
+    ],
+    "median": [
+     3.125,
+     1.9744
+    ],
+    "cliffs_delta": -0.379,
+    "p": 0.05772,
+    "q": 0.0649
+   },
+   "Treg prolif, % of Tregs | nonMPR vs MPR": {
+    "n": [
+     18,
+     9
+    ],
+    "median": [
+     1.9744,
+     0.7958
+    ],
+    "cliffs_delta": -0.605,
+    "p": 0.01261,
+    "q": 0.0344
+   },
+   "Treg prolif, % of Tregs | not treated vs MPR": {
+    "n": [
+     17,
+     9
+    ],
+    "median": [
+     3.125,
+     0.7958
+    ],
+    "cliffs_delta": -0.784,
+    "p": 0.00134,
+    "q": 0.0121
+   },
+   "test": "two-sided Mann-Whitney U"
+  },
+  "stats_pct_of_cells_in_tumor": {
+   "Treg CCR8-, % of all cells | not treated vs nonMPR": {
+    "n": [
+     17,
+     18
+    ],
+    "median": [
+     3.1146,
+     4.255
+    ],
+    "cliffs_delta": 0.301,
+    "p": 0.13317,
+    "q": 0.1998
+   },
+   "Treg CCR8-, % of all cells | nonMPR vs MPR": {
+    "n": [
+     18,
+     9
+    ],
+    "median": [
+     4.255,
+     3.5682
+    ],
+    "cliffs_delta": -0.111,
+    "p": 0.66197,
+    "q": 0.662
+   },
+   "Treg CCR8-, % of all cells | not treated vs MPR": {
+    "n": [
+     17,
+     9
+    ],
+    "median": [
+     3.1146,
+     3.5682
+    ],
+    "cliffs_delta": 0.163,
+    "p": 0.51779,
+    "q": 0.6092
+   },
+   "Treg CCR8+, % of all cells | not treated vs nonMPR": {
+    "n": [
+     17,
+     18
+    ],
+    "median": [
+     0.5718,
+     0.4771
+    ],
+    "cliffs_delta": -0.124,
+    "p": 0.54147,
+    "q": 0.6092
+   },
+   "Treg CCR8+, % of all cells | nonMPR vs MPR": {
+    "n": [
+     18,
+     9
+    ],
+    "median": [
+     0.4771,
+     0.2875
+    ],
+    "cliffs_delta": -0.42,
+    "p": 0.08488,
+    "q": 0.1842
+   },
+   "Treg CCR8+, % of all cells | not treated vs MPR": {
+    "n": [
+     17,
+     9
+    ],
+    "median": [
+     0.5718,
+     0.2875
+    ],
+    "cliffs_delta": -0.464,
+    "p": 0.05924,
+    "q": 0.1777
+   },
+   "Treg prolif, % of all cells | not treated vs nonMPR": {
+    "n": [
+     17,
+     18
+    ],
+    "median": [
+     0.1115,
+     0.0848
+    ],
+    "cliffs_delta": -0.327,
+    "p": 0.10231,
+    "q": 0.1842
+   },
+   "Treg prolif, % of all cells | nonMPR vs MPR": {
+    "n": [
+     18,
+     9
+    ],
+    "median": [
+     0.0848,
+     0.0488
+    ],
+    "cliffs_delta": -0.654,
+    "p": 0.00693,
+    "q": 0.0312
+   },
+   "Treg prolif, % of all cells | not treated vs MPR": {
+    "n": [
+     17,
+     9
+    ],
+    "median": [
+     0.1115,
+     0.0488
+    ],
+    "cliffs_delta": -0.68,
+    "p": 0.0055,
+    "q": 0.0312
+   },
+   "test": "two-sided Mann-Whitney U"
+  }
+ },
+ "D": {
+  "panel_id": "flow_if_he/blood_cd8_time_course",
+  "n": {
+   "nonMPR": [
+    18,
+    17,
+    17
+   ],
+   "MPR": [
+    9,
+    8,
+    8
+   ]
+  },
+  "timepoints": [
+   "T1",
+   "T3",
+   "T4"
+  ],
+  "median_cells_per_ul": {
+   "nonMPR": [
+    547.8,
+    559.5,
+    464.4
+   ],
+   "MPR": [
+    862.4,
+    745.5,
+    440.2
+   ]
+  },
+  "bootstrap_se_of_median": {
+   "nonMPR": [
+    49.9,
+    138.5,
+    111.5
+   ],
+   "MPR": [
+    184.0,
+    218.6,
+    146.7
+   ]
+  },
+  "mann_whitney_p_per_timepoint_absolute": {
+   "T1": 0.2268,
+   "T3": 0.8867,
+   "T4": 0.9773
+  }
+ },
+ "E": {
+  "panel_id": "flow_if_he/blood_vs_tumor_cd8",
+  "n": 24,
+  "n_per_group": {
+   "nonMPR": 16,
+   "MPR": 8
+  },
+  "spearman_rho": -0.482,
+  "spearman_p": 0.0171,
+  "pearson_r": -0.37,
+  "line": "Theil-Sen fit",
+  "without_largest_fall": {
+   "rho": -0.48,
+   "p": 0.0204
+  }
+ }
+}

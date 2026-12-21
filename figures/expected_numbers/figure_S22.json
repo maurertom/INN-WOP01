@@ -1,0 +1,895 @@
+{
+ "A": {
+  "panel_id": "response/augur_cell_types",
+  "n_patients": {
+   "MPR": 9,
+   "nonMPR": 18
+  },
+  "mean_auc": {
+   "Epithelial": 0.648,
+   "Neutrophils": 0.609,
+   "Monocytes/Macrophages": 0.555,
+   "Stroma (Fibro/SMC/Pericyte)": 0.554,
+   "Eosinophils": 0.549,
+   "Endothelial": 0.543,
+   "cDCs": 0.542,
+   "T cells": 0.541,
+   "Mast cells": 0.538,
+   "Plasma cells": 0.537,
+   "NK cells": 0.536,
+   "pDCs": 0.535,
+   "B cells": 0.532
+  },
+  "rank_of_neutrophils": 2,
+  "n_cell_types": 13,
+  "n_states_scored": 64,
+  "n_states_shown": 15,
+  "n_states_scored_in_total": 67,
+  "states_left_out_of_the_ranking": {
+   "stressed T cells": {
+    "auc": 0.512,
+    "rank_among_all_scored": 64
+   },
+   "Stressed B cells": {
+    "auc": 0.648,
+    "rank_among_all_scored": 7
+   },
+   "NAN high MT": {
+    "auc": 0.516,
+    "rank_among_all_scored": 62
+   }
+  },
+  "state_auc": {
+   "TAN Angiogenic": 0.818,
+   "LUSC": 0.789,
+   "Progenitors": 0.702,
+   "CXCL9$^{+}$ TAM": 0.698,
+   "Fibroblasts, adventitial": 0.66,
+   "Plasmablasts": 0.653,
+   "LUAD": 0.648,
+   "CD4 proliferating": 0.647,
+   "Fibroblasts, alveolar": 0.638,
+   "Mac, alveolar": 0.626,
+   "TAN MHC-II": 0.623,
+   "Mac, alveolar cycling": 0.618,
+   "CD8 proliferating": 0.605,
+   "SPP1$^{+}$ TAM": 0.604,
+   "Classical mono.": 0.602
+  },
+  "reduced_subsample": {
+   "Progenitors": 37,
+   "LUAD": 33,
+   "Fibroblasts, alveolar": 25
+  },
+  "patients_with_10_cells_MPR_nonMPR": {
+   "TAN Angiogenic": [
+    2,
+    14
+   ],
+   "LUSC": [
+    3,
+    4
+   ],
+   "Progenitors": [
+    2,
+    3
+   ],
+   "CXCL9$^{+}$ TAM": [
+    5,
+    9
+   ],
+   "Fibroblasts, adventitial": [
+    1,
+    1
+   ],
+   "Plasmablasts": [
+    2,
+    4
+   ],
+   "LUAD": [
+    1,
+    13
+   ],
+   "CD4 proliferating": [
+    5,
+    14
+   ],
+   "Fibroblasts, alveolar": [
+    1,
+    2
+   ],
+   "Mac, alveolar": [
+    8,
+    17
+   ],
+   "TAN MHC-II": [
+    3,
+    17
+   ],
+   "Mac, alveolar cycling": [
+    3,
+    6
+   ],
+   "CD8 proliferating": [
+    6,
+    14
+   ],
+   "SPP1$^{+}$ TAM": [
+    9,
+    17
+   ],
+   "Classical mono.": [
+    9,
+    18
+   ]
+  },
+  "share_of_MPR_cells_in_two_patients": {
+   "TAN Angiogenic": 0.98,
+   "LUSC": 0.82,
+   "Progenitors": 0.86,
+   "CXCL9$^{+}$ TAM": 0.6,
+   "Fibroblasts, adventitial": 0.94,
+   "Plasmablasts": 0.88,
+   "LUAD": 0.58,
+   "CD4 proliferating": 0.76,
+   "Fibroblasts, alveolar": 0.64,
+   "Mac, alveolar": 0.77,
+   "TAN MHC-II": 0.73,
+   "Mac, alveolar cycling": 0.61,
+   "CD8 proliferating": 0.63,
+   "SPP1$^{+}$ TAM": 0.74,
+   "Classical mono.": 0.39
+  },
+  "rank_of_neutrophil_states": {
+   "Neutrophil Progenitors": 3,
+   "NAN Classical": 17,
+   "NAN Mature": 19,
+   "NAN Interferon": 29,
+   "TAN Interferon": 64,
+   "TAN MHC-II": 11,
+   "TAN Angiogenic": 1
+  }
+ },
+ "B": {
+  "panel_id": "neutrophil_states/cycling_cells_by_state",
+  "n_cells": 88192,
+  "unit": "cells (descriptive)",
+  "pct_cycling": {
+   "Neutrophil Progenitors": 42.1,
+   "NAN Classical": 4.8,
+   "NAN Mature": 1.7,
+   "NAN Interferon": 2.3,
+   "TAN Interferon": 0.9,
+   "TAN MHC-II": 0.7,
+   "TAN Angiogenic": 1.3
+  },
+  "cells_per_state": {
+   "Neutrophil Progenitors": 409,
+   "NAN Classical": 16762,
+   "NAN Mature": 38047,
+   "NAN Interferon": 13844,
+   "TAN Interferon": 1348,
+   "TAN MHC-II": 5826,
+   "TAN Angiogenic": 11956
+  }
+ },
+ "C": {
+  "panel_id": "neutrophil_states/ligand_receptor_repertoire_by_state",
+  "tumors": 44,
+  "pairs": 25,
+  "states": 5,
+  "blocks": 6,
+  "mean_intensity": {
+   "S100A8 → TLR4": {
+    "NAN Classical": 2.105,
+    "NAN Mature": 1.486,
+    "NAN Interferon": 1.651,
+    "TAN MHC-II": 0.831,
+    "TAN Angiogenic": 0.724
+   },
+   "MMP9 → CD44": {
+    "NAN Classical": 0.646,
+    "NAN Mature": 0.103,
+    "NAN Interferon": 0.129,
+    "TAN MHC-II": 0.104,
+    "TAN Angiogenic": 0.09
+   },
+   "SELL → PODXL": {
+    "NAN Classical": 1.472,
+    "NAN Mature": 1.076,
+    "NAN Interferon": 1.344,
+    "TAN MHC-II": 0.611,
+    "TAN Angiogenic": 0.51
+   },
+   "C3 → CR1": {
+    "NAN Classical": 0.677,
+    "NAN Mature": 0.357,
+    "NAN Interferon": 0.384,
+    "TAN MHC-II": 0.257,
+    "TAN Angiogenic": 0.229
+   },
+   "CXCL8 → CXCR2": {
+    "NAN Classical": 1.037,
+    "NAN Mature": 1.18,
+    "NAN Interferon": 1.255,
+    "TAN MHC-II": 0.532,
+    "TAN Angiogenic": 0.466
+   },
+   "CXCL2 → CXCR2": {
+    "NAN Classical": 1.212,
+    "NAN Mature": 1.334,
+    "NAN Interferon": 1.384,
+    "TAN MHC-II": 0.672,
+    "TAN Angiogenic": 0.562
+   },
+   "CXCL8 → CXCR1": {
+    "NAN Classical": 0.671,
+    "NAN Mature": 0.707,
+    "NAN Interferon": 0.704,
+    "TAN MHC-II": 0.304,
+    "TAN Angiogenic": 0.208
+   },
+   "TNFSF10 → TNFRSF10B": {
+    "NAN Classical": 0.308,
+    "NAN Mature": 0.221,
+    "NAN Interferon": 0.399,
+    "TAN MHC-II": 0.203,
+    "TAN Angiogenic": 0.039
+   },
+   "LGALS9 → HAVCR2": {
+    "NAN Classical": 0.063,
+    "NAN Mature": 0.105,
+    "NAN Interferon": 0.139,
+    "TAN MHC-II": 0.114,
+    "TAN Angiogenic": 0.053
+   },
+   "TNFSF13B → TNFRSF13C": {
+    "NAN Classical": 0.482,
+    "NAN Mature": 0.484,
+    "NAN Interferon": 0.623,
+    "TAN MHC-II": 0.421,
+    "TAN Angiogenic": 0.195
+   },
+   "HLA-E → KLRC1/KLRD1": {
+    "NAN Classical": 0.804,
+    "NAN Mature": 0.822,
+    "NAN Interferon": 0.906,
+    "TAN MHC-II": 0.836,
+    "TAN Angiogenic": 0.755
+   },
+   "SECTM1 → CD7": {
+    "NAN Classical": 0.132,
+    "NAN Mature": 0.248,
+    "NAN Interferon": 0.345,
+    "TAN MHC-II": 0.32,
+    "TAN Angiogenic": 0.212
+   },
+   "HLA-DRA → CD4": {
+    "NAN Classical": 0.687,
+    "NAN Mature": 0.774,
+    "NAN Interferon": 0.735,
+    "TAN MHC-II": 1.384,
+    "TAN Angiogenic": 0.898
+   },
+   "CD274 → PDCD1": {
+    "NAN Classical": 0.0,
+    "NAN Mature": 0.004,
+    "NAN Interferon": 0.037,
+    "TAN MHC-II": 0.14,
+    "TAN Angiogenic": 0.04
+   },
+   "ICAM1 → ITGAL/ITGB2": {
+    "NAN Classical": 0.538,
+    "NAN Mature": 0.719,
+    "NAN Interferon": 0.731,
+    "TAN MHC-II": 1.097,
+    "TAN Angiogenic": 0.9
+   },
+   "TNF → TNFRSF1A": {
+    "NAN Classical": 0.0,
+    "NAN Mature": 0.009,
+    "NAN Interferon": 0.014,
+    "TAN MHC-II": 0.127,
+    "TAN Angiogenic": 0.056
+   },
+   "IL1A → IL1R1/IL1RAP": {
+    "NAN Classical": 0.0,
+    "NAN Mature": 0.003,
+    "NAN Interferon": 0.022,
+    "TAN MHC-II": 0.158,
+    "TAN Angiogenic": 0.094
+   },
+   "HMGB1 → TLR2": {
+    "NAN Classical": 0.861,
+    "NAN Mature": 0.913,
+    "NAN Interferon": 0.913,
+    "TAN MHC-II": 1.145,
+    "TAN Angiogenic": 0.97
+   },
+   "CCL4 → CCR5": {
+    "NAN Classical": 0.033,
+    "NAN Mature": 0.118,
+    "NAN Interferon": 0.068,
+    "TAN MHC-II": 0.729,
+    "TAN Angiogenic": 0.512
+   },
+   "SPP1 → CD44": {
+    "NAN Classical": 0.074,
+    "NAN Mature": 0.116,
+    "NAN Interferon": 0.077,
+    "TAN MHC-II": 0.654,
+    "TAN Angiogenic": 0.594
+   },
+   "CXCL12 → CXCR4": {
+    "NAN Classical": 0.696,
+    "NAN Mature": 0.905,
+    "NAN Interferon": 0.846,
+    "TAN MHC-II": 1.437,
+    "TAN Angiogenic": 1.375
+   },
+   "VEGFA → FLT1/KDR": {
+    "NAN Classical": 0.11,
+    "NAN Mature": 0.197,
+    "NAN Interferon": 0.077,
+    "TAN MHC-II": 0.383,
+    "TAN Angiogenic": 0.792
+   },
+   "PLAU → PLAUR": {
+    "NAN Classical": 0.042,
+    "NAN Mature": 0.105,
+    "NAN Interferon": 0.026,
+    "TAN MHC-II": 0.328,
+    "TAN Angiogenic": 0.567
+   },
+   "LGALS3 → LAG3": {
+    "NAN Classical": 0.046,
+    "NAN Mature": 0.054,
+    "NAN Interferon": 0.041,
+    "TAN MHC-II": 0.12,
+    "TAN Angiogenic": 0.279
+   },
+   "TIMP1 → CD63": {
+    "NAN Classical": 0.614,
+    "NAN Mature": 0.582,
+    "NAN Interferon": 0.59,
+    "TAN MHC-II": 0.743,
+    "TAN Angiogenic": 0.942
+   }
+  },
+  "share_of_samples_with_the_pair": {
+   "S100A8 → TLR4": {
+    "NAN Classical": 1.0,
+    "NAN Mature": 1.0,
+    "NAN Interferon": 1.0,
+    "TAN MHC-II": 1.0,
+    "TAN Angiogenic": 1.0
+   },
+   "MMP9 → CD44": {
+    "NAN Classical": 1.0,
+    "NAN Mature": 0.286,
+    "NAN Interferon": 0.375,
+    "TAN MHC-II": 0.25,
+    "TAN Angiogenic": 0.259
+   },
+   "SELL → PODXL": {
+    "NAN Classical": 0.957,
+    "NAN Mature": 0.963,
+    "NAN Interferon": 0.958,
+    "TAN MHC-II": 0.947,
+    "TAN Angiogenic": 0.929
+   },
+   "C3 → CR1": {
+    "NAN Classical": 0.889,
+    "NAN Mature": 0.8,
+    "NAN Interferon": 0.75,
+    "TAN MHC-II": 0.594,
+    "TAN Angiogenic": 0.519
+   },
+   "CXCL8 → CXCR2": {
+    "NAN Classical": 1.0,
+    "NAN Mature": 1.0,
+    "NAN Interferon": 1.0,
+    "TAN MHC-II": 1.0,
+    "TAN Angiogenic": 0.852
+   },
+   "CXCL2 → CXCR2": {
+    "NAN Classical": 1.0,
+    "NAN Mature": 1.0,
+    "NAN Interferon": 1.0,
+    "TAN MHC-II": 1.0,
+    "TAN Angiogenic": 0.857
+   },
+   "CXCL8 → CXCR1": {
+    "NAN Classical": 1.0,
+    "NAN Mature": 1.0,
+    "NAN Interferon": 1.0,
+    "TAN MHC-II": 0.781,
+    "TAN Angiogenic": 0.63
+   },
+   "TNFSF10 → TNFRSF10B": {
+    "NAN Classical": 0.926,
+    "NAN Mature": 0.943,
+    "NAN Interferon": 0.969,
+    "TAN MHC-II": 0.844,
+    "TAN Angiogenic": 0.259
+   },
+   "LGALS9 → HAVCR2": {
+    "NAN Classical": 0.471,
+    "NAN Mature": 0.667,
+    "NAN Interferon": 0.816,
+    "TAN MHC-II": 0.657,
+    "TAN Angiogenic": 0.321
+   },
+   "TNFSF13B → TNFRSF13C": {
+    "NAN Classical": 0.971,
+    "NAN Mature": 1.0,
+    "NAN Interferon": 0.974,
+    "TAN MHC-II": 0.914,
+    "TAN Angiogenic": 0.464
+   },
+   "HLA-E → KLRC1/KLRD1": {
+    "NAN Classical": 0.971,
+    "NAN Mature": 0.976,
+    "NAN Interferon": 0.974,
+    "TAN MHC-II": 0.971,
+    "TAN Angiogenic": 0.964
+   },
+   "SECTM1 → CD7": {
+    "NAN Classical": 0.647,
+    "NAN Mature": 0.952,
+    "NAN Interferon": 1.0,
+    "TAN MHC-II": 0.914,
+    "TAN Angiogenic": 0.786
+   },
+   "HLA-DRA → CD4": {
+    "NAN Classical": 0.971,
+    "NAN Mature": 1.0,
+    "NAN Interferon": 0.947,
+    "TAN MHC-II": 1.0,
+    "TAN Angiogenic": 1.0
+   },
+   "CD274 → PDCD1": {
+    "NAN Classical": 0.0,
+    "NAN Mature": 0.071,
+    "NAN Interferon": 0.395,
+    "TAN MHC-II": 0.857,
+    "TAN Angiogenic": 0.357
+   },
+   "ICAM1 → ITGAL/ITGB2": {
+    "NAN Classical": 1.0,
+    "NAN Mature": 1.0,
+    "NAN Interferon": 1.0,
+    "TAN MHC-II": 1.0,
+    "TAN Angiogenic": 1.0
+   },
+   "TNF → TNFRSF1A": {
+    "NAN Classical": 0.0,
+    "NAN Mature": 0.057,
+    "NAN Interferon": 0.094,
+    "TAN MHC-II": 0.562,
+    "TAN Angiogenic": 0.333
+   },
+   "IL1A → IL1R1/IL1RAP": {
+    "NAN Classical": 0.0,
+    "NAN Mature": 0.029,
+    "NAN Interferon": 0.094,
+    "TAN MHC-II": 0.688,
+    "TAN Angiogenic": 0.481
+   },
+   "HMGB1 → TLR2": {
+    "NAN Classical": 1.0,
+    "NAN Mature": 1.0,
+    "NAN Interferon": 1.0,
+    "TAN MHC-II": 1.0,
+    "TAN Angiogenic": 1.0
+   },
+   "CCL4 → CCR5": {
+    "NAN Classical": 0.147,
+    "NAN Mature": 0.429,
+    "NAN Interferon": 0.263,
+    "TAN MHC-II": 1.0,
+    "TAN Angiogenic": 0.964
+   },
+   "SPP1 → CD44": {
+    "NAN Classical": 0.118,
+    "NAN Mature": 0.167,
+    "NAN Interferon": 0.105,
+    "TAN MHC-II": 0.771,
+    "TAN Angiogenic": 0.679
+   },
+   "CXCL12 → CXCR4": {
+    "NAN Classical": 0.941,
+    "NAN Mature": 0.957,
+    "NAN Interferon": 0.947,
+    "TAN MHC-II": 0.947,
+    "TAN Angiogenic": 0.938
+   },
+   "VEGFA → FLT1/KDR": {
+    "NAN Classical": 0.435,
+    "NAN Mature": 0.63,
+    "NAN Interferon": 0.292,
+    "TAN MHC-II": 0.842,
+    "TAN Angiogenic": 1.0
+   },
+   "PLAU → PLAUR": {
+    "NAN Classical": 0.148,
+    "NAN Mature": 0.314,
+    "NAN Interferon": 0.094,
+    "TAN MHC-II": 0.844,
+    "TAN Angiogenic": 0.963
+   },
+   "LGALS3 → LAG3": {
+    "NAN Classical": 0.529,
+    "NAN Mature": 0.5,
+    "NAN Interferon": 0.395,
+    "TAN MHC-II": 0.829,
+    "TAN Angiogenic": 0.964
+   },
+   "TIMP1 → CD63": {
+    "NAN Classical": 1.0,
+    "NAN Mature": 0.957,
+    "NAN Interferon": 1.0,
+    "TAN MHC-II": 1.0,
+    "TAN Angiogenic": 1.0
+   }
+  },
+  "ringed": {
+   "S100A8 → TLR4": [
+    "NAN Classical",
+    "NAN Interferon"
+   ],
+   "MMP9 → CD44": [
+    "NAN Classical"
+   ],
+   "SELL → PODXL": [
+    "NAN Classical",
+    "NAN Interferon"
+   ],
+   "C3 → CR1": [
+    "NAN Classical"
+   ],
+   "CXCL8 → CXCR2": [
+    "NAN Classical",
+    "NAN Mature",
+    "NAN Interferon"
+   ],
+   "CXCL2 → CXCR2": [
+    "NAN Classical",
+    "NAN Mature",
+    "NAN Interferon"
+   ],
+   "CXCL8 → CXCR1": [
+    "NAN Classical",
+    "NAN Mature",
+    "NAN Interferon"
+   ],
+   "TNFSF10 → TNFRSF10B": [
+    "NAN Classical",
+    "NAN Interferon"
+   ],
+   "LGALS9 → HAVCR2": [
+    "NAN Interferon"
+   ],
+   "TNFSF13B → TNFRSF13C": [
+    "NAN Interferon"
+   ],
+   "HLA-E → KLRC1/KLRD1": [
+    "NAN Interferon"
+   ],
+   "SECTM1 → CD7": [
+    "NAN Interferon",
+    "TAN MHC-II"
+   ],
+   "HLA-DRA → CD4": [
+    "TAN MHC-II"
+   ],
+   "CD274 → PDCD1": [
+    "TAN MHC-II"
+   ],
+   "ICAM1 → ITGAL/ITGB2": [
+    "TAN MHC-II",
+    "TAN Angiogenic"
+   ],
+   "TNF → TNFRSF1A": [
+    "TAN MHC-II"
+   ],
+   "IL1A → IL1R1/IL1RAP": [
+    "TAN MHC-II"
+   ],
+   "HMGB1 → TLR2": [
+    "TAN MHC-II"
+   ],
+   "CCL4 → CCR5": [
+    "TAN MHC-II",
+    "TAN Angiogenic"
+   ],
+   "SPP1 → CD44": [
+    "TAN MHC-II",
+    "TAN Angiogenic"
+   ],
+   "CXCL12 → CXCR4": [
+    "TAN MHC-II",
+    "TAN Angiogenic"
+   ],
+   "VEGFA → FLT1/KDR": [
+    "TAN MHC-II",
+    "TAN Angiogenic"
+   ],
+   "PLAU → PLAUR": [
+    "TAN MHC-II",
+    "TAN Angiogenic"
+   ],
+   "LGALS3 → LAG3": [
+    "TAN Angiogenic"
+   ],
+   "TIMP1 → CD63": [
+    "TAN MHC-II",
+    "TAN Angiogenic"
+   ]
+  },
+  "not_scored": [
+   "Neutrophil Progenitors",
+   "TAN Interferon"
+  ],
+  "unit": "sample"
+ },
+ "D": {
+  "panel_id": "neutrophil_states/tumor_states_pct_of_neutrophils",
+  "tissue": "Tumor",
+  "denominators": [
+   "of neutrophils",
+   "of all cells"
+  ],
+  "n": {
+   "Treatment-naive": 16,
+   "non-MPR": 18,
+   "MPR": 9
+  },
+  "min_neutrophils_per_sample": 20,
+  "axis": "square root",
+  "of_neutrophils": {
+   "median_pct": {
+    "Neutrophil Progenitors": {
+     "Treatment-naive": 0.0,
+     "non-MPR": 0.219,
+     "MPR": 0.288
+    },
+    "NAN Classical": {
+     "Treatment-naive": 4.742,
+     "non-MPR": 10.877,
+     "MPR": 28.409
+    },
+    "NAN Mature": {
+     "Treatment-naive": 25.777,
+     "non-MPR": 33.435,
+     "MPR": 43.182
+    },
+    "NAN Interferon": {
+     "Treatment-naive": 8.232,
+     "non-MPR": 10.543,
+     "MPR": 6.195
+    },
+    "TAN Interferon": {
+     "Treatment-naive": 0.51,
+     "non-MPR": 0.709,
+     "MPR": 0.0
+    },
+    "TAN MHC-II": {
+     "Treatment-naive": 7.514,
+     "non-MPR": 18.497,
+     "MPR": 3.488
+    },
+    "TAN Angiogenic": {
+     "Treatment-naive": 13.871,
+     "non-MPR": 13.814,
+     "MPR": 0.737
+    }
+   },
+   "kruskal_wallis_p": {
+    "Neutrophil Progenitors": 0.0274,
+    "NAN Classical": 0.0477,
+    "NAN Mature": 0.2102,
+    "NAN Interferon": 0.5638,
+    "TAN Interferon": 0.0168,
+    "TAN MHC-II": 0.0198,
+    "TAN Angiogenic": 0.0361
+   },
+   "p": {
+    "Neutrophil Progenitors": {
+     "Treatment-naive vs non-MPR": 0.01018,
+     "non-MPR vs MPR": 1.0,
+     "Treatment-naive vs MPR": 0.05125
+    },
+    "NAN Classical": {
+     "Treatment-naive vs non-MPR": 0.07558,
+     "non-MPR vs MPR": 0.1729,
+     "Treatment-naive vs MPR": 0.04445
+    },
+    "NAN Mature": {
+     "Treatment-naive vs non-MPR": 0.6788,
+     "non-MPR vs MPR": 0.04768,
+     "Treatment-naive vs MPR": 0.2696
+    },
+    "NAN Interferon": {
+     "Treatment-naive vs non-MPR": 0.3088,
+     "non-MPR vs MPR": 0.5892,
+     "Treatment-naive vs MPR": 0.7129
+    },
+    "TAN Interferon": {
+     "Treatment-naive vs non-MPR": 0.6649,
+     "non-MPR vs MPR": 0.004291,
+     "Treatment-naive vs MPR": 0.02639
+    },
+    "TAN MHC-II": {
+     "Treatment-naive vs non-MPR": 0.1425,
+     "non-MPR vs MPR": 0.01677,
+     "Treatment-naive vs MPR": 0.03879
+    },
+    "TAN Angiogenic": {
+     "Treatment-naive vs non-MPR": 0.2771,
+     "non-MPR vs MPR": 0.0944,
+     "Treatment-naive vs MPR": 0.01174
+    }
+   },
+   "q": {
+    "Neutrophil Progenitors": {
+     "Treatment-naive vs non-MPR": 0.03054,
+     "non-MPR vs MPR": 1.0,
+     "Treatment-naive vs MPR": 0.07688
+    },
+    "NAN Classical": {
+     "Treatment-naive vs non-MPR": 0.1134,
+     "non-MPR vs MPR": 0.1729,
+     "Treatment-naive vs MPR": 0.1134
+    },
+    "NAN Mature": {
+     "Treatment-naive vs non-MPR": 0.6788,
+     "non-MPR vs MPR": 0.143,
+     "Treatment-naive vs MPR": 0.4044
+    },
+    "NAN Interferon": {
+     "Treatment-naive vs non-MPR": 0.7129,
+     "non-MPR vs MPR": 0.7129,
+     "Treatment-naive vs MPR": 0.7129
+    },
+    "TAN Interferon": {
+     "Treatment-naive vs non-MPR": 0.6649,
+     "non-MPR vs MPR": 0.01287,
+     "Treatment-naive vs MPR": 0.03959
+    },
+    "TAN MHC-II": {
+     "Treatment-naive vs non-MPR": 0.1425,
+     "non-MPR vs MPR": 0.05031,
+     "Treatment-naive vs MPR": 0.05819
+    },
+    "TAN Angiogenic": {
+     "Treatment-naive vs non-MPR": 0.2771,
+     "non-MPR vs MPR": 0.1416,
+     "Treatment-naive vs MPR": 0.03523
+    }
+   }
+  },
+  "of_all_cells": {
+   "median_pct": {
+    "Neutrophil Progenitors": {
+     "Treatment-naive": 0.0,
+     "non-MPR": 0.023,
+     "MPR": 0.015
+    },
+    "NAN Classical": {
+     "Treatment-naive": 0.138,
+     "non-MPR": 0.721,
+     "MPR": 0.463
+    },
+    "NAN Mature": {
+     "Treatment-naive": 2.019,
+     "non-MPR": 2.471,
+     "MPR": 2.565
+    },
+    "NAN Interferon": {
+     "Treatment-naive": 0.331,
+     "non-MPR": 0.766,
+     "MPR": 0.485
+    },
+    "TAN Interferon": {
+     "Treatment-naive": 0.024,
+     "non-MPR": 0.056,
+     "MPR": 0.0
+    },
+    "TAN MHC-II": {
+     "Treatment-naive": 0.3,
+     "non-MPR": 0.994,
+     "MPR": 0.056
+    },
+    "TAN Angiogenic": {
+     "Treatment-naive": 0.348,
+     "non-MPR": 0.554,
+     "MPR": 0.052
+    }
+   },
+   "kruskal_wallis_p": {
+    "Neutrophil Progenitors": 0.0166,
+    "NAN Classical": 0.0204,
+    "NAN Mature": 0.5539,
+    "NAN Interferon": 0.1646,
+    "TAN Interferon": 0.0051,
+    "TAN MHC-II": 0.0048,
+    "TAN Angiogenic": 0.0811
+   },
+   "p": {
+    "Neutrophil Progenitors": {
+     "Treatment-naive vs non-MPR": 0.005926,
+     "non-MPR vs MPR": 0.4837,
+     "Treatment-naive vs MPR": 0.05937
+    },
+    "NAN Classical": {
+     "Treatment-naive vs non-MPR": 0.005478,
+     "non-MPR vs MPR": 0.8571,
+     "Treatment-naive vs MPR": 0.0949
+    },
+    "NAN Mature": {
+     "Treatment-naive vs non-MPR": 0.2771,
+     "non-MPR vs MPR": 0.7773,
+     "Treatment-naive vs MPR": 0.6304
+    },
+    "NAN Interferon": {
+     "Treatment-naive vs non-MPR": 0.1012,
+     "non-MPR vs MPR": 0.1427,
+     "Treatment-naive vs MPR": 0.7989
+    },
+    "TAN Interferon": {
+     "Treatment-naive vs non-MPR": 0.3067,
+     "non-MPR vs MPR": 0.001056,
+     "Treatment-naive vs MPR": 0.02639
+    },
+    "TAN MHC-II": {
+     "Treatment-naive vs non-MPR": 0.0649,
+     "non-MPR vs MPR": 0.00366,
+     "Treatment-naive vs MPR": 0.03879
+    },
+    "TAN Angiogenic": {
+     "Treatment-naive vs non-MPR": 0.8766,
+     "non-MPR vs MPR": 0.1165,
+     "Treatment-naive vs MPR": 0.01377
+    }
+   },
+   "q": {
+    "Neutrophil Progenitors": {
+     "Treatment-naive vs non-MPR": 0.01778,
+     "non-MPR vs MPR": 0.4837,
+     "Treatment-naive vs MPR": 0.08905
+    },
+    "NAN Classical": {
+     "Treatment-naive vs non-MPR": 0.01643,
+     "non-MPR vs MPR": 0.8571,
+     "Treatment-naive vs MPR": 0.1423
+    },
+    "NAN Mature": {
+     "Treatment-naive vs non-MPR": 0.7773,
+     "non-MPR vs MPR": 0.7773,
+     "Treatment-naive vs MPR": 0.7773
+    },
+    "NAN Interferon": {
+     "Treatment-naive vs non-MPR": 0.214,
+     "non-MPR vs MPR": 0.214,
+     "Treatment-naive vs MPR": 0.7989
+    },
+    "TAN Interferon": {
+     "Treatment-naive vs non-MPR": 0.3067,
+     "non-MPR vs MPR": 0.003168,
+     "Treatment-naive vs MPR": 0.03959
+    },
+    "TAN MHC-II": {
+     "Treatment-naive vs non-MPR": 0.0649,
+     "non-MPR vs MPR": 0.01098,
+     "Treatment-naive vs MPR": 0.05819
+    },
+    "TAN Angiogenic": {
+     "Treatment-naive vs non-MPR": 0.8766,
+     "non-MPR vs MPR": 0.1747,
+     "Treatment-naive vs MPR": 0.04131
+    }
+   }
+  }
+ }
+}

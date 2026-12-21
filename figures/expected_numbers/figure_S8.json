@@ -1,0 +1,138 @@
+{
+ "A": {
+  "panel_id": "atlas_overview/epithelial_umap_cnv_score",
+  "n_cells": 48323,
+  "n_scored": 45585,
+  "n_unscored": 2738,
+  "color_limits": [
+   -0.2,
+   0.8
+  ],
+  "median_r": 0.5264,
+  "auroc": 0.9759,
+  "auroc_permuted": 0.871,
+  "auroc_samples": 47
+ },
+ "B": {
+  "panel_id": "treatment_effect/epithelial_states_per_patient",
+  "n_naive": 17,
+  "n_INNWOP": 27,
+  "q_Malignant": 0.0005943926932119194,
+  "q_Alveolar cell type 2": 0.0005943926932119194,
+  "q_Alveolar cell type 1": 0.03685848105259082,
+  "q_Club cells": 0.02356346997054283,
+  "q_Goblet cells": 0.03685848105259082,
+  "q_Basal cells": 0.03685848105259082,
+  "q_Ciliated": 0.2375765745203262
+ },
+ "C": {
+  "panel_id": "treatment_effect/malignant_umap_unintegrated",
+  "n_cells": 22293,
+  "n_patients": 43,
+  "n_cells_naive": 13920,
+  "n_cells_INNWOP": 8373,
+  "n_cells_LUAD": 17038,
+  "n_cells_LUSC": 5255
+ },
+ "D": {
+  "panel_id": "treatment_effect/malignant_volcano",
+  "n_genes": 15154,
+  "n_drawn": 15068,
+  "n_without_p": 86,
+  "n_fdr5": 1264,
+  "n_higher": 409,
+  "n_lower": 855,
+  "n_naive": 17,
+  "n_INNWOP": 19,
+  "bold": [
+   "ANGPTL4",
+   "CD274",
+   "FN1",
+   "LGALS1",
+   "MMP14",
+   "PLAT",
+   "TFPI2",
+   "ZEB2"
+  ]
+ },
+ "E": {
+  "panel_id": "treatment_effect/malignant_gene_sets_fdr",
+  "n_sets": 59,
+  "n_fdr5": 22,
+  "n_lower": 10,
+  "n_higher": 12
+ },
+ "F": {
+  "panel_id": "treatment_effect/xenium_field_antigen_processing_transcripts",
+  "section_id": "NSCLC_P21_C",
+  "field_um": [
+   540.0,
+   432.0
+  ],
+  "n_cells": 2148,
+  "n_tumor": 1492,
+  "n_cd8_t": 39,
+  "n_other": 617,
+  "n_transcripts_tumor": 6263,
+  "n_dots_drawn": 6849
+ },
+ "G": {
+  "panel_id": "treatment_effect/antigen_processing_near_far_by_partner",
+  "n_patients": {
+   "CD8 T": 27,
+   "CD4 T": 29,
+   "B cell": 27,
+   "Plasma": 27,
+   "Macrophage": 29,
+   "Fibroblast": 27,
+   "Endothelium": 31
+  },
+  "q": {
+   "CD8 T": 1.564621925354004e-07,
+   "CD4 T": 2.60770320892334e-08,
+   "B cell": 3.476937611897787e-07,
+   "Plasma": 2.630650997161865e-05,
+   "Macrophage": 2.0874664187431335e-05,
+   "Fibroblast": 0.2686719596385956,
+   "Endothelium": 0.10091896494850516
+  }
+ },
+ "H": {
+  "panel_id": "treatment_effect/metabolic_tasks_by_system",
+  "Golgi processing": {
+   "tested": 6,
+   "lower": 0,
+   "higher": 1
+  },
+  "Nucleotides": {
+   "tested": 17,
+   "lower": 1,
+   "higher": 0
+  },
+  "Vitamins, cofactors": {
+   "tested": 8,
+   "lower": 2,
+   "higher": 0
+  },
+  "Energy": {
+   "tested": 8,
+   "lower": 3,
+   "higher": 0
+  },
+  "Carbohydrates": {
+   "tested": 35,
+   "lower": 9,
+   "higher": 1
+  },
+  "Lipids": {
+   "tested": 38,
+   "lower": 18,
+   "higher": 0
+  },
+  "Amino acids": {
+   "tested": 77,
+   "lower": 33,
+   "higher": 0
+  }
+ }
+}

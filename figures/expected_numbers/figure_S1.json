@@ -1,0 +1,523 @@
+{
+ "A": {
+  "panel_id": "cohort_clinical/pretreatment_stage",
+  "n": 33,
+  "substage_counts": {
+   "IA2": 11,
+   "IA3": 8,
+   "IB": 7,
+   "IIA": 1,
+   "IIB": 4,
+   "IIIA": 2
+  },
+  "stage_counts": {
+   "I": 26,
+   "II": 5,
+   "III": 2
+  },
+  "stage_I_pct": 78.8,
+  "stage_IA_pct_of_all_patients": 57.6,
+  "stage_IA_pct_of_stage_I_patients": 73.1,
+  "edition": "UICC 8th"
+ },
+ "B": {
+  "panel_id": "cohort_clinical/baseline_variables_odds_ratio",
+  "n": 31,
+  "n_mpr": 10,
+  "n_non_mpr": 21,
+  "family": "Benjamini-Hochberg over 16 variables",
+  "dropped_constant": [
+   "Ever-smoker"
+  ],
+  "rows": {
+   "PD-L1 TPS": {
+    "contrast": "per 10 percentage points",
+    "mpr_cells": "",
+    "OR": 1.616,
+    "ci": [
+     1.243,
+     2.336
+    ],
+    "p": 8.16e-05,
+    "q": 0.00131
+   },
+   "Tumor diameter": {
+    "contrast": "per 10 mm",
+    "mpr_cells": "",
+    "OR": 1.466,
+    "ci": [
+     0.755,
+     3.002
+    ],
+    "p": 0.254,
+    "q": 0.685
+   },
+   "Baseline SUVmax": {
+    "contrast": "per 5 units",
+    "mpr_cells": "",
+    "OR": 1.423,
+    "ci": [
+     0.736,
+     2.9
+    ],
+    "p": 0.291,
+    "q": 0.685
+   },
+   "T category": {
+    "contrast": "per 1 SD",
+    "mpr_cells": "",
+    "OR": 1.373,
+    "ci": [
+     0.665,
+     2.892
+    ],
+    "p": 0.385,
+    "q": 0.685
+   },
+   "N category": {
+    "mpr_cells": "1/1 vs 9/30",
+    "OR": 6.789,
+    "ci": [
+     0.331,
+     1029.061
+    ],
+    "p": 0.213,
+    "q": 0.685
+   },
+   "UICC stage": {
+    "contrast": "per 1 SD",
+    "mpr_cells": "",
+    "OR": 1.483,
+    "ci": [
+     0.727,
+     3.146
+    ],
+    "p": 0.275,
+    "q": 0.685
+   },
+   "Histology": {
+    "mpr_cells": "8/25 vs 2/6",
+    "OR": 0.874,
+    "ci": [
+     0.156,
+     5.858
+    ],
+    "p": 0.881,
+    "q": 0.881
+   },
+   "Age": {
+    "contrast": "per 10 years",
+    "mpr_cells": "",
+    "OR": 0.864,
+    "ci": [
+     0.357,
+     2.13
+    ],
+    "p": 0.74,
+    "q": 0.846
+   },
+   "Sex": {
+    "mpr_cells": "6/16 vs 4/15",
+    "OR": 1.582,
+    "ci": [
+     0.369,
+     7.238
+    ],
+    "p": 0.537,
+    "q": 0.781
+   },
+   "ECOG PS": {
+    "mpr_cells": "1/4 vs 9/27",
+    "OR": 0.835,
+    "ci": [
+     0.073,
+     6.0
+    ],
+    "p": 0.863,
+    "q": 0.881
+   },
+   "Pack-years": {
+    "contrast": "per 10 pack-years",
+    "mpr_cells": "",
+    "OR": 0.922,
+    "ci": [
+     0.62,
+     1.262
+    ],
+    "p": 0.628,
+    "q": 0.837
+   },
+   "TP53": {
+    "mpr_cells": "5/12 vs 5/19",
+    "OR": 1.933,
+    "ci": [
+     0.439,
+     8.754
+    ],
+    "p": 0.38,
+    "q": 0.685
+   },
+   "KRAS": {
+    "mpr_cells": "3/11 vs 7/20",
+    "OR": 0.741,
+    "ci": [
+     0.146,
+     3.328
+    ],
+    "p": 0.7,
+    "q": 0.846
+   },
+   "KRAS G12C": {
+    "mpr_cells": "3/7 vs 7/24",
+    "OR": 1.815,
+    "ci": [
+     0.332,
+     9.531
+    ],
+    "p": 0.479,
+    "q": 0.766
+   },
+   "KEAP1": {
+    "mpr_cells": "3/4 vs 7/27",
+    "OR": 6.378,
+    "ci": [
+     0.88,
+     74.335
+    ],
+    "p": 0.0668,
+    "q": 0.535
+   },
+   "STK11": {
+    "mpr_cells": "0/3 vs 10/28",
+    "OR": 0.252,
+    "ci": [
+     0.002,
+     2.983
+    ],
+    "p": 0.31,
+    "q": 0.685
+   }
+  },
+  "pdl1_or_per_10_points": 1.62,
+  "pdl1_ci": [
+   1.24,
+   2.34
+  ],
+  "pdl1_p": 8.16e-05,
+  "pdl1_q": 0.00131,
+  "next_smallest_q": 0.535,
+  "axis": [
+   0.04,
+   120.0
+  ],
+  "clipped": [
+   "N category",
+   "STK11"
+  ]
+ },
+ "C": {
+  "panel_id": "cohort_clinical/pdl1_vs_rvt",
+  "n": 31,
+  "spearman_rho": -0.504,
+  "spearman_p": 0.0039,
+  "bootstrap_ci": [
+   -0.74,
+   -0.14
+  ],
+  "bootstrap_resamples": 10000,
+  "pearson_r": -0.407,
+  "pearson_p": 0.023,
+  "r_squared": 0.165,
+  "n_per_category": {
+   "pCR": 1,
+   "MPR": 9,
+   "pPR": 12,
+   "NR": 9
+  }
+ },
+ "D": {
+  "panel_id": "cohort_clinical/pdl1_by_response",
+  "n": 31,
+  "n_mpr": 10,
+  "n_non_mpr": 21,
+  "median_tps_mpr": 85.0,
+  "median_tps_non_mpr": 5.0,
+  "mann_whitney_u": 191.0,
+  "mann_whitney_p": 0.00028,
+  "printed_mann_whitney": "p < 0.001",
+  "strata": {
+   "< 1%": "0/6",
+   "1–49%": "2/14",
+   "≥ 50%": "8/11"
+  },
+  "cochran_armitage_z": 3.34,
+  "cochran_armitage_p": 0.00084,
+  "printed_trend": "p < 0.001"
+ },
+ "E": {
+  "panel_id": "cohort_clinical/imaging_response_concordance",
+  "n": 31,
+  "n_mpr": 10,
+  "n_non_mpr": 21,
+  "mpr_rate_pct": 32.3,
+  "irecist": {
+   "sens": {
+    "k": 3,
+    "n": 10,
+    "est": 0.3,
+    "lo": 0.1078,
+    "hi": 0.6032
+   },
+   "spec": {
+    "k": 18,
+    "n": 21,
+    "est": 0.8571,
+    "lo": 0.6536,
+    "hi": 0.9502
+   },
+   "ppv": {
+    "k": 3,
+    "n": 6,
+    "est": 0.5,
+    "lo": 0.1876,
+    "hi": 0.8124
+   },
+   "npv": {
+    "k": 18,
+    "n": 25,
+    "est": 0.72,
+    "lo": 0.5242,
+    "hi": 0.8572
+   },
+   "kappa": {
+    "kappa": 0.1755,
+    "se": 0.1805,
+    "lo": -0.1783,
+    "hi": 0.5294,
+    "boot_lo": -0.1749,
+    "boot_hi": 0.5201
+   },
+   "odds_ratio": 2.5714285714285716,
+   "fisher_p": 0.35783349020278943,
+   "TP": 3,
+   "FN": 7,
+   "TN": 18,
+   "FP": 3,
+   "n": 31
+  },
+  "fisher_bh_q": 0.3578,
+  "mcnemar_exact_p_irecist_vs_pet": 0.3877
+ },
+ "F": {
+  "panel_id": "cohort_clinical/metabolic_response_concordance",
+  "n": 31,
+  "n_mpr": 10,
+  "n_non_mpr": 21,
+  "mpr_rate_pct": 32.3,
+  "fdg_pet_report": {
+   "sens": {
+    "k": 9,
+    "n": 10,
+    "est": 0.9,
+    "lo": 0.5958,
+    "hi": 0.9821
+   },
+   "spec": {
+    "k": 16,
+    "n": 21,
+    "est": 0.7619,
+    "lo": 0.5491,
+    "hi": 0.8937
+   },
+   "ppv": {
+    "k": 9,
+    "n": 14,
+    "est": 0.6429,
+    "lo": 0.3876,
+    "hi": 0.8366
+   },
+   "npv": {
+    "k": 16,
+    "n": 17,
+    "est": 0.9412,
+    "lo": 0.7302,
+    "hi": 0.9895
+   },
+   "kappa": {
+    "kappa": 0.5991,
+    "se": 0.1413,
+    "lo": 0.3221,
+    "hi": 0.8761,
+    "boot_lo": 0.2998,
+    "boot_hi": 0.8597
+   },
+   "odds_ratio": 28.8,
+   "fisher_p": 0.0012284180490399962,
+   "TP": 9,
+   "FN": 1,
+   "TN": 16,
+   "FP": 5,
+   "n": 31
+  },
+  "fisher_bh_q": {
+   "irecist": 0.3578,
+   "pet": 0.0025
+  }
+ },
+ "G": {
+  "panel_id": "cohort_clinical/suvmax_change_vs_rvt",
+  "n": 31,
+  "n_per_category": {
+   "pCR": 1,
+   "MPR": 9,
+   "pPR": 12,
+   "NR": 9
+  },
+  "spearman_rho": 0.698,
+  "spearman_p": 1.283432622511677e-05,
+  "spearman_bootstrap_ci95": [
+   0.47,
+   0.83
+  ],
+  "pearson_r": 0.537,
+  "pearson_p": 0.0019,
+  "n_with_fall_in_suvmax": 25
+ },
+ "H": {
+  "panel_id": "cohort_clinical/stage_migration_all_patients",
+  "n": 31,
+  "n_mpr": 10,
+  "n_non_mpr": 21,
+  "shown": "UICC stage",
+  "counts_down_same_up_uicc": {
+   "all": [
+    11,
+    8,
+    12
+   ],
+   "MPR": [
+    6,
+    2,
+    2
+   ],
+   "nonMPR": [
+    5,
+    6,
+    10
+   ]
+  },
+  "downstaged_by_mpr_uicc": {
+   "table_mpr_then_non": [
+    [
+     6,
+     4
+    ],
+    [
+     5,
+     16
+    ]
+   ],
+   "p": 0.1055
+  },
+  "upstaged_by_mpr_uicc_not_in_legend": {
+   "table_mpr_then_non": [
+    [
+     2,
+     8
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "p": 0.2396
+  }
+ },
+ "I": {
+  "panel_id": "cohort_clinical/tn_category_before_after",
+  "n": 31,
+  "counts_down_same_up": {
+   "T": {
+    "all": [
+     16,
+     9,
+     6
+    ],
+    "MPR": [
+     8,
+     1,
+     1
+    ],
+    "nonMPR": [
+     8,
+     8,
+     5
+    ]
+   },
+   "N": {
+    "all": [
+     1,
+     21,
+     9
+    ],
+    "MPR": [
+     1,
+     6,
+     3
+    ],
+    "nonMPR": [
+     0,
+     15,
+     6
+    ]
+   }
+  },
+  "nodes_before_treatment": {
+   "T": {
+    "T0": NaN,
+    "T1": NaN,
+    "T1a": NaN,
+    "T1b": 11.0,
+    "T1c": 8.0,
+    "T2": NaN,
+    "T2a": 6.0,
+    "T2b": 2.0,
+    "T3": 3.0,
+    "T4": 1.0
+   },
+   "N": {
+    "N0": 30.0,
+    "N1": NaN,
+    "N2": 1.0
+   }
+  },
+  "nodes_at_resection": {
+   "T": {
+    "T0": 1.0,
+    "T1": 1.0,
+    "T1a": 4.0,
+    "T1b": 7.0,
+    "T1c": 9.0,
+    "T2": 1.0,
+    "T2a": 4.0,
+    "T2b": 3.0,
+    "T3": 1.0,
+    "T4": NaN
+   },
+   "N": {
+    "N0": 22,
+    "N1": 5,
+    "N2": 4
+   }
+  },
+  "t_downstaged_all": "16 of 31",
+  "t_downstaged_mpr_not_drawn": "8 of 10",
+  "cN0": 30,
+  "cN0_to_ypN_positive": 9,
+  "cN0_to_ypN_positive_pct": 29,
+  "fisher_downstaged_by_mpr_not_drawn": {
+   "T": 0.0538,
+   "N": 0.3226
+  }
+ }
+}

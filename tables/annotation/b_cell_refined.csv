@@ -1,0 +1,5 @@
+from_label,b_cell_cluster,label,markers
+Stressed B cells,any,B cells,
+B cells proliferating,any,GC B cells,BCL6 AICDA RGS13 LMO2 SERPINA9 MKI67
+B cells,0,Memory B cells,TNFRSF13B COCH SSPN TEX9
+B cells,6,Memory B cells,TNFRSF13B COCH SSPN TEX9 EGR1 NR4A1

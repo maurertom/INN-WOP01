@@ -1,0 +1,959 @@
+{
+ "A": {
+  "panel_id": "flow_if_he/tissue_flow_lymphoid_tumor",
+  "n": {
+   "not treated": 13,
+   "nonMPR": 16,
+   "MPR": 9
+  },
+  "median_pct_of_CD45": {
+   "not treated": {
+    "T cells": 61.7,
+    "CD8 T": 19.38,
+    "CD4 T": 36.93,
+    "B cells": 5.31,
+    "Plasma cells": 1.0,
+    "Lymphoid": 75.57
+   },
+   "nonMPR": {
+    "T cells": 57.57,
+    "CD8 T": 22.36,
+    "CD4 T": 31.72,
+    "B cells": 9.08,
+    "Plasma cells": 0.56,
+    "Lymphoid": 78.63
+   },
+   "MPR": {
+    "T cells": 64.43,
+    "CD8 T": 31.96,
+    "CD4 T": 21.97,
+    "B cells": 22.27,
+    "Plasma cells": 0.54,
+    "Lymphoid": 90.22
+   }
+  },
+  "stats": {
+   "T cells | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     61.6995,
+     57.5711
+    ],
+    "cliffs_delta": -0.029,
+    "p": 0.9127,
+    "q": 0.9127
+   },
+   "T cells | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     57.5711,
+     64.4264
+    ],
+    "cliffs_delta": 0.167,
+    "p": 0.51501,
+    "q": 0.6574
+   },
+   "T cells | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     61.6995,
+     64.4264
+    ],
+    "cliffs_delta": 0.162,
+    "p": 0.54784,
+    "q": 0.6574
+   },
+   "CD8 T | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     19.3837,
+     22.3567
+    ],
+    "cliffs_delta": 0.154,
+    "p": 0.49668,
+    "q": 0.6574
+   },
+   "CD8 T | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     22.3567,
+     31.9647
+    ],
+    "cliffs_delta": 0.542,
+    "p": 0.02928,
+    "q": 0.0879
+   },
+   "CD8 T | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     19.3837,
+     31.9647
+    ],
+    "cliffs_delta": 0.658,
+    "p": 0.01116,
+    "q": 0.0485
+   },
+   "CD4 T | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     36.9291,
+     31.7158
+    ],
+    "cliffs_delta": -0.163,
+    "p": 0.46933,
+    "q": 0.6574
+   },
+   "CD4 T | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     31.7158,
+     21.9666
+    ],
+    "cliffs_delta": -0.333,
+    "p": 0.18338,
+    "q": 0.3668
+   },
+   "CD4 T | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     36.9291,
+     21.9666
+    ],
+    "cliffs_delta": -0.521,
+    "p": 0.04514,
+    "q": 0.1161
+   },
+   "B cells | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     5.3122,
+     9.0845
+    ],
+    "cliffs_delta": 0.365,
+    "p": 0.10008,
+    "q": 0.2252
+   },
+   "B cells | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     9.0845,
+     22.2671
+    ],
+    "cliffs_delta": 0.653,
+    "p": 0.00847,
+    "q": 0.0485
+   },
+   "B cells | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     5.3122,
+     22.2671
+    ],
+    "cliffs_delta": 0.761,
+    "p": 0.0033,
+    "q": 0.0319
+   },
+   "Plasma cells | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     0.9983,
+     0.558
+    ],
+    "cliffs_delta": -0.048,
+    "p": 0.84356,
+    "q": 0.8932
+   },
+   "Plasma cells | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     0.558,
+     0.5356
+    ],
+    "cliffs_delta": 0.236,
+    "p": 0.35024,
+    "q": 0.6304
+   },
+   "Plasma cells | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     0.9983,
+     0.5356
+    ],
+    "cliffs_delta": 0.162,
+    "p": 0.54784,
+    "q": 0.6574
+   },
+   "Lymphoid | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     75.5694,
+     78.6333
+    ],
+    "cliffs_delta": 0.096,
+    "p": 0.67697,
+    "q": 0.7616
+   },
+   "Lymphoid | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     78.6333,
+     90.2165
+    ],
+    "cliffs_delta": 0.722,
+    "p": 0.00355,
+    "q": 0.0319
+   },
+   "Lymphoid | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     75.5694,
+     90.2165
+    ],
+    "cliffs_delta": 0.641,
+    "p": 0.01348,
+    "q": 0.0485
+   },
+   "test": "two-sided Mann-Whitney U"
+  },
+  "trend_jonckheere_terpstra": {
+   "T cells": {
+    "p": 0.6334,
+    "q": 0.6334
+   },
+   "CD8 T": {
+    "p": 0.0111,
+    "q": 0.0223
+   },
+   "CD4 T": {
+    "p": 0.0532,
+    "q": 0.0798
+   },
+   "B cells": {
+    "p": 0.0003,
+    "q": 0.0021
+   },
+   "Plasma cells": {
+    "p": 0.5528,
+    "q": 0.6334
+   },
+   "Lymphoid": {
+    "p": 0.0078,
+    "q": 0.0223
+   }
+  }
+ },
+ "B": {
+  "panel_id": "flow_if_he/cd8_cd4_scrna_vs_flow",
+  "n": {
+   "not treated": 13,
+   "nonMPR": 16,
+   "MPR": 9
+  },
+  "median_pct_of_T": {
+   "not treated": {
+    "CD8 | scRNA": 40.57,
+    "CD8 | flow": 35.19,
+    "CD4 | scRNA": 58.03,
+    "CD4 | flow": 59.85
+   },
+   "nonMPR": {
+    "CD8 | scRNA": 44.48,
+    "CD8 | flow": 37.77,
+    "CD4 | scRNA": 51.72,
+    "CD4 | flow": 56.63
+   },
+   "MPR": {
+    "CD8 | scRNA": 60.23,
+    "CD8 | flow": 54.14,
+    "CD4 | scRNA": 36.48,
+    "CD4 | flow": 40.72
+   }
+  },
+  "stats": {
+   "CD8 | scRNA | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     40.5744,
+     44.4753
+    ],
+    "cliffs_delta": 0.212,
+    "p": 0.34576,
+    "q": 0.3772
+   },
+   "CD8 | scRNA | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     44.4753,
+     60.2319
+    ],
+    "cliffs_delta": 0.639,
+    "p": 0.01,
+    "q": 0.02
+   },
+   "CD8 | scRNA | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     40.5744,
+     60.2319
+    ],
+    "cliffs_delta": 0.761,
+    "p": 0.0033,
+    "q": 0.0099
+   },
+   "CD8 | flow | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     35.1863,
+     37.7733
+    ],
+    "cliffs_delta": 0.173,
+    "p": 0.44283,
+    "q": 0.4428
+   },
+   "CD8 | flow | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     37.7733,
+     54.1426
+    ],
+    "cliffs_delta": 0.611,
+    "p": 0.01379,
+    "q": 0.0236
+   },
+   "CD8 | flow | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     35.1863,
+     54.1426
+    ],
+    "cliffs_delta": 0.761,
+    "p": 0.0033,
+    "q": 0.0099
+   },
+   "CD4 | scRNA | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     58.0302,
+     51.7203
+    ],
+    "cliffs_delta": -0.26,
+    "p": 0.24519,
+    "q": 0.3269
+   },
+   "CD4 | scRNA | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     51.7203,
+     36.4788
+    ],
+    "cliffs_delta": -0.597,
+    "p": 0.01612,
+    "q": 0.0242
+   },
+   "CD4 | scRNA | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     58.0302,
+     36.4788
+    ],
+    "cliffs_delta": -0.795,
+    "p": 0.00213,
+    "q": 0.0099
+   },
+   "CD4 | flow | not treated vs nonMPR": {
+    "n": [
+     13,
+     16
+    ],
+    "median": [
+     59.845,
+     56.6278
+    ],
+    "cliffs_delta": -0.24,
+    "p": 0.28265,
+    "q": 0.3392
+   },
+   "CD4 | flow | nonMPR vs MPR": {
+    "n": [
+     16,
+     9
+    ],
+    "median": [
+     56.6278,
+     40.7237
+    ],
+    "cliffs_delta": -0.694,
+    "p": 0.00507,
+    "q": 0.0122
+   },
+   "CD4 | flow | not treated vs MPR": {
+    "n": [
+     13,
+     9
+    ],
+    "median": [
+     59.845,
+     40.7237
+    ],
+    "cliffs_delta": -0.829,
+    "p": 0.00135,
+    "q": 0.0099
+   },
+   "test": "two-sided Mann-Whitney U"
+  },
+  "agreement_flow_vs_scRNA": {
+   "CD8": {
+    "rho": 0.9035,
+    "p": 8.250568254484007e-15,
+    "pearson_r": 0.9203
+   },
+   "CD4": {
+    "rho": 0.9263,
+    "p": 7.883186560067016e-17,
+    "pearson_r": 0.9305
+   }
+  }
+ },
+ "C": {
+  "panel_id": "response/sccoda_response_tumor_and_lung",
+  "n_patients": {
+   "tumor": {
+    "nonMPR": 18,
+    "MPR": 9
+   },
+   "lung": {
+    "nonMPR": 21,
+    "MPR": 9
+   }
+  },
+  "n_states": {
+   "tumor": 67,
+   "lung": 67
+  },
+  "n_reference_fits": {
+   "tumor": 15,
+   "lung": 41
+  },
+  "fdr": 0.1,
+  "n_cells": {
+   "tumor": 218956,
+   "lung": 271469
+  },
+  "n_credible": {
+   "tumor": 12,
+   "lung": 0
+  },
+  "credible_tumor": {
+   "TAN 1": {
+    "median_log2fc": -1.46,
+    "range": [
+     -1.47,
+     -1.24
+    ],
+    "fits": "15/15"
+   },
+   "TAN Angiogenic": {
+    "median_log2fc": -1.12,
+    "range": [
+     -1.14,
+     -0.92
+    ],
+    "fits": "15/15"
+   },
+   "Malignant": {
+    "median_log2fc": -2.12,
+    "range": [
+     -2.13,
+     -1.86
+    ],
+    "fits": "15/15"
+   },
+   "Alveolar cell type 2": {
+    "median_log2fc": 0.34,
+    "range": [
+     0.34,
+     0.36
+    ],
+    "fits": "12/15"
+   },
+   "Plasma cells": {
+    "median_log2fc": 0.58,
+    "range": [
+     0.56,
+     0.59
+    ],
+    "fits": "15/15"
+   },
+   "CD8+ T cells Trm": {
+    "median_log2fc": 0.15,
+    "range": [
+     0.15,
+     0.16
+    ],
+    "fits": "9/15"
+   },
+   "CD 4+ T fh": {
+    "median_log2fc": 0.58,
+    "range": [
+     0.56,
+     0.6
+    ],
+    "fits": "15/15"
+   },
+   "CD8+ T cells Tem": {
+    "median_log2fc": 0.87,
+    "range": [
+     0.85,
+     0.89
+    ],
+    "fits": "14/14"
+   },
+   "CD8+ T cells Tex": {
+    "median_log2fc": 1.17,
+    "range": [
+     1.14,
+     1.19
+    ],
+    "fits": "14/14"
+   },
+   "Naïve B cells": {
+    "median_log2fc": 0.56,
+    "range": [
+     0.55,
+     0.58
+    ],
+    "fits": "15/15"
+   },
+   "B cells": {
+    "median_log2fc": 0.76,
+    "range": [
+     0.73,
+     0.77
+    ],
+    "fits": "14/14"
+   },
+   "Memory B cells": {
+    "median_log2fc": 1.09,
+    "range": [
+     1.03,
+     1.1
+    ],
+    "fits": "15/15"
+   }
+  }
+ },
+ "D": {
+  "panel_id": "response/cell_states_vs_rvt",
+  "n": 27,
+  "n_states_tested": 67,
+  "n_shown": 20,
+  "rows": {
+   "CD8+ T cells Tem": {
+    "rho_all": -0.798,
+    "ci95": [
+     -0.88,
+     -0.64
+    ],
+    "p": 6.02e-07,
+    "q": 0.0,
+    "q_across_all_70_states": 0.0,
+    "rho_of_compartment": -0.757,
+    "rho_of_non_malignant": -0.793
+   },
+   "Naïve B cells": {
+    "rho_all": -0.531,
+    "ci95": [
+     -0.84,
+     -0.12
+    ],
+    "p": 0.00439,
+    "q": 0.049,
+    "q_across_all_70_states": 0.051,
+    "rho_of_compartment": -0.352,
+    "rho_of_non_malignant": -0.528
+   },
+   "CD 4+ T fh": {
+    "rho_all": -0.512,
+    "ci95": [
+     -0.74,
+     -0.19
+    ],
+    "p": 0.00631,
+    "q": 0.053,
+    "q_across_all_70_states": 0.055,
+    "rho_of_compartment": -0.409,
+    "rho_of_non_malignant": -0.469
+   },
+   "B cells": {
+    "rho_all": -0.484,
+    "ci95": [
+     -0.75,
+     -0.09
+    ],
+    "p": 0.0106,
+    "q": 0.071,
+    "q_across_all_70_states": 0.074,
+    "rho_of_compartment": -0.191,
+    "rho_of_non_malignant": -0.468
+   },
+   "Endothelial cells capillary": {
+    "rho_all": -0.47,
+    "ci95": [
+     -0.68,
+     -0.14
+    ],
+    "p": 0.0135,
+    "q": 0.075,
+    "q_across_all_70_states": 0.079,
+    "rho_of_compartment": -0.033,
+    "rho_of_non_malignant": -0.459
+   },
+   "Endothelial cells venous": {
+    "rho_all": -0.44,
+    "ci95": [
+     -0.69,
+     -0.06
+    ],
+    "p": 0.0216,
+    "q": 0.103,
+    "q_across_all_70_states": 0.108,
+    "rho_of_compartment": -0.26,
+    "rho_of_non_malignant": -0.432
+   },
+   "CD8+ T cells Tex": {
+    "rho_all": -0.426,
+    "ci95": [
+     -0.68,
+     -0.07
+    ],
+    "p": 0.0266,
+    "q": 0.119,
+    "q_across_all_70_states": 0.124,
+    "rho_of_compartment": -0.322,
+    "rho_of_non_malignant": -0.393
+   },
+   "Endothelial cells arterial": {
+    "rho_all": -0.418,
+    "ci95": [
+     -0.7,
+     -0.08
+    ],
+    "p": 0.03,
+    "q": 0.125,
+    "q_across_all_70_states": 0.131,
+    "rho_of_compartment": -0.109,
+    "rho_of_non_malignant": -0.418
+   },
+   "Endothelial cells angiogenic": {
+    "rho_all": -0.365,
+    "ci95": [
+     -0.64,
+     -0.0
+    ],
+    "p": 0.0614,
+    "q": 0.223,
+    "q_across_all_70_states": 0.233,
+    "rho_of_compartment": -0.069,
+    "rho_of_non_malignant": -0.35
+   },
+   "Alveolar cell type 1": {
+    "rho_all": -0.362,
+    "ci95": [
+     -0.7,
+     0.05
+    ],
+    "p": 0.0635,
+    "q": 0.223,
+    "q_across_all_70_states": 0.233,
+    "rho_of_compartment": -0.521,
+    "rho_of_non_malignant": -0.363
+   },
+   "Basal cells": {
+    "rho_all": -0.33,
+    "ci95": [
+     -0.65,
+     0.09
+    ],
+    "p": 0.0931,
+    "q": 0.297,
+    "q_across_all_70_states": 0.31,
+    "rho_of_compartment": -0.577,
+    "rho_of_non_malignant": -0.297
+   },
+   "Macrophages": {
+    "rho_all": 0.358,
+    "ci95": [
+     -0.07,
+     0.69
+    ],
+    "p": 0.0665,
+    "q": 0.223,
+    "q_across_all_70_states": 0.233,
+    "rho_of_compartment": -0.041,
+    "rho_of_non_malignant": 0.365
+   },
+   "TAN Angiogenic": {
+    "rho_all": 0.381,
+    "ci95": [
+     -0.04,
+     0.73
+    ],
+    "p": 0.05,
+    "q": 0.197,
+    "q_across_all_70_states": 0.206,
+    "rho_of_compartment": 0.385,
+    "rho_of_non_malignant": 0.387
+   },
+   "Macrophages SPP1": {
+    "rho_all": 0.447,
+    "ci95": [
+     0.13,
+     0.7
+    ],
+    "p": 0.0195,
+    "q": 0.101,
+    "q_across_all_70_states": 0.105,
+    "rho_of_compartment": 0.262,
+    "rho_of_non_malignant": 0.463
+   },
+   "pDCs": {
+    "rho_all": 0.477,
+    "ci95": [
+     0.14,
+     0.74
+    ],
+    "p": 0.0119,
+    "q": 0.073,
+    "q_across_all_70_states": 0.076,
+    "rho_of_compartment": null,
+    "rho_of_non_malignant": 0.489
+   },
+   "TAN 1": {
+    "rho_all": 0.497,
+    "ci95": [
+     0.09,
+     0.79
+    ],
+    "p": 0.00841,
+    "q": 0.063,
+    "q_across_all_70_states": 0.065,
+    "rho_of_compartment": 0.456,
+    "rho_of_non_malignant": 0.497
+   },
+   "cDC2": {
+    "rho_all": 0.521,
+    "ci95": [
+     0.23,
+     0.73
+    ],
+    "p": 0.00535,
+    "q": 0.051,
+    "q_across_all_70_states": 0.054,
+    "rho_of_compartment": 0.094,
+    "rho_of_non_malignant": 0.554
+   },
+   "TAN Interferon": {
+    "rho_all": 0.585,
+    "ci95": [
+     0.23,
+     0.82
+    ],
+    "p": 0.00135,
+    "q": 0.018,
+    "q_across_all_70_states": 0.019,
+    "rho_of_compartment": 0.542,
+    "rho_of_non_malignant": 0.593
+   },
+   "Macrophages dividing": {
+    "rho_all": 0.586,
+    "ci95": [
+     0.31,
+     0.78
+    ],
+    "p": 0.00132,
+    "q": 0.018,
+    "q_across_all_70_states": 0.019,
+    "rho_of_compartment": 0.397,
+    "rho_of_non_malignant": 0.606
+   },
+   "CD 4+ T regs prolif": {
+    "rho_all": 0.63,
+    "ci95": [
+     0.29,
+     0.84
+    ],
+    "p": 0.000431,
+    "q": 0.01,
+    "q_across_all_70_states": 0.01,
+    "rho_of_compartment": 0.667,
+    "rho_of_non_malignant": 0.669
+   }
+  },
+  "critical_abs_rho_p05": 0.381
+ },
+ "E": {
+  "panel_id": "response/cd8_tex_tem_vs_rvt_partial",
+  "n": 27,
+  "n_per_group": {
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "correlations": {
+   "all cells | Tem": {
+    "rho": -0.798,
+    "p": 6.02e-07,
+    "ci95": [
+     -0.88,
+     -0.64
+    ],
+    "pearson_r": -0.712
+   },
+   "all cells | Tem given Tex": {
+    "rho": -0.746,
+    "p": 1.2e-05,
+    "ci95": [
+     -0.85,
+     -0.56
+    ],
+    "pearson_r": -0.689
+   },
+   "all cells | Tex": {
+    "rho": -0.426,
+    "p": 0.0266,
+    "ci95": [
+     -0.68,
+     -0.07
+    ],
+    "pearson_r": -0.263
+   },
+   "all cells | Tex given Tem": {
+    "rho": 0.011,
+    "p": 0.958,
+    "ci95": [
+     -0.49,
+     0.44
+    ],
+    "pearson_r": -0.089
+   },
+   "T cells | Tem": {
+    "rho": -0.757,
+    "p": 4.84e-06,
+    "ci95": [
+     -0.86,
+     -0.57
+    ],
+    "pearson_r": -0.629
+   },
+   "T cells | Tem given Tex": {
+    "rho": -0.747,
+    "p": 1.16e-05,
+    "ci95": [
+     -0.85,
+     -0.53
+    ],
+    "pearson_r": -0.636
+   },
+   "T cells | Tex": {
+    "rho": -0.322,
+    "p": 0.102,
+    "ci95": [
+     -0.61,
+     0.06
+    ],
+    "pearson_r": -0.244
+   },
+   "T cells | Tex given Tem": {
+    "rho": -0.268,
+    "p": 0.186,
+    "ci95": [
+     -0.61,
+     0.17
+    ],
+    "pearson_r": -0.272
+   }
+  },
+  "tem_vs_tex_rho_of_all_cells": 0.54,
+  "minimum_detectable_partial_abs_rho": 0.53
+ }
+}

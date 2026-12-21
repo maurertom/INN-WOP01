@@ -1,0 +1,431 @@
+{
+ "A": {
+  "panel_id": "stool/treatment_genus_composition",
+  "n_patients": 24,
+  "n_samples": 48,
+  "top_genera": [
+   "Blautia_A",
+   "Bacteroides",
+   "Prevotella",
+   "Phocaeicola",
+   "Faecalibacterium",
+   "Bifidobacterium",
+   "Agathobacter",
+   "Alistipes",
+   "Akkermansia",
+   "Gemmiger",
+   "Enterocloster"
+  ],
+  "patient_order": [
+   "NSCLC_P38",
+   "NSCLC_P28",
+   "NSCLC_P47",
+   "NSCLC_P40",
+   "NSCLC_P44",
+   "NSCLC_P34",
+   "NSCLC_P36",
+   "NSCLC_P32",
+   "NSCLC_P46",
+   "NSCLC_P35",
+   "NSCLC_P50",
+   "NSCLC_P23",
+   "NSCLC_P26",
+   "NSCLC_P45",
+   "NSCLC_P41",
+   "NSCLC_P43",
+   "NSCLC_P39",
+   "NSCLC_P29",
+   "NSCLC_P49",
+   "NSCLC_P24",
+   "NSCLC_P31",
+   "NSCLC_P33",
+   "NSCLC_P25",
+   "NSCLC_P42"
+  ],
+  "test": "none (descriptive)"
+ },
+ "B": {
+  "panel_id": "stool/treatment_alpha_diversity",
+  "n_patients_paired": 24,
+  "per_index": {
+   "observed_genera": {
+    "median_change": 6.0,
+    "n_up": 13,
+    "p": 0.8414646177846791,
+    "q": 0.8414646177846791
+   },
+   "shannon": {
+    "median_change": 0.19593883204183182,
+    "n_up": 14,
+    "p": 0.20761656761169434,
+    "q": 0.8304662704467773
+   },
+   "inverse_simpson": {
+    "median_change": 2.354093338328479,
+    "n_up": 14,
+    "p": 0.6634435653686523,
+    "q": 0.8414646177846791
+   },
+   "berger_parker": {
+    "median_change": -0.04538577110471215,
+    "n_up": 11,
+    "p": 0.6230943202972412,
+    "q": 0.8414646177846791
+   }
+  }
+ },
+ "C": {
+  "panel_id": "stool/treatment_shared_direction",
+  "n_per_group": {
+   "nonMPR": 16,
+   "MPR": 8
+  },
+  "median": {
+   "nonMPR": 0.08174559551584182,
+   "MPR": 0.2293745513325609
+  },
+  "above_zero": {
+   "nonMPR": 13,
+   "MPR": 8
+  },
+  "p_mannwhitney": 0.027375654512550463,
+  "sign_flip_null_not_drawn": {
+   "all_883": {
+    "cos": 0.020564473436782485,
+    "p": 0.0022225379943847656
+   },
+   "core_374": {
+    "cos": 0.036952062068626924,
+    "p": 0.0004990100860595703
+   },
+   "patterns": 8388608
+  },
+  "distance_not_drawn": {
+   "median_nonMPR": 49.393123042454604,
+   "median_MPR": 53.52215500067378,
+   "p": 0.4895774272540997
+  }
+ },
+ "D": {
+  "panel_id": "stool/treatment_taxa_that_change",
+  "n_patients_paired": 24,
+  "blocks": {
+   "Genera": [
+    {
+     "feature": "Duodenibacillus",
+     "phylum": "Pseudomonadota",
+     "median_delta": -0.74327,
+     "q25": -1.37391,
+     "q75": -0.0398,
+     "p": 0.00074,
+     "q": 0.09364,
+     "n_up": 5,
+     "n_down": 19
+    },
+    {
+     "feature": "HGM13010",
+     "phylum": "Bacillota",
+     "median_delta": -0.50933,
+     "q25": -0.94853,
+     "q75": -0.14756,
+     "p": 0.00028,
+     "q": 0.08186,
+     "n_up": 5,
+     "n_down": 19
+    },
+    {
+     "feature": "Lawsonibacter",
+     "phylum": "Bacillota",
+     "median_delta": -0.38401,
+     "q25": -0.9705,
+     "q75": -0.12211,
+     "p": 0.00043,
+     "q": 0.09364,
+     "n_up": 4,
+     "n_down": 20
+    },
+    {
+     "feature": "Paraclostridium",
+     "phylum": "Bacillota",
+     "median_delta": 0.39763,
+     "q25": 0.12915,
+     "q75": 1.67538,
+     "p": 0.00057,
+     "q": 0.09364,
+     "n_up": 19,
+     "n_down": 5
+    },
+    {
+     "feature": "Terrisporobacter",
+     "phylum": "Bacillota",
+     "median_delta": 1.98365,
+     "q25": 0.53256,
+     "q75": 2.97908,
+     "p": 0.00013,
+     "q": 0.0561,
+     "n_up": 18,
+     "n_down": 6
+    },
+    {
+     "feature": "Eggerthella",
+     "phylum": "Actinomycetota",
+     "median_delta": 0.62909,
+     "q25": 0.21105,
+     "q75": 1.252,
+     "p": 0.00074,
+     "q": 0.09364,
+     "n_up": 20,
+     "n_down": 4
+    },
+    {
+     "feature": "QAMH01",
+     "phylum": "Actinomycetota",
+     "median_delta": 0.68093,
+     "q25": 0.06008,
+     "q75": 1.39372,
+     "p": 5e-05,
+     "q": 0.04705,
+     "n_up": 20,
+     "n_down": 4
+    }
+   ],
+   "Species": [
+    {
+     "feature": "Prevotella copri_G",
+     "phylum": "Bacteroidota",
+     "median_delta": -0.5258,
+     "q25": -1.66017,
+     "q75": -0.34322,
+     "p": 0.00109,
+     "q": 0.08273,
+     "n_up": 4,
+     "n_down": 20
+    },
+    {
+     "feature": "Lawsonibacter sp902363045",
+     "phylum": "Bacillota",
+     "median_delta": -0.58693,
+     "q25": -1.02678,
+     "q75": 0.04387,
+     "p": 0.0014,
+     "q": 0.09273,
+     "n_up": 7,
+     "n_down": 17
+    },
+    {
+     "feature": "HGM13010 sp900754965",
+     "phylum": "Bacillota",
+     "median_delta": -0.50213,
+     "q25": -0.80783,
+     "q75": -0.07546,
+     "p": 4e-05,
+     "q": 0.01172,
+     "n_up": 4,
+     "n_down": 20
+    },
+    {
+     "feature": "Lawsonibacter sp900754605",
+     "phylum": "Bacillota",
+     "median_delta": -0.42027,
+     "q25": -1.13749,
+     "q75": -0.08335,
+     "p": 0.00015,
+     "q": 0.02643,
+     "n_up": 4,
+     "n_down": 20
+    },
+    {
+     "feature": "Terrisporobacter sp900557165",
+     "phylum": "Bacillota",
+     "median_delta": 2.14014,
+     "q25": 0.74612,
+     "q75": 3.94692,
+     "p": 0.00024,
+     "q": 0.0317,
+     "n_up": 19,
+     "n_down": 5
+    },
+    {
+     "feature": "Eggerthella lenta",
+     "phylum": "Actinomycetota",
+     "median_delta": 0.6861,
+     "q25": 0.20984,
+     "q75": 1.46618,
+     "p": 0.00109,
+     "q": 0.08273,
+     "n_up": 18,
+     "n_down": 6
+    },
+    {
+     "feature": "Anaerotardibacter sp000435675",
+     "phylum": "Actinomycetota",
+     "median_delta": 0.82744,
+     "q25": 0.22375,
+     "q75": 3.43985,
+     "p": 0.00085,
+     "q": 0.08273,
+     "n_up": 20,
+     "n_down": 4
+    },
+    {
+     "feature": "QAMH01 sp900544245",
+     "phylum": "Actinomycetota",
+     "median_delta": 0.87593,
+     "q25": 0.3166,
+     "q75": 1.55698,
+     "p": 3e-05,
+     "q": 0.01172,
+     "n_up": 21,
+     "n_down": 3
+    }
+   ],
+   "Abundant genera": [
+    {
+     "feature": "Bacteroides",
+     "phylum": "Bacteroidota",
+     "median_delta": -0.84315,
+     "q25": -1.44487,
+     "q75": -0.0318,
+     "p": 0.00958,
+     "q": 0.22852,
+     "n_up": 6,
+     "n_down": 18
+    },
+    {
+     "feature": "Prevotella",
+     "phylum": "Bacteroidota",
+     "median_delta": -0.50864,
+     "q25": -1.02378,
+     "q75": -0.17197,
+     "p": 0.00533,
+     "q": 0.2116,
+     "n_up": 4,
+     "n_down": 20
+    },
+    {
+     "feature": "Bifidobacterium",
+     "phylum": "Actinomycetota",
+     "median_delta": 0.89734,
+     "q25": -0.05786,
+     "q75": 1.81773,
+     "p": 0.01152,
+     "q": 0.23111,
+     "n_up": 18,
+     "n_down": 6
+    }
+   ]
+  }
+ },
+ "E": {
+  "panel_id": "stool/bacteroides_change_by_response",
+  "n_per_group": {
+   "nonMPR": 16,
+   "MPR": 8
+  },
+  "median": {
+   "nonMPR": -0.509,
+   "MPR": -1.524
+  },
+  "falling": {
+   "nonMPR": 10,
+   "MPR": 8
+  },
+  "p_mannwhitney": 0.002785,
+  "q": 0.1891
+ },
+ "F": {
+  "panel_id": "stool/response_genus_volcano",
+  "n_patients": 24,
+  "n_per_group": {
+   "nonMPR": 16,
+   "MPR": 8
+  },
+  "samples_per_time_point": 24,
+  "T1": {
+   "n": [
+    16,
+    8
+   ],
+   "n_tests": 50,
+   "n_nominal_p_below_0_05": 2,
+   "expected_by_chance": 2.5,
+   "lowest_q": 0.928,
+   "q_below_0_05": [],
+   "lowest_p": [
+    {
+     "taxon": "Duodenibacillus",
+     "log2fc": 4.19,
+     "p": 0.0342,
+     "q": 0.928
+    },
+    {
+     "taxon": "Agathobaculum",
+     "log2fc": -1.22,
+     "p": 0.0382,
+     "q": 0.928
+    },
+    {
+     "taxon": "Paraprevotella",
+     "log2fc": 1.67,
+     "p": 0.1056,
+     "q": 0.928
+    },
+    {
+     "taxon": "Lachnospira",
+     "log2fc": -0.85,
+     "p": 0.12,
+     "q": 0.928
+    },
+    {
+     "taxon": "Prevotella",
+     "log2fc": -2.38,
+     "p": 0.1358,
+     "q": 0.928
+    }
+   ]
+  },
+  "T3": {
+   "n": [
+    16,
+    8
+   ],
+   "n_tests": 50,
+   "n_nominal_p_below_0_05": 2,
+   "expected_by_chance": 2.5,
+   "lowest_q": 0.266,
+   "q_below_0_05": [],
+   "lowest_p": [
+    {
+     "taxon": "Bilophila",
+     "log2fc": 3.67,
+     "p": 0.0053,
+     "q": 0.266
+    },
+    {
+     "taxon": "Agathobacter",
+     "log2fc": -1.85,
+     "p": 0.0159,
+     "q": 0.398
+    },
+    {
+     "taxon": "Acetatifactor",
+     "log2fc": -1.12,
+     "p": 0.0702,
+     "q": 0.905
+    },
+    {
+     "taxon": "Phocaeicola",
+     "log2fc": -1.06,
+     "p": 0.0808,
+     "q": 0.905
+    },
+    {
+     "taxon": "Agathobaculum",
+     "log2fc": -1.16,
+     "p": 0.12,
+     "q": 0.905
+    }
+   ]
+  }
+ }
+}

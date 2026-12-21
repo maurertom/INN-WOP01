@@ -1,0 +1,1128 @@
+{
+ "A": {
+  "sections": {
+   "NSCLC_P11": {
+    "group": "not treated",
+    "n_cells": 46963
+   },
+   "NSCLC_P17": {
+    "group": "not treated",
+    "n_cells": 75402
+   },
+   "NSCLC_P42": {
+    "group": "nonMPR",
+    "n_cells": 82095
+   },
+   "NSCLC_P29": {
+    "group": "nonMPR",
+    "n_cells": 55576
+   },
+   "NSCLC_P32_C": {
+    "group": "MPR",
+    "n_cells": 81883
+   },
+   "NSCLC_P38_M": {
+    "group": "MPR",
+    "n_cells": 93652
+   }
+  },
+  "n_cells_total": 435571,
+  "tile_frame_um": 3604
+ },
+ "B": {
+  "fields": {
+   "neutrophil": {
+    "section": "NSCLC_P42",
+    "group": "nonMPR",
+    "n_cells": 2795,
+    "cell_types": {
+     "Neutrophils": 1700,
+     "Epithelial": 744,
+     "Stroma (Fibro/SMC/Pericyte)": 117,
+     "Plasma cells": 72,
+     "T cells": 57,
+     "Monocytes/Macrophages": 50,
+     "Endothelial": 33,
+     "B cells": 11,
+     "cDCs": 8,
+     "NK cells": 2,
+     "Mast cells": 1
+    },
+    "gene_groups": [
+     [
+      "CSF3R",
+      "FCGR3B",
+      "CXCR2"
+     ],
+     [
+      "VWF"
+     ],
+     [
+      "LAMB3"
+     ]
+    ],
+    "transcripts": {
+     "LAMB3": 844,
+     "CSF3R": 289,
+     "VWF": 198,
+     "FCGR3B": 106,
+     "CXCR2": 62
+    }
+   },
+   "tls": {
+    "section": "NSCLC_P38_M",
+    "group": "MPR",
+    "n_cells": 2461,
+    "cell_types": {
+     "B cells": 1098,
+     "T cells": 417,
+     "Stroma (Fibro/SMC/Pericyte)": 394,
+     "Monocytes/Macrophages": 191,
+     "Plasma cells": 156,
+     "Endothelial": 113,
+     "Epithelial": 64,
+     "cDCs": 12,
+     "NK cells": 7,
+     "Neutrophils": 5,
+     "Mast cells": 4
+    },
+    "gene_groups": [
+     [
+      "MS4A1"
+     ],
+     [
+      "CD3E"
+     ],
+     [
+      "CXCL13"
+     ]
+    ],
+    "transcripts": {
+     "MS4A1": 4888,
+     "CD3E": 1387,
+     "CXCL13": 523
+    }
+   }
+  },
+  "field_size_um": [
+   430.0,
+   380.1
+  ],
+  "follicle_median_distance_um": {
+   "MS4A1": 85.18,
+   "CD3E": 138.87,
+   "CXCL13": 56.79
+  }
+ },
+ "C": {
+  "sections": {
+   "NSCLC_P11": {
+    "group": "not treated",
+    "n_cells": 46963
+   },
+   "NSCLC_P42": {
+    "group": "nonMPR",
+    "n_cells": 82095
+   },
+   "NSCLC_P32_C": {
+    "group": "MPR",
+    "n_cells": 81883
+   }
+  },
+  "n_cells_total": 210941,
+  "niche_share_pct": {
+   "NSCLC_P11": {
+    "TLS / Lymphocyte": 0.9,
+    "Plasma": 2.6,
+    "Endothelial–Stromal": 15.6,
+    "Adjacent Stromal": 12.0,
+    "Neutrophil Niche": 0.0,
+    "Epithelial–Stromal": 2.0,
+    "Epithelial–Myeloid": 26.5,
+    "Epithelial excluded": 40.4
+   },
+   "NSCLC_P42": {
+    "TLS / Lymphocyte": 10.3,
+    "Plasma": 19.8,
+    "Endothelial–Stromal": 24.6,
+    "Adjacent Stromal": 2.2,
+    "Neutrophil Niche": 36.4,
+    "Epithelial–Stromal": 0.0,
+    "Epithelial–Myeloid": 6.4,
+    "Epithelial excluded": 0.4
+   },
+   "NSCLC_P32_C": {
+    "TLS / Lymphocyte": 43.0,
+    "Plasma": 3.2,
+    "Endothelial–Stromal": 17.4,
+    "Adjacent Stromal": 7.7,
+    "Neutrophil Niche": 0.0,
+    "Epithelial–Stromal": 0.0,
+    "Epithelial–Myeloid": 28.7,
+    "Epithelial excluded": 0.0
+   }
+  },
+  "cells_with_nucleus_within_3um": {
+   "NSCLC_P11": 0.314,
+   "NSCLC_P42": 0.306,
+   "NSCLC_P32_C": 0.415
+  },
+  "by_chance": {
+   "NSCLC_P11": 0.118,
+   "NSCLC_P42": 0.158,
+   "NSCLC_P32_C": 0.148
+  },
+  "he_gain": 1.6
+ },
+ "D": {
+  "patient": "NSCLC_P36",
+  "group": "nonMPR",
+  "histology": "LUSC",
+  "neutrophils_in_shown_niches": [
+   28,
+   20
+  ],
+  "neutrophils_in_fields": [
+   48,
+   28
+  ],
+  "section_neutrophils": 99460,
+  "section_niches": 751,
+  "pct_neutrophils_in_niches": 20.8,
+  "field_um": 200.0
+ },
+ "E": {
+  "n_cells": 2381720,
+  "n_sections": 47,
+  "n_patients": 35,
+  "cells_per_niche": {
+   "TLS / Lymphocyte": 354864,
+   "Plasma": 283263,
+   "Endothelial–Stromal": 380407,
+   "Adjacent Stromal": 339088,
+   "Neutrophil Niche": 97479,
+   "Epithelial–Stromal": 319459,
+   "Epithelial–Myeloid": 345833,
+   "Epithelial excluded": 261327
+  },
+  "neutrophil_niche_pct": {
+   "T cells": 3.6,
+   "B cells": 0.6,
+   "Plasma cells": 2.8,
+   "NK cells": 0.1,
+   "Mono / Mac": 5.4,
+   "Neutrophils": 44.4,
+   "cDCs": 0.5,
+   "pDCs": 0.0,
+   "Mast cells": 0.4,
+   "Endothelial": 0.5,
+   "Stroma": 7.5,
+   "Epithelial": 34.0
+  }
+ },
+ "F": {
+  "n_cell_states": 38,
+  "n_cells": 2381720,
+  "color_window": 3.32,
+  "neutrophils_in_neutrophil_niche_log2": 3.46,
+  "patients_same_sign": "14 of 14",
+  "ec_angiogenic_in_neutrophil_niche_log2": -3.2,
+  "epithelial_in_neutrophil_niche_log2": 0.63,
+  "endothelial_mural_in_neutrophil_niche": {
+   "Angiogenic EC": -3.2,
+   "Arterial EC": -8.07,
+   "Capillary EC": -2.97,
+   "Venous EC": -6.57,
+   "Lymphatic EC": -5.02,
+   "Pericytes": -2.13,
+   "Smooth muscle": -5.27
+  },
+  "positive_in_neutrophil_niche": {
+   "Neutrophils": 3.46,
+   "Epithelial": 0.63,
+   "SPP1$^{+}$ TAM": 0.45
+  },
+  "absent_cells_of_matrix": 4,
+  "column_order": [
+   "CXCL9$^{+}$ TAM",
+   "Mature DC",
+   "CD4 T",
+   "CD4 Tfh",
+   "Treg",
+   "CD8 Tem",
+   "T prolif.",
+   "B cells",
+   "Plasmablasts",
+   "CCL19$^{+}$ fibro.",
+   "IgG plasma",
+   "STAB1$^{+}$ mac.",
+   "JCHAIN$^{+}$ plasma",
+   "Angiogenic EC",
+   "Venous EC",
+   "Lymphatic EC",
+   "Pericytes",
+   "POSTN$^{+}$ fibro.",
+   "PI16$^{+}$ fibro.",
+   "AT1/AT2",
+   "CD8 Trm",
+   "NK cells",
+   "Arterial EC",
+   "Capillary EC",
+   "Smooth muscle",
+   "TCF21$^{+}$ fibro.",
+   "Neutrophils",
+   "Epithelial",
+   "Classical mono.",
+   "COMP$^{+}$ fibro.",
+   "SPIB$^{+}$ epi.",
+   "SPP1$^{+}$ TAM",
+   "MARCO$^{+}$ mac.",
+   "Mast cells",
+   "cDC1",
+   "cDC2",
+   "pDC",
+   "CD8 Tex"
+  ]
+ },
+ "G": {
+  "n_patients": {
+   "not treated": 12,
+   "nonMPR": 15,
+   "MPR": 8
+  },
+  "n_sections": 46,
+  "n_cells": {
+   "not treated": 557967,
+   "nonMPR": 1114374,
+   "MPR": 698610
+  },
+  "pooled_pct": {
+   "not treated": {
+    "TLS / Lymphocyte": 7.87,
+    "Plasma": 7.03,
+    "Endothelial–Stromal": 11.1,
+    "Adjacent Stromal": 16.37,
+    "Neutrophil Niche": 9.3,
+    "Epithelial–Stromal": 17.9,
+    "Epithelial–Myeloid": 10.18,
+    "Epithelial excluded": 20.26
+   },
+   "nonMPR": {
+    "TLS / Lymphocyte": 10.73,
+    "Plasma": 8.97,
+    "Endothelial–Stromal": 17.96,
+    "Adjacent Stromal": 11.11,
+    "Neutrophil Niche": 3.49,
+    "Epithelial–Stromal": 18.77,
+    "Epithelial–Myeloid": 17.0,
+    "Epithelial excluded": 11.98
+   },
+   "MPR": {
+    "TLS / Lymphocyte": 27.35,
+    "Plasma": 20.62,
+    "Endothelial–Stromal": 16.39,
+    "Adjacent Stromal": 17.68,
+    "Neutrophil Niche": 0.93,
+    "Epithelial–Stromal": 1.5,
+    "Epithelial–Myeloid": 13.6,
+    "Epithelial excluded": 1.94
+   }
+  },
+  "per_patient_median_pct": {
+   "not treated": {
+    "TLS / Lymphocyte": 2.12,
+    "Plasma": 1.9,
+    "Endothelial–Stromal": 7.28,
+    "Adjacent Stromal": 11.53,
+    "Neutrophil Niche": 0.19,
+    "Epithelial–Stromal": 1.91,
+    "Epithelial–Myeloid": 6.56,
+    "Epithelial excluded": 22.68
+   },
+   "nonMPR": {
+    "TLS / Lymphocyte": 10.5,
+    "Plasma": 2.08,
+    "Endothelial–Stromal": 18.38,
+    "Adjacent Stromal": 8.53,
+    "Neutrophil Niche": 0.16,
+    "Epithelial–Stromal": 4.63,
+    "Epithelial–Myeloid": 10.65,
+    "Epithelial excluded": 1.03
+   },
+   "MPR": {
+    "TLS / Lymphocyte": 23.2,
+    "Plasma": 15.61,
+    "Endothelial–Stromal": 17.03,
+    "Adjacent Stromal": 12.13,
+    "Neutrophil Niche": 0.02,
+    "Epithelial–Stromal": 0.18,
+    "Epithelial–Myeloid": 7.69,
+    "Epithelial excluded": 0.46
+   }
+  },
+  "mann_whitney_p": {
+   "p not treated vs nonMPR": {
+    "TLS / Lymphocyte": 0.1796,
+    "Plasma": 0.9029,
+    "Endothelial–Stromal": 0.1643,
+    "Adjacent Stromal": 0.3172,
+    "Neutrophil Niche": 0.4792,
+    "Epithelial–Stromal": 0.4792,
+    "Epithelial–Myeloid": 0.3413,
+    "Epithelial excluded": 0.1021
+   },
+   "p nonMPR vs MPR": {
+    "TLS / Lymphocyte": 0.1493,
+    "Plasma": 0.0235,
+    "Endothelial–Stromal": 0.9246,
+    "Adjacent Stromal": 0.4664,
+    "Neutrophil Niche": 0.1493,
+    "Epithelial–Stromal": 0.0473,
+    "Epithelial–Myeloid": 0.2939,
+    "Epithelial excluded": 0.1856
+   },
+   "p not treated vs MPR": {
+    "TLS / Lymphocyte": 0.0096,
+    "Plasma": 0.0159,
+    "Endothelial–Stromal": 0.1569,
+    "Adjacent Stromal": 0.9699,
+    "Neutrophil Niche": 0.0314,
+    "Epithelial–Stromal": 0.3431,
+    "Epithelial–Myeloid": 0.9699,
+    "Epithelial excluded": 0.015
+   }
+  },
+  "bh_q": {
+   "q not treated vs nonMPR": {
+    "TLS / Lymphocyte": 0.479,
+    "Plasma": 0.9029,
+    "Endothelial–Stromal": 0.479,
+    "Adjacent Stromal": 0.5462,
+    "Neutrophil Niche": 0.5477,
+    "Epithelial–Stromal": 0.5477,
+    "Epithelial–Myeloid": 0.5462,
+    "Epithelial excluded": 0.479
+   },
+   "q nonMPR vs MPR": {
+    "TLS / Lymphocyte": 0.297,
+    "Plasma": 0.1878,
+    "Endothelial–Stromal": 0.9246,
+    "Adjacent Stromal": 0.533,
+    "Neutrophil Niche": 0.297,
+    "Epithelial–Stromal": 0.1892,
+    "Epithelial–Myeloid": 0.3918,
+    "Epithelial excluded": 0.297
+   },
+   "q not treated vs MPR": {
+    "TLS / Lymphocyte": 0.0423,
+    "Plasma": 0.0423,
+    "Endothelial–Stromal": 0.251,
+    "Adjacent Stromal": 0.9699,
+    "Neutrophil Niche": 0.0628,
+    "Epithelial–Stromal": 0.4575,
+    "Epithelial–Myeloid": 0.9699,
+    "Epithelial excluded": 0.0423
+   }
+  },
+  "smallest_q": {
+   "not treated vs nonMPR": 0.479,
+   "nonMPR vs MPR": 0.188,
+   "not treated vs MPR": 0.042
+  },
+  "niches_q_below_005": {
+   "not treated vs nonMPR": [],
+   "nonMPR vs MPR": [],
+   "not treated vs MPR": [
+    "TLS / Lymphocyte",
+    "Plasma",
+    "Epithelial excluded"
+   ]
+  },
+  "epithelial_stromal_myeloid_neutrophil_pct": {
+   "not treated": 37.4,
+   "nonMPR": 39.3,
+   "MPR": 16.0
+  }
+ },
+ "H": {
+  "n_units": 241,
+  "units_per_niche": {
+   "TLS / Lymphocyte": 35,
+   "Plasma": 34,
+   "Endothelial–Stromal": 34,
+   "Adjacent Stromal": 33,
+   "Neutrophil Niche": 16,
+   "Epithelial–Stromal": 26,
+   "Epithelial–Myeloid": 35,
+   "Epithelial excluded": 28
+  },
+  "n_pathways": 25,
+  "color_window": 1.32,
+  "neutrophil_niche_z": {
+   "Allograft rejection": -0.15,
+   "IFN-γ response": -0.5,
+   "IL2–STAT5": -0.68,
+   "IFN-α response": -0.04,
+   "UPR": -0.86,
+   "EMT": -0.22,
+   "TGFβ": -0.46,
+   "Angiogenesis": 0.04,
+   "VEGF": 0.44,
+   "Myogenesis": -0.54,
+   "Adipogenesis": -1.25,
+   "Hypoxia": 0.69,
+   "PI3K": 0.82,
+   "NF-κB": 0.43,
+   "Inflamm. resp.": 0.41,
+   "TRAIL": 0.79,
+   "Androgen": -0.08,
+   "TNFα": 0.55,
+   "Complement": -0.09,
+   "IL6–JAK–STAT3": -0.12,
+   "MYC targets V1": -0.19,
+   "E2F targets": -0.05,
+   "Glycolysis": 0.16,
+   "G2M checkpoint": 0.01,
+   "OxPhos": -1.36
+  },
+  "peaks_in_another_niche": {
+   "UPR": "Epithelial excluded",
+   "VEGF": "Epithelial excluded",
+   "NF-κB": "Epithelial–Myeloid",
+   "Inflamm. resp.": "Epithelial–Myeloid",
+   "TRAIL": "TLS / Lymphocyte"
+  },
+  "progeny": [
+   "Androgen",
+   "Hypoxia",
+   "NF-κB",
+   "PI3K",
+   "TGFβ",
+   "TNFα",
+   "TRAIL",
+   "VEGF"
+  ],
+  "random_set_band": 2.33,
+  "inside_the_band": {
+   "IFN-α response": 1.37,
+   "UPR": 1.97,
+   "Angiogenesis": 2.13,
+   "VEGF": 2.08,
+   "Hypoxia": 1.57,
+   "PI3K": 1.79,
+   "NF-κB": 1.93,
+   "Androgen": 2.12,
+   "TNFα": 1.73
+  },
+  "passed_in_the_declared_family": [
+   "TGFβ",
+   "TRAIL",
+   "Allograft rejection",
+   "E2F targets",
+   "EMT",
+   "G2M checkpoint",
+   "IL2–STAT5",
+   "OxPhos"
+  ],
+  "declared_family": 42
+ },
+ "I": {
+  "n_neutrophils": 95852,
+  "neutrophils_per_niche": {
+   "TLS / Lymphocyte": 2713,
+   "Plasma": 9456,
+   "Endothelial–Stromal": 7136,
+   "Adjacent Stromal": 12379,
+   "Neutrophil Niche": 43237,
+   "Epithelial–Stromal": 5333,
+   "Epithelial–Myeloid": 7469,
+   "Epithelial excluded": 8129
+  },
+  "genes": {
+   "TAN angiogenic": [
+    "SPP1",
+    "CXCR4",
+    "VEGFA",
+    "CCL3",
+    "PLAU",
+    "IL1RN"
+   ],
+   "Antigen pres.": [
+    "CD44",
+    "CD274",
+    "HLA-DRA",
+    "CD74"
+   ],
+   "NAN": [
+    "SELL",
+    "CXCR2",
+    "S100A12",
+    "FCGR3B",
+    "CSF3R"
+   ]
+  },
+  "pct_expressing": {
+   "SPP1": {
+    "TLS / Lymphocyte": 2.0,
+    "Plasma": 1.9,
+    "Endothelial–Stromal": 3.6,
+    "Adjacent Stromal": 0.9,
+    "Neutrophil Niche": 7.4,
+    "Epithelial–Stromal": 1.9,
+    "Epithelial–Myeloid": 7.2,
+    "Epithelial excluded": 5.3
+   },
+   "CXCR4": {
+    "TLS / Lymphocyte": 18.8,
+    "Plasma": 17.0,
+    "Endothelial–Stromal": 19.2,
+    "Adjacent Stromal": 6.7,
+    "Neutrophil Niche": 28.2,
+    "Epithelial–Stromal": 6.8,
+    "Epithelial–Myeloid": 26.2,
+    "Epithelial excluded": 14.4
+   },
+   "VEGFA": {
+    "TLS / Lymphocyte": 1.0,
+    "Plasma": 0.7,
+    "Endothelial–Stromal": 1.2,
+    "Adjacent Stromal": 1.3,
+    "Neutrophil Niche": 2.8,
+    "Epithelial–Stromal": 1.5,
+    "Epithelial–Myeloid": 3.1,
+    "Epithelial excluded": 3.5
+   },
+   "CCL3": {
+    "TLS / Lymphocyte": 4.6,
+    "Plasma": 3.0,
+    "Endothelial–Stromal": 2.7,
+    "Adjacent Stromal": 1.3,
+    "Neutrophil Niche": 5.5,
+    "Epithelial–Stromal": 1.1,
+    "Epithelial–Myeloid": 6.2,
+    "Epithelial excluded": 3.3
+   },
+   "PLAU": {
+    "TLS / Lymphocyte": 2.8,
+    "Plasma": 2.2,
+    "Endothelial–Stromal": 2.8,
+    "Adjacent Stromal": 1.0,
+    "Neutrophil Niche": 6.6,
+    "Epithelial–Stromal": 1.1,
+    "Epithelial–Myeloid": 6.0,
+    "Epithelial excluded": 6.1
+   },
+   "IL1RN": {
+    "TLS / Lymphocyte": 1.7,
+    "Plasma": 0.6,
+    "Endothelial–Stromal": 2.0,
+    "Adjacent Stromal": 0.7,
+    "Neutrophil Niche": 5.3,
+    "Epithelial–Stromal": 0.9,
+    "Epithelial–Myeloid": 3.9,
+    "Epithelial excluded": 3.2
+   },
+   "CD44": {
+    "TLS / Lymphocyte": 12.6,
+    "Plasma": 6.5,
+    "Endothelial–Stromal": 9.7,
+    "Adjacent Stromal": 4.7,
+    "Neutrophil Niche": 9.5,
+    "Epithelial–Stromal": 5.4,
+    "Epithelial–Myeloid": 10.9,
+    "Epithelial excluded": 8.6
+   },
+   "CD274": {
+    "TLS / Lymphocyte": 2.7,
+    "Plasma": 0.9,
+    "Endothelial–Stromal": 2.8,
+    "Adjacent Stromal": 0.5,
+    "Neutrophil Niche": 1.2,
+    "Epithelial–Stromal": 0.7,
+    "Epithelial–Myeloid": 1.9,
+    "Epithelial excluded": 2.6
+   },
+   "HLA-DRA": {
+    "TLS / Lymphocyte": 15.5,
+    "Plasma": 5.1,
+    "Endothelial–Stromal": 12.9,
+    "Adjacent Stromal": 6.2,
+    "Neutrophil Niche": 4.3,
+    "Epithelial–Stromal": 6.6,
+    "Epithelial–Myeloid": 15.4,
+    "Epithelial excluded": 7.1
+   },
+   "CD74": {
+    "TLS / Lymphocyte": 22.2,
+    "Plasma": 6.7,
+    "Endothelial–Stromal": 23.0,
+    "Adjacent Stromal": 12.1,
+    "Neutrophil Niche": 6.1,
+    "Epithelial–Stromal": 9.4,
+    "Epithelial–Myeloid": 22.2,
+    "Epithelial excluded": 11.3
+   },
+   "SELL": {
+    "TLS / Lymphocyte": 3.2,
+    "Plasma": 1.0,
+    "Endothelial–Stromal": 5.2,
+    "Adjacent Stromal": 3.9,
+    "Neutrophil Niche": 1.5,
+    "Epithelial–Stromal": 1.5,
+    "Epithelial–Myeloid": 2.3,
+    "Epithelial excluded": 1.4
+   },
+   "CXCR2": {
+    "TLS / Lymphocyte": 1.4,
+    "Plasma": 0.8,
+    "Endothelial–Stromal": 4.9,
+    "Adjacent Stromal": 3.2,
+    "Neutrophil Niche": 1.2,
+    "Epithelial–Stromal": 1.1,
+    "Epithelial–Myeloid": 2.1,
+    "Epithelial excluded": 1.3
+   },
+   "S100A12": {
+    "TLS / Lymphocyte": 0.8,
+    "Plasma": 0.6,
+    "Endothelial–Stromal": 4.3,
+    "Adjacent Stromal": 3.7,
+    "Neutrophil Niche": 0.9,
+    "Epithelial–Stromal": 1.4,
+    "Epithelial–Myeloid": 2.0,
+    "Epithelial excluded": 1.1
+   },
+   "FCGR3B": {
+    "TLS / Lymphocyte": 8.0,
+    "Plasma": 3.2,
+    "Endothelial–Stromal": 17.1,
+    "Adjacent Stromal": 8.9,
+    "Neutrophil Niche": 7.3,
+    "Epithelial–Stromal": 5.0,
+    "Epithelial–Myeloid": 11.3,
+    "Epithelial excluded": 9.6
+   },
+   "CSF3R": {
+    "TLS / Lymphocyte": 8.9,
+    "Plasma": 4.5,
+    "Endothelial–Stromal": 22.4,
+    "Adjacent Stromal": 12.4,
+    "Neutrophil Niche": 9.4,
+    "Epithelial–Stromal": 6.7,
+    "Epithelial–Myeloid": 17.5,
+    "Epithelial excluded": 11.5
+   }
+  },
+  "mean_lognorm": {
+   "SPP1": {
+    "TLS / Lymphocyte": 0.036,
+    "Plasma": 0.042,
+    "Endothelial–Stromal": 0.063,
+    "Adjacent Stromal": 0.018,
+    "Neutrophil Niche": 0.176,
+    "Epithelial–Stromal": 0.04,
+    "Epithelial–Myeloid": 0.145,
+    "Epithelial excluded": 0.095
+   },
+   "CXCR4": {
+    "TLS / Lymphocyte": 0.334,
+    "Plasma": 0.376,
+    "Endothelial–Stromal": 0.329,
+    "Adjacent Stromal": 0.127,
+    "Neutrophil Niche": 0.641,
+    "Epithelial–Stromal": 0.129,
+    "Epithelial–Myeloid": 0.516,
+    "Epithelial excluded": 0.233
+   },
+   "VEGFA": {
+    "TLS / Lymphocyte": 0.016,
+    "Plasma": 0.014,
+    "Endothelial–Stromal": 0.016,
+    "Adjacent Stromal": 0.025,
+    "Neutrophil Niche": 0.059,
+    "Epithelial–Stromal": 0.024,
+    "Epithelial–Myeloid": 0.051,
+    "Epithelial excluded": 0.052
+   },
+   "CCL3": {
+    "TLS / Lymphocyte": 0.075,
+    "Plasma": 0.064,
+    "Endothelial–Stromal": 0.046,
+    "Adjacent Stromal": 0.024,
+    "Neutrophil Niche": 0.124,
+    "Epithelial–Stromal": 0.021,
+    "Epithelial–Myeloid": 0.108,
+    "Epithelial excluded": 0.052
+   },
+   "PLAU": {
+    "TLS / Lymphocyte": 0.045,
+    "Plasma": 0.041,
+    "Endothelial–Stromal": 0.041,
+    "Adjacent Stromal": 0.02,
+    "Neutrophil Niche": 0.139,
+    "Epithelial–Stromal": 0.019,
+    "Epithelial–Myeloid": 0.104,
+    "Epithelial excluded": 0.078
+   },
+   "IL1RN": {
+    "TLS / Lymphocyte": 0.024,
+    "Plasma": 0.01,
+    "Endothelial–Stromal": 0.029,
+    "Adjacent Stromal": 0.011,
+    "Neutrophil Niche": 0.122,
+    "Epithelial–Stromal": 0.014,
+    "Epithelial–Myeloid": 0.061,
+    "Epithelial excluded": 0.044
+   },
+   "CD44": {
+    "TLS / Lymphocyte": 0.202,
+    "Plasma": 0.131,
+    "Endothelial–Stromal": 0.146,
+    "Adjacent Stromal": 0.079,
+    "Neutrophil Niche": 0.185,
+    "Epithelial–Stromal": 0.095,
+    "Epithelial–Myeloid": 0.161,
+    "Epithelial excluded": 0.122
+   },
+   "CD274": {
+    "TLS / Lymphocyte": 0.038,
+    "Plasma": 0.017,
+    "Endothelial–Stromal": 0.038,
+    "Adjacent Stromal": 0.007,
+    "Neutrophil Niche": 0.02,
+    "Epithelial–Stromal": 0.011,
+    "Epithelial–Myeloid": 0.026,
+    "Epithelial excluded": 0.032
+   },
+   "HLA-DRA": {
+    "TLS / Lymphocyte": 0.259,
+    "Plasma": 0.098,
+    "Endothelial–Stromal": 0.197,
+    "Adjacent Stromal": 0.1,
+    "Neutrophil Niche": 0.081,
+    "Epithelial–Stromal": 0.108,
+    "Epithelial–Myeloid": 0.243,
+    "Epithelial excluded": 0.096
+   },
+   "CD74": {
+    "TLS / Lymphocyte": 0.404,
+    "Plasma": 0.122,
+    "Endothelial–Stromal": 0.372,
+    "Adjacent Stromal": 0.2,
+    "Neutrophil Niche": 0.11,
+    "Epithelial–Stromal": 0.159,
+    "Epithelial–Myeloid": 0.371,
+    "Epithelial excluded": 0.159
+   },
+   "SELL": {
+    "TLS / Lymphocyte": 0.048,
+    "Plasma": 0.018,
+    "Endothelial–Stromal": 0.07,
+    "Adjacent Stromal": 0.056,
+    "Neutrophil Niche": 0.027,
+    "Epithelial–Stromal": 0.021,
+    "Epithelial–Myeloid": 0.031,
+    "Epithelial excluded": 0.018
+   },
+   "CXCR2": {
+    "TLS / Lymphocyte": 0.022,
+    "Plasma": 0.015,
+    "Endothelial–Stromal": 0.071,
+    "Adjacent Stromal": 0.049,
+    "Neutrophil Niche": 0.022,
+    "Epithelial–Stromal": 0.016,
+    "Epithelial–Myeloid": 0.029,
+    "Epithelial excluded": 0.018
+   },
+   "S100A12": {
+    "TLS / Lymphocyte": 0.01,
+    "Plasma": 0.011,
+    "Endothelial–Stromal": 0.064,
+    "Adjacent Stromal": 0.059,
+    "Neutrophil Niche": 0.017,
+    "Epithelial–Stromal": 0.021,
+    "Epithelial–Myeloid": 0.027,
+    "Epithelial excluded": 0.014
+   },
+   "FCGR3B": {
+    "TLS / Lymphocyte": 0.126,
+    "Plasma": 0.059,
+    "Endothelial–Stromal": 0.267,
+    "Adjacent Stromal": 0.146,
+    "Neutrophil Niche": 0.141,
+    "Epithelial–Stromal": 0.083,
+    "Epithelial–Myeloid": 0.178,
+    "Epithelial excluded": 0.141
+   },
+   "CSF3R": {
+    "TLS / Lymphocyte": 0.144,
+    "Plasma": 0.086,
+    "Endothelial–Stromal": 0.358,
+    "Adjacent Stromal": 0.218,
+    "Neutrophil Niche": 0.179,
+    "Epithelial–Stromal": 0.11,
+    "Epithelial–Myeloid": 0.292,
+    "Epithelial excluded": 0.17
+   }
+  },
+  "niche_with_highest_mean": {
+   "SPP1": "Neutrophil Niche",
+   "CXCR4": "Neutrophil Niche",
+   "VEGFA": "Neutrophil Niche",
+   "CCL3": "Neutrophil Niche",
+   "PLAU": "Neutrophil Niche",
+   "IL1RN": "Neutrophil Niche",
+   "CD44": "TLS / Lymphocyte",
+   "CD274": "TLS / Lymphocyte",
+   "HLA-DRA": "TLS / Lymphocyte",
+   "CD74": "TLS / Lymphocyte",
+   "SELL": "Endothelial–Stromal",
+   "CXCR2": "Endothelial–Stromal",
+   "S100A12": "Endothelial–Stromal",
+   "FCGR3B": "Endothelial–Stromal",
+   "CSF3R": "Endothelial–Stromal"
+  },
+  "carried_mainly_by_other_cell_types": {
+   "SPP1": {
+    "neutrophil_share_pct": 16,
+    "owner": "Monocytes/Macrophages"
+   },
+   "VEGFA": {
+    "neutrophil_share_pct": 17,
+    "owner": "Epithelial"
+   },
+   "CD44": {
+    "neutrophil_share_pct": 9,
+    "owner": "Mast cells"
+   },
+   "HLA-DRA": {
+    "neutrophil_share_pct": 3,
+    "owner": "cDCs"
+   },
+   "CD74": {
+    "neutrophil_share_pct": 2,
+    "owner": "cDCs"
+   },
+   "SELL": {
+    "neutrophil_share_pct": 18,
+    "owner": "pDCs"
+   }
+  },
+  "outlined_rows": {
+   "TAN angiogenic": {
+    "niche": "Neutrophil Niche",
+    "mean_scaled_expression": 1.0,
+    "next_niche": "Epithelial–Myeloid",
+    "next_mean_scaled_expression": 0.736,
+    "niche_with_highest_mean_pct": "Neutrophil Niche",
+    "genes_that_peak_there": 6,
+    "mean_pct_expressing": 9.3
+   },
+   "Antigen pres.": {
+    "niche": "TLS / Lymphocyte",
+    "mean_scaled_expression": 1.0,
+    "next_niche": "Endothelial–Stromal",
+    "next_mean_scaled_expression": 0.769,
+    "niche_with_highest_mean_pct": "TLS / Lymphocyte",
+    "genes_that_peak_there": 4,
+    "mean_pct_expressing": 13.3
+   },
+   "NAN": {
+    "niche": "Endothelial–Stromal",
+    "mean_scaled_expression": 1.0,
+    "next_niche": "Adjacent Stromal",
+    "next_mean_scaled_expression": 0.629,
+    "niche_with_highest_mean_pct": "Endothelial–Stromal",
+    "genes_that_peak_there": 5,
+    "mean_pct_expressing": 10.8
+   }
+  },
+  "block_mean_scaled_expression": {
+   "TAN angiogenic": {
+    "TLS / Lymphocyte": 0.237,
+    "Plasma": 0.206,
+    "Endothelial–Stromal": 0.219,
+    "Adjacent Stromal": 0.05,
+    "Neutrophil Niche": 1.0,
+    "Epithelial–Stromal": 0.067,
+    "Epithelial–Myeloid": 0.736,
+    "Epithelial excluded": 0.444
+   },
+   "Antigen pres.": {
+    "TLS / Lymphocyte": 1.0,
+    "Plasma": 0.22,
+    "Endothelial–Stromal": 0.769,
+    "Adjacent Stromal": 0.103,
+    "Neutrophil Niche": 0.319,
+    "Epithelial–Stromal": 0.144,
+    "Epithelial–Myeloid": 0.766,
+    "Epithelial excluded": 0.353
+   },
+   "NAN": {
+    "TLS / Lymphocyte": 0.248,
+    "Plasma": 0.004,
+    "Endothelial–Stromal": 1.0,
+    "Adjacent Stromal": 0.629,
+    "Neutrophil Niche": 0.236,
+    "Epithelial–Stromal": 0.1,
+    "Epithelial–Myeloid": 0.431,
+    "Epithelial excluded": 0.171
+   }
+  },
+  "per_patient_check_not_drawn": {
+   "TAN angiogenic": {
+    "niche": "Neutrophil Niche",
+    "n_patients": 19,
+    "first_niche_of_the_patient": 3,
+    "above_the_patients_other_niches": 4,
+    "wilcoxon_p": 0.1134,
+    "niche_with_highest_per_patient_median": "Epithelial–Myeloid",
+    "bh_q": 0.1134
+   },
+   "Antigen pres.": {
+    "niche": "TLS / Lymphocyte",
+    "n_patients": 23,
+    "first_niche_of_the_patient": 10,
+    "above_the_patients_other_niches": 19,
+    "wilcoxon_p": 0.0007,
+    "niche_with_highest_per_patient_median": "Epithelial–Myeloid",
+    "bh_q": 0.0011
+   },
+   "NAN": {
+    "niche": "Endothelial–Stromal",
+    "n_patients": 32,
+    "first_niche_of_the_patient": 22,
+    "above_the_patients_other_niches": 32,
+    "wilcoxon_p": 0.0,
+    "niche_with_highest_per_patient_median": "Endothelial–Stromal",
+    "bh_q": 0.0
+   }
+  }
+ },
+ "J": {
+  "pooled_axis": {
+   "TLS / Lymphocyte": -0.008,
+   "Plasma": -0.024,
+   "Endothelial–Stromal": -0.136,
+   "Adjacent Stromal": -0.149,
+   "Neutrophil Niche": 0.069,
+   "Epithelial–Stromal": -0.072,
+   "Epithelial–Myeloid": 0.037,
+   "Epithelial excluded": 0.023
+  },
+  "per_patient_gene_pole_axis": {
+   "TLS / Lymphocyte": 0.073,
+   "Plasma": 0.022,
+   "Endothelial–Stromal": -0.397,
+   "Adjacent Stromal": -0.194,
+   "Neutrophil Niche": 0.02,
+   "Epithelial–Stromal": -0.064,
+   "Epithelial–Myeloid": 0.222,
+   "Epithelial excluded": 0.167
+  },
+  "per_patient_q": {
+   "TLS / Lymphocyte": 0.367,
+   "Plasma": 0.928,
+   "Endothelial–Stromal": 0.0,
+   "Adjacent Stromal": 0.035,
+   "Neutrophil Niche": 0.699,
+   "Epithelial–Stromal": 1.0,
+   "Epithelial–Myeloid": 0.002,
+   "Epithelial excluded": 0.159
+  },
+  "neutrophil_niche": {
+   "rank_pooled": 1,
+   "rank_per_patient": 5,
+   "p": 0.524,
+   "q": 0.699,
+   "n_patients": 15
+  }
+ },
+ "K": {
+  "n_niches": 8,
+  "median_vessel_distance_um": {
+   "TLS / Lymphocyte": 27.3,
+   "Plasma": 27.9,
+   "Endothelial–Stromal": 17.6,
+   "Adjacent Stromal": 15.5,
+   "Neutrophil Niche": 101.2,
+   "Epithelial–Stromal": 42.6,
+   "Epithelial–Myeloid": 49.6,
+   "Epithelial excluded": 73.8
+  },
+  "spearman_rho": 0.881,
+  "spearman_p": 0.0039,
+  "rho_per_patient_centred": 0.714,
+  "rho_per_patient_centred_without_neutrophil_niche": 0.929
+ },
+ "L": {
+  "n_patients": {
+   "not treated": 12,
+   "nonMPR": 15,
+   "MPR": 8
+  },
+  "n_neutrophils": {
+   "not treated": 43068,
+   "nonMPR": 42374,
+   "MPR": 10087
+  },
+  "pooled_pct": {
+   "not treated": {
+    "TLS / Lymphocyte": 2.25,
+    "Plasma": 5.77,
+    "Endothelial–Stromal": 3.52,
+    "Adjacent Stromal": 12.47,
+    "Neutrophil Niche": 58.2,
+    "Epithelial–Stromal": 3.75,
+    "Epithelial–Myeloid": 7.76,
+    "Epithelial excluded": 6.29
+   },
+   "nonMPR": {
+    "TLS / Lymphocyte": 2.1,
+    "Plasma": 10.53,
+    "Endothelial–Stromal": 9.96,
+    "Adjacent Stromal": 9.91,
+    "Neutrophil Niche": 38.78,
+    "Epithelial–Stromal": 8.26,
+    "Epithelial–Myeloid": 8.38,
+    "Epithelial excluded": 12.08
+   },
+   "MPR": {
+    "TLS / Lymphocyte": 8.42,
+    "Plasma": 24.82,
+    "Endothelial–Stromal": 13.22,
+    "Adjacent Stromal": 27.19,
+    "Neutrophil Niche": 16.1,
+    "Epithelial–Stromal": 2.15,
+    "Epithelial–Myeloid": 5.16,
+    "Epithelial excluded": 2.94
+   }
+  },
+  "largest_patient_pct_of_niche": {
+   "not treated": 79.1,
+   "nonMPR": 71.9,
+   "MPR": 96.7
+  },
+  "patients_with_10pct_in_the_niche": {
+   "not treated": 4,
+   "nonMPR": 5,
+   "MPR": 1
+  },
+  "per_patient_median_pct_in_the_niche": {
+   "not treated": 3.92,
+   "nonMPR": 2.56,
+   "MPR": 0.49
+  },
+  "smallest_q": 0.115,
+  "kruskal_wallis_p": {
+   "TLS / Lymphocyte": 0.1402,
+   "Plasma": 0.0744,
+   "Endothelial–Stromal": 0.1006,
+   "Adjacent Stromal": 0.5378,
+   "Neutrophil Niche": 0.1963,
+   "Epithelial–Stromal": 0.2232,
+   "Epithelial–Myeloid": 0.1962,
+   "Epithelial excluded": 0.0985
+  }
+ }
+}

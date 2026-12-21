@@ -1,0 +1,608 @@
+# Supplementary figures: which panels form each figure and where they sit.
+#
+# Every page is 174 mm wide. A box is [left, top, width, height] in mm on the final page, measured from
+# its top-left corner. `id` names a panel written by a notebook in figures/supplement/ (topic/panel).
+# `scale` shrinks a whole page whose panels are drawn larger than the page allows; the boxes are then
+# the scaled ones. `size` is given where a panel is drawn taller than its box: the empty band below its
+# content is not placed. `closing` ends the legend of the figure, after the paragraphs of its panels.
+# `join: true` places a panel under the letter of the panel before it: it gets no letter of its own and its
+# legend continues that paragraph. A panel with an empty letter is placed without one.
+# Renumbering, regrouping or moving a panel is an edit of this file; pl.compose_supplement() builds the pages.
+
+figures:
+  S1:
+    title: "Baseline stage, clinical correlates of major pathological response, PD-L1, and stage before and after treatment"
+    related_to: 1
+    height_mm: 238.67
+    panels:
+      - {letter: A, id: cohort_clinical/pretreatment_stage, box: [0, 0, 56, 59.98], size: [56, 62]}
+      - {letter: B, id: cohort_clinical/baseline_variables_odds_ratio, box: [60, 0, 100, 61.51], size: [100, 62]}
+      - {letter: C, id: cohort_clinical/pdl1_vs_rvt, box: [0, 63.01, 56, 43.98], size: [56, 46]}
+      - {letter: D, id: cohort_clinical/pdl1_by_response, box: [58, 63.01, 116, 42.96], size: [116, 46]}
+      - {letter: E, id: cohort_clinical/imaging_response_concordance, box: [0, 108.49, 56, 56.68], size: [56, 58]}
+      - {letter: F, id: cohort_clinical/metabolic_response_concordance, box: [59, 108.49, 56, 56.68], size: [56, 58]}
+      - {letter: G, id: cohort_clinical/suvmax_change_vs_rvt, box: [118, 108.49, 56, 55.92], size: [56, 58]}
+      - {letter: H, id: cohort_clinical/stage_migration_all_patients, box: [0, 166.67, 88, 72]}
+      - {letter: I, id: cohort_clinical/tn_category_before_after, box: [90, 166.67, 84, 71.67], size: [84, 72]}
+    closing: >-
+      Box plot: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      p values are two-sided and unadjusted unless q is given. In ({ref:cohort_clinical/imaging_response_concordance})
+      and ({ref:cohort_clinical/metabolic_response_concordance}), saturated tiles, imaging response; pale tiles, no
+      imaging response. Red, non-MPR; green, MPR; in ({ref:cohort_clinical/pdl1_vs_rvt}) and
+      ({ref:cohort_clinical/suvmax_change_vs_rvt}), response categories as in Figure 1B. Stages are compared as
+      recorded; a stage recorded without its sub-stage (IA, T1, T2) ranks below its sub-stages. CI, confidence
+      interval; ECOG PS, Eastern Cooperative Oncology Group performance status; FDG-PET, ¹⁸F-fluorodeoxyglucose
+      positron emission tomography; iRECIST, immune Response Evaluation Criteria in Solid Tumors; LUAD, lung
+      adenocarcinoma; LUSC, lung squamous cell carcinoma; MPR, major pathological response; NPV, negative predictive
+      value; NR, no response; pCR, pathological complete response; PD-L1, programmed death-ligand 1; pPR, partial
+      pathological response; PPV, positive predictive value; PR, partial response; SD, stable disease (in
+      ({ref:cohort_clinical/pretreatment_stage})–({ref:cohort_clinical/pdl1_by_response}), standard deviation);
+      SUVmax, maximum standardized uptake value; TPS, tumor proportion score; UICC, Union for International Cancer
+      Control.
+  S2:
+    title: "Safety and clinical follow-up"
+    related_to: 1
+    height_mm: 203
+    panels:
+      - {letter: A, id: cohort_clinical/adverse_events, box: [0, 0, 131, 91.5]}
+      - {letter: B, id: cohort_clinical/dose_modification_by_response, box: [133, 0, 41, 91.5]}
+      - {letter: C, id: cohort_clinical/clinical_course_swimmer, box: [0, 93, 96, 106]}
+      - {letter: D, id: cohort_clinical/survival_pfs_os, box: [99, 93, 75, 106]}
+    closing: >-
+      Red, non-MPR; green, MPR. CTCAE, Common Terminology Criteria for Adverse Events, version 5.0; MPR, major
+      pathological response; NR, no response; pCR, pathological complete response; pPR, partial pathological response;
+      RVT, residual viable tumor.
+  S3:
+    title: "Sex and clinical characteristics in the treated cohort"
+    related_to: 1
+    height_mm: 119
+    panels:
+      - {letter: A, id: cohort_clinical/sex_baseline_characteristics, box: [0, 0, 174, 65]}
+      - {letter: B, id: cohort_clinical/sex_adverse_events, box: [0, 66.5, 174, 52.5]}
+    closing: >-
+      Tests are two-sided; p values are unadjusted unless q is given. The study was not powered for comparisons by
+      sex. Pink, women; dark teal, men. ECOG PS, Eastern Cooperative Oncology Group performance status; MPR, major
+      pathological response; PD-L1 TPS, programmed death-ligand 1 tumor proportion score; SUVmax, maximum standardized
+      uptake value.
+  S4:
+    title: "Study workflow, samples and data modalities per patient, baseline characteristics by arm, and major cell types"
+    related_to: 2
+    height_mm: 242.97
+    panels:
+      - {letter: A, id: atlas_overview/study_workflow, box: [0, 0, 174, 63.6]}
+      - {letter: B, id: cohort_clinical/samples_modalities_grid, box: [0, 65.1, 174, 96.81], size: [174, 97.2]}
+      - {letter: C, id: cohort_clinical/baseline_by_arm, box: [0, 163.41, 174, 32.55], size: [174, 33]}
+      - {letter: D, id: atlas_overview/scrna_umap_major_cell_types, box: [0, 197.46, 44, 45.5], size: [44, 46]}
+    closing: >-
+      Gray, treatment-naive; red, non-MPR; green, MPR. Time points: T0, screening and pretreatment biopsy; T1, start
+      of treatment (week 0); T2, week 3; T3, week 6, before surgery; T4, surgery; T5, start of adjuvant treatment; T6
+      and T7, adjuvant cycles 5 and 9; T8, end of adjuvant treatment; BL, baseline; FU, follow-up; pre-op, before
+      surgery. αSMA, α-smooth muscle actin; ECOG PS, Eastern Cooperative Oncology Group performance status; FDG-PET,
+      ¹⁸F-fluorodeoxyglucose positron emission tomography; H&E, hematoxylin and eosin; LUAD, lung adenocarcinoma;
+      LUSC, lung squamous cell carcinoma; MPR, major pathological response; NGS, next-generation sequencing; Pembro +
+      Lenva, pembrolizumab plus lenvatinib; PD-L1 TPS, programmed death-ligand 1 tumor proportion score; UMAP, uniform
+      manifold approximation and projection.
+  S5:
+    title: "Cell-state annotation of the scRNA-seq atlas"
+    related_to: 2
+    height_mm: 244.16
+    panels:
+      - {letter: A, id: atlas_overview/scrna_umap_cell_states, box: [0, 0, 50, 51.09], size: [50, 51.5]}
+      - {letter: B, id: atlas_overview/scrna_markers_myeloid, box: [53, 0, 121, 50.84], size: [121, 51.5]}
+      - {letter: B, id: atlas_overview/scrna_markers_granulocytes, box: [62, 52.59, 112, 45.25], size: [112, 46], join: true}
+      - {letter: B, id: atlas_overview/scrna_markers_stromal_epithelial_endothelial, box: [0, 100.09, 174, 67.09], size: [174, 68], join: true}
+      - {letter: B, id: atlas_overview/scrna_markers_lymphoid, box: [0, 168.69, 174, 75.48], size: [174, 76.5], join: true}
+      - {letter: C, id: atlas_overview/scrna_umap_arm, box: [0, 52.59, 28, 45.76], size: [28, 46]}
+      - {letter: C, id: atlas_overview/scrna_umap_tissue, box: [31, 52.59, 28, 46], join: true}
+    closing: >-
+      Orange, treatment-naive; blue, Pembro + Lenva (pembrolizumab plus lenvatinib). Angio., angiogenic; AT1 and AT2,
+      alveolar type 1 and 2 cells; cDC, conventional dendritic cells; IFN, interferon; ILC, innate lymphoid cells;
+      ISG, interferon-stimulated genes; LUAD, lung adenocarcinoma; LUSC, lung squamous cell carcinoma; Mac,
+      macrophages; MAIT, mucosal-associated invariant T cells; MHC-II, major histocompatibility complex class II;
+      Mono, monocytes; MSLN, mesothelin; myCAF, myofibroblastic cancer-associated fibroblasts; NAN,
+      normal-adjacent-tissue-associated neutrophils; NE, neuroendocrine; NK, natural killer; NKT, natural killer T
+      cells; pDC, plasmacytoid dendritic cells; SMC, smooth muscle cells; TAM, tumor-associated macrophages; TAN,
+      tumor-associated neutrophils; Tem, effector memory T cells; TEMRA, effector memory T cells re-expressing CD45RA;
+      Tex, exhausted T cells; Tfh, follicular helper T cells; Treg, regulatory T cells; Trm, tissue-resident memory T
+      cells; UMAP, uniform manifold approximation and projection.
+  S6:
+    title: "The Xenium dataset, tumor composition after treatment, paired biopsies, and neighborhood differential abundance"
+    related_to: 2
+    height_mm: 224.87
+    panels:
+      - {letter: A, id: atlas_overview/xenium_umap_cell_states, box: [0, 0, 62, 56.93], size: [62, 62]}
+      - {letter: B, id: atlas_overview/xenium_annotation_sections_cell_type, box: [65, 0, 109, 61.51], size: [109, 62]}
+      - {letter: C, id: treatment_effect/tumor_composition_scrna, box: [0, 63.01, 39.5, 37.12], size: [39.5, 38.5]}
+      - {letter: C, id: flow_if_he/tumor_composition_flow, box: [43.5, 63.01, 39.5, 37.12], size: [39.5, 38.5], join: true}
+      - {letter: C, id: treatment_effect/xenium_composition_by_arm, box: [87, 63.01, 36, 37.12], size: [36, 38.5], join: true}
+      - {letter: D, id: treatment_effect/paired_biopsy_composition, box: [0, 101.63, 96, 50.84], size: [96, 56]}
+      - {letter: D, id: treatment_effect/paired_biopsy_excess, box: [99, 101.63, 75, 55.16], size: [75, 56], join: true}
+      - {letter: E, id: treatment_effect/milo_treatment_neighborhood_graph, box: [0, 158.28, 50, 66.08], size: [50, 67.5]}
+      - {letter: E, id: treatment_effect/milo_treatment_by_cell_state, box: [54, 158.28, 74, 66.59], size: [74, 67.5], join: true}
+    closing: >-
+      In ({ref:treatment_effect/tumor_composition_scrna}) and ({ref:treatment_effect/paired_biopsy_composition}),
+      numbers are percentages; ribbons connect the same cell type. Orange, treatment-naive; blue, Pembro + Lenva
+      (pembrolizumab plus lenvatinib). Xenium regions were selected toward viable tumor. APC, antigen-presenting
+      cells; cDCs, conventional dendritic cells; FC, fold change; FDR, false discovery rate (SpatialFDR, the FDR of
+      Milo across neighborhoods); ILC, innate lymphoid cells; LUAD, lung adenocarcinoma; LUSC, lung squamous cell
+      carcinoma; Mono/Mac, monocytes and macrophages; MSLN, mesothelin; NAN, normal-adjacent-tissue-associated
+      neutrophils; NK, natural killer; pDCs, plasmacytoid dendritic cells; TAM, tumor-associated macrophages; TAN,
+      tumor-associated neutrophils; Tem, effector memory T cells; UMAP, uniform manifold approximation and projection.
+  S7:
+    title: "Xenium sections, cell-type composition in situ, and tertiary lymphoid structures"
+    related_to: 2
+    height_mm: 180.07
+    panels:
+      - {letter: A, id: treatment_effect/xenium_example_sections, box: [0, 0, 56, 58.46]}
+      - {letter: B, id: flow_if_he/he_tls_tumor_bed_example, box: [0, 59.96, 174, 74.63]}
+      - {letter: C, id: treatment_effect/xenium_lymphoid_aggregates_area_by_arm, box: [0, 136.09, 174, 43.98], size: [174, 46.5]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      p, two-sided Mann–Whitney U test, unadjusted. Orange, treatment-naive; blue, Pembro + Lenva (pembrolizumab plus
+      lenvatinib). Xenium regions were selected toward viable tumor. cDCs, conventional dendritic cells; H&E,
+      hematoxylin and eosin; Mono/Mac, monocytes and macrophages; NK, natural killer; pDCs, plasmacytoid dendritic
+      cells; TLS, tertiary lymphoid structures.
+  S8:
+    title: "Epithelial cell annotation and malignant-cell expression after treatment"
+    related_to: 2
+    height_mm: 242.58
+    panels:
+      - {letter: A, id: atlas_overview/atlas_umap_epithelium_highlight, box: [0, 0, 37, 49.57], size: [37, 52.1]}
+      - {letter: A, id: atlas_overview/epithelial_lineage_markers, box: [40, 0, 93, 52.1], join: true}
+      - {letter: A, id: treatment_effect/epithelial_umap_by_arm, box: [136, 0, 38, 24.93], size: [38, 26.05], join: true}
+      - {letter: A, id: atlas_overview/epithelial_umap_cnv_score, box: [136, 26.43, 38, 25.95], join: true}
+      - {letter: B, id: treatment_effect/epithelial_states_per_patient, box: [0, 53.88, 108, 34.4]}
+      - {letter: C, id: treatment_effect/malignant_umap_unintegrated, box: [111, 53.88, 63, 34.4]}
+      - {letter: D, id: treatment_effect/malignant_volcano, box: [0, 89.78, 102, 62]}
+      - {letter: E, id: treatment_effect/malignant_gene_sets_fdr, box: [105, 89.78, 69, 61.76], size: [69, 62]}
+      - {letter: F, id: treatment_effect/xenium_field_antigen_processing_transcripts, box: [0, 153.28, 40.5, 48.3]}
+      - {letter: G, id: treatment_effect/antigen_processing_by_cd8_distance, box: [43.5, 153.28, 36, 48.4]}
+      - {letter: G, id: treatment_effect/antigen_processing_near_far_cd8_genes, box: [82.5, 153.28, 53.5, 48.4], join: true}
+      - {letter: G, id: treatment_effect/antigen_processing_near_far_by_partner, box: [139, 153.28, 35, 48.4], join: true}
+      - {letter: H, id: treatment_effect/metabolic_tasks_volcano, box: [0, 203.18, 62, 39.4]}
+      - {letter: H, id: treatment_effect/metabolic_tasks_by_system, box: [66, 203.18, 40, 39.4], join: true}
+    closing: >-
+      Box plot: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      Stars, Benjamini–Hochberg q (in {ref:treatment_effect/epithelial_states_per_patient}, two-sided Mann–Whitney U
+      test across the seven states): *q < 0.05, ***q < 0.001; ns, not significant. Orange, treatment-naive; blue,
+      Pembro + Lenva (pembrolizumab plus lenvatinib). 3CA, Curated Cancer Cell Atlas; AT1/AT2, alveolar type 1/2;
+      AUROC, area under the receiver operating characteristic curve; CNV, copy-number variation; ECM, extracellular
+      matrix; EMT, epithelial–mesenchymal transition; FDR, false discovery rate; LUAD, lung adenocarcinoma; LUSC, lung
+      squamous cell carcinoma; MHC, major histocompatibility complex; MSLN, mesothelin; SD, standard deviation; ULM,
+      univariate linear model; UMAP, uniform manifold approximation and projection.
+  S9:
+    title: "Macrophage states, an external cohort, and the cell states that supply VEGFA"
+    related_to: 2
+    height_mm: 234.27
+    panels:
+      - {letter: A, id: treatment_effect/myeloid_tumor_vs_lung, box: [0, 0, 174, 59.98], size: [174, 63.5]}
+      - {letter: B, id: treatment_effect/hu_cohort_joint_umap, box: [0, 61.48, 48, 51.35], size: [48, 52]}
+      - {letter: B, id: treatment_effect/hu_cohort_tumor_composition, box: [51, 61.48, 44, 49.57], size: [44, 52], join: true}
+      - {letter: B, id: treatment_effect/hu_cohort_sccoda, box: [98, 61.48, 76, 50.84], size: [76, 52], join: true}
+      - {letter: C, id: treatment_effect/vegfa_by_cell_state_pooled, box: [0, 114.33, 100, 58.97], size: [100, 60]}
+      - {letter: D, id: treatment_effect/spp1_tam_vs_angiogenic_ec, box: [0, 174.79, 120, 59.47], size: [120, 62]}
+      - {letter: E, id: treatment_effect/macrophage_distance_to_t_cells, box: [124, 174.79, 28, 43.47], size: [28, 45]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      Brackets, two-sided Mann–Whitney U test (paired Wilcoxon signed-rank test in
+      {ref:treatment_effect/myeloid_tumor_vs_lung}), unadjusted; stars in
+      ({ref:treatment_effect/vegfa_by_cell_state_pooled}), q: *p or q < 0.05, **p or q < 0.01, ***p or q < 0.001; ns,
+      not significant. In ({ref:treatment_effect/hu_cohort_joint_umap}), numbers are percentages; ribbons connect the
+      same cell type. Orange, treatment-naive; blue, Pembro + Lenva (pembrolizumab plus lenvatinib); brown, Hu et al.
+      alv., alveolar; cDCs, conventional dendritic cells; cDC2, conventional dendritic cell type 2; CI, confidence
+      interval; EC, endothelial cell; mac., macrophages; mono., monocytes; Mono/Mac, monocytes and macrophages; NAN,
+      normal-adjacent-tissue-associated neutrophils; NK, natural killer; pDCs, plasmacytoid dendritic cells; TAM,
+      tumor-associated macrophage; TAN, tumor-associated neutrophil; Trm, tissue-resident memory T cells; UMAP,
+      uniform manifold approximation and projection.
+  S10:
+    title: "Macrophages and vessels, and endothelial states after treatment"
+    related_to: 2
+    height_mm: 159.49
+    panels:
+      - {letter: A, id: treatment_effect/myeloid_states_three_regimens, box: [0, 0, 109, 53.38], size: [109, 56]}
+      - {letter: B, id: treatment_effect/macrophage_pole_proximity, box: [112, 0, 62, 54.39], size: [62, 56]}
+      - {letter: C, id: treatment_effect/endothelial_umap_states, box: [0, 55.89, 36, 26.71], size: [36, 46]}
+      - {letter: D, id: treatment_effect/endothelial_three_regimens, box: [40, 55.89, 100, 54.9]}
+      - {letter: E, id: treatment_effect/xenium_endothelium_epithelium_field, box: [0, 112.29, 108, 43.8]}
+      - {letter: F, id: treatment_effect/endothelial_gene_panel, box: [112, 112.29, 62, 47.2]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients
+      (samples in {ref:treatment_effect/endothelial_three_regimens}). Brackets, two-sided Mann–Whitney U test,
+      unadjusted: *p < 0.05, **p < 0.01, ***p < 0.001; ns, not significant; stars in
+      ({ref:treatment_effect/macrophage_pole_proximity}), the same thresholds for q. Orange, treatment-naive; blue,
+      Pembro + Lenva (pembrolizumab plus lenvatinib); light brown, anti-PD-1 plus chemotherapy. alv., alveolar; CI,
+      confidence interval; CPM, counts per million; EC, endothelial cell; mac., macrophages; mono., monocytes; NK,
+      natural killer; TAM, tumor-associated macrophage; Tregs, regulatory T cells; UMAP, uniform manifold
+      approximation and projection.
+  S11:
+    title: "The neighborhood of angiogenic endothelium, the vascular gene score, and hypoxia in an external cohort"
+    related_to: 2
+    height_mm: 143.05
+    panels:
+      - {letter: A, id: treatment_effect/angiogenic_ec_neighbors_fine, box: [0, 0, 95, 103.92]}
+      - {letter: B, id: treatment_effect/vascular_score_tumor_vs_lung, box: [98, 0, 76, 47.79], size: [76, 50]}
+      - {letter: C, id: treatment_effect/vascular_score_vs_t_cells, box: [98, 49.29, 76, 50.33], size: [76, 52.5]}
+      - {letter: D, id: treatment_effect/tumor_vegfa_by_vessel_distance, box: [0, 105.42, 58, 32.8]}
+      - {letter: E, id: treatment_effect/malignant_mhc1_hypoxia_hu_cohort, box: [62, 105.42, 66, 37.63], size: [66, 39.4]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      Brackets, two-sided Mann–Whitney U, unadjusted (Wilcoxon signed-rank test for tumor versus lung in
+      {ref:treatment_effect/vascular_score_tumor_vs_lung}): *p < 0.05, **p < 0.01, ***p < 0.001; ns, not significant;
+      stars in ({ref:treatment_effect/angiogenic_ec_neighbors_fine}), the same thresholds for q. Orange,
+      treatment-naive; blue, Pembro + Lenva (pembrolizumab plus lenvatinib); brown, anti-PD-1 plus chemotherapy (Hu et
+      al., 2023); colors in ({ref:treatment_effect/angiogenic_ec_neighbors_fine}), cell lineage. 3CA, Curated Cancer
+      Cell Atlas; AT1 and AT2, alveolar type 1 and 2 cells; cDC, conventional dendritic cell; DC, dendritic cell; EC,
+      endothelial cell; fibro., fibroblast; mac., macrophage; MHC, major histocompatibility complex; mono., monocyte;
+      NK, natural killer; pDC, plasmacytoid dendritic cell; prolif., proliferating; TAM, tumor-associated macrophage;
+      Tem, effector-memory; Tex, exhausted; Tfh, follicular helper T cell; Treg, regulatory T cell; Trm,
+      tissue-resident memory.
+  S12:
+    title: "Plasma proteins, plasma protein modules, plasma pathway activity, and blood leukocytes during treatment"
+    related_to: 2
+    height_mm: 234.27
+    panels:
+      - {letter: A, id: plasma_olink/plasma_proteins_over_time, box: [0, 0, 97, 46.52], size: [97, 50]}
+      - {letter: B, id: plasma_olink/protein_change_per_module, box: [101, 0, 71, 67.35], size: [71, 68]}
+      - {letter: C, id: plasma_olink/plasma_module_map_and_change, box: [0, 68.85, 100, 67.35], size: [100, 68]}
+      - {letter: D, id: plasma_olink/pathway_activity, box: [104, 68.85, 70, 62.78], size: [70, 66]}
+      - {letter: E, id: plasma_olink/modules_vs_routine_blood_values, box: [0, 137.7, 174, 47.03], size: [174, 48]}
+      - {letter: F, id: flow_if_he/blood_leukocyte_composition, box: [0, 186.22, 58, 48.04], size: [58, 50]}
+    closing: >-
+      Plasma (Olink Reveal; NPX) and blood were collected in the treated cohort only. T1, baseline; T3, after two
+      cycles of Pembro + Lenva (pembrolizumab plus lenvatinib), before surgery. Box plots: center line, median; box,
+      interquartile range; whiskers, 1.5 × interquartile range; points, samples. Brackets in
+      ({ref:plasma_olink/plasma_proteins_over_time}), paired Wilcoxon signed-rank test, two-sided, unadjusted: *p <
+      0.05, **p < 0.01, ***p < 0.001; ns, not significant. In ({ref:plasma_olink/protein_change_per_module}),
+      ({ref:plasma_olink/plasma_module_map_and_change}), and ({ref:plasma_olink/pathway_activity}), red, higher and
+      blue, lower at T3; in ({ref:plasma_olink/modules_vs_routine_blood_values}), open, T1, and filled, T3; red,
+      non-MPR; green, MPR. ALT, alanine aminotransferase; C/EBPβ, CCAAT/enhancer-binding protein β; ECM, extracellular
+      matrix; G-CSF, granulocyte colony-stimulating factor; IL, interleukin; MPR, major pathological response; NK,
+      natural killer; NPX, normalized protein expression; PADI4, peptidyl arginine deiminase 4.
+  S13:
+    title: "Tissue flow cytometry, response-associated composition, and the CD8⁺ Tem–Tex relationship"
+    related_to: 3
+    height_mm: 230.32
+    panels:
+      - {letter: A, id: flow_if_he/tissue_flow_composition_pooled, box: [0, 0, 174, 22.9], size: [174, 28]}
+      - {letter: A, id: flow_if_he/tissue_flow_lymphoid_tumor, box: [0, 24.4, 174, 43.98], join: true}
+      - {letter: B, id: flow_if_he/cd8_cd4_scrna_vs_flow, box: [0, 69.88, 174, 51]}
+      - {letter: C, id: response/sccoda_response_tumor_and_lung, box: [0, 122.38, 86, 57.19], size: [86, 58]}
+      - {letter: D, id: response/cell_states_vs_rvt, box: [89, 122.38, 85, 57.44], size: [85, 58]}
+      - {letter: E, id: response/cd8_tex_tem_vs_rvt_partial, box: [0, 181.32, 174, 49]}
+    closing: >-
+      Treatment-naive, n = 13; non-MPR, n = 16; MPR, n = 9 tumors (adjacent lung in
+      {ref:flow_if_he/tissue_flow_composition_pooled}, n = 12, 20, and 9). Box plots: center line, median; box,
+      interquartile range; whiskers, 1.5 × interquartile range; points, patients. Brackets, two-sided Mann–Whitney U
+      test, unadjusted: *p < 0.05, **p < 0.01, ***p < 0.001; ns, not significant. Gray, treatment-naive; red, non-MPR;
+      green, MPR. cDCs, conventional dendritic cells; CI, confidence interval; EC, endothelial cell; FDR, false
+      discovery rate; Mono / Mac, monocytes and macrophages; MPR, major pathological response; MHC-II, major
+      histocompatibility complex class II; NK, natural killer; pDCs, plasmacytoid dendritic cells; RVT, residual
+      viable tumor; scRNA-seq, single-cell RNA sequencing; TAM, tumor-associated macrophage; TAN, tumor-associated
+      neutrophil; Tem, effector-memory; Tex, exhausted; Tfh, follicular helper; Treg, regulatory T cell; Trm,
+      tissue-resident memory.
+  S14:
+    title: "T-cell expression by response, blood T cells, and regulatory T-cell states"
+    related_to: 3
+    height_mm: 205.86
+    panels:
+      - {letter: A, id: response/tcell_volcano, box: [0, 0, 80, 67.86]}
+      - {letter: B, id: response/tcell_gene_sets, box: [84, 0, 86, 92]}
+      - {letter: C, id: response/treg_states_and_cd8_ratio, box: [0, 93.5, 84, 43]}
+      - {letter: D, id: flow_if_he/blood_cd8_time_course, box: [88, 93.5, 44.75, 36.11], size: [44.75, 43]}
+      - {letter: E, id: flow_if_he/blood_cd4_time_course, box: [0, 138, 31, 65.57], size: [31, 68]}
+      - {letter: E, id: flow_if_he/blood_t_change_within_patient, box: [35, 138, 57, 67.86], join: true}
+      - {letter: E, id: flow_if_he/blood_vs_tumor_cd8, box: [96, 138, 58, 67.6], size: [58, 68], join: true}
+    closing: >-
+      T1, baseline; T3, after two cycles of Pembro + Lenva (pembrolizumab plus lenvatinib), before surgery; T4,
+      surgery. Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points,
+      patients. Brackets, two-sided Mann–Whitney U test, unadjusted (Wilcoxon signed-rank test where a change within
+      patients is shown): *p < 0.05, **p < 0.01, ***p < 0.001; ns, not significant. Gray, treatment-naive; red,
+      non-MPR; green, MPR. IFN, interferon; ISG, interferon-stimulated gene; MPR, major pathological response;
+      scRNA-seq, single-cell RNA sequencing; Treg, regulatory T cell.
+  S15:
+    title: "Triads of mature dendritic cells, CXCL13⁺ CD4⁺ T cells, and progenitor-like CD8⁺ T cells"
+    related_to: 3
+    height_mm: 55
+    panels:
+      - {letter: A, id: response/triad_example_field, box: [0, 0, 40, 55]}
+      - {letter: B, id: response/triad_zoom_transcripts, box: [40, 0, 64, 55]}
+      - {letter: C, id: response/triads_by_group, box: [104, 0, 34, 55]}
+      - {letter: D, id: response/cd8_at_triads, box: [138, 0, 36, 55]}
+    closing: >-
+      Colors as in the keys. Points in ({ref:response/triads_by_group}) and ({ref:response/cd8_at_triads}), patients:
+      gray, treatment-naive; red, non-MPR; green, MPR. Box plots: center line, median; box, interquartile range;
+      whiskers, 1.5 × interquartile range. Stars, unadjusted p: *p < 0.05, **p < 0.01, ***p < 0.001. Xenium regions
+      were selected toward viable tumor, so comparisons between response groups are descriptive. DC, dendritic cell;
+      MPR, major pathological response.
+  S16:
+    title: "IgG plasma cells in situ, differential expression and gene-set activity of B and plasma cells, and lymphoid aggregates by response"
+    related_to: 3
+    height_mm: 217.48
+    panels:
+      - {letter: A, id: response/iga_igg_ratio, box: [0, 0, 115, 55]}
+      - {letter: B, id: response/igg_jchain_plasma_in_situ, box: [0, 56.5, 174, 43]}
+      - {letter: C, id: response/plasma_igg_vs_rvt, box: [0, 101, 38, 59.98]}
+      - {letter: D, id: response/plasma_ccr10_vs_rvt, box: [42, 101, 38, 59.9]}
+      - {letter: E, id: response/b_plasma_interferon_gene_sets, box: [84, 101, 86, 55]}
+      - {letter: F, id: response/b_plasma_volcanoes, box: [0, 162.48, 86, 55]}
+      - {letter: G, id: response/cd8_inside_outside_aggregates, box: [88.5, 162.48, 49, 48.1]}
+      - {letter: H, id: response/lymphoid_aggregate_area_by_response, box: [140, 162.48, 34, 47.6]}
+    closing: >-
+      Treatment-naive, n = 12; non-MPR, n = 15; MPR, n = 8 patients, unless stated. Box plots: center line, median;
+      box, interquartile range; whiskers, 1.5 × interquartile range; points, patients. Brackets, two-sided
+      Mann–Whitney U test (Wilcoxon signed-rank in the right plot of {ref:response/igg_jchain_plasma_in_situ}),
+      unadjusted: *p < 0.05, **p < 0.01, ***p < 0.001; ns, not significant. Gray, treatment-naive; red, non-MPR;
+      green, MPR. In ({ref:response/plasma_igg_vs_rvt}) and ({ref:response/plasma_ccr10_vs_rvt}), RVT defines the
+      response groups. Xenium regions were selected toward viable tumor, so comparisons between response groups in
+      ({ref:response/igg_jchain_plasma_in_situ}), ({ref:response/cd8_inside_outside_aggregates}), and
+      ({ref:response/lymphoid_aggregate_area_by_response}) are descriptive. BCR, B-cell receptor; GC, germinal center;
+      IFN, interferon; Ig, immunoglobulin; MPR, major pathological response; RVT, residual viable tumor.
+  S17:
+    title: "Gut microbiome before and after Pembro + Lenva and the Prevotella-high community"
+    related_to: 3
+    height_mm: 235.3
+    panels:
+      - {letter: A, id: stool/treatment_genus_composition, box: [0, 0, 174, 44.74], size: [174, 49]}
+      - {letter: B, id: stool/treatment_alpha_diversity, box: [0, 46.24, 96, 42.96], size: [96, 47]}
+      - {letter: C, id: stool/treatment_pcoa_permanova, box: [99, 46.24, 42, 42.96], size: [42, 47]}
+      - {letter: C, id: stool/treatment_shared_direction, box: [144, 46.24, 30, 44.23], size: [30, 47], join: true}
+      - {letter: D, id: stool/treatment_taxa_that_change, box: [0, 91.98, 174, 44.23], size: [174, 48]}
+      - {letter: E, id: stool/bacteroides_change_by_response, box: [0, 137.71, 56, 48.3], size: [56, 55]}
+      - {letter: F, id: stool/response_genus_volcano, box: [0, 187.51, 174, 47.79], size: [174, 50]}
+    closing: >-
+      Stool was collected in the treated cohort only; one sample per patient and time point. T1, first treatment visit
+      (baseline); T3, after two cycles of Pembro + Lenva (pembrolizumab plus lenvatinib), before surgery. All tests
+      are two-sided. Lines connect a patient's two samples; horizontal bars, medians; gray, T1; blue, T3, except in
+      ({ref:stool/treatment_pcoa_permanova}) and ({ref:stool/bacteroides_change_by_response}), where red is non-MPR
+      and green MPR. Box plots in ({ref:stool/treatment_pcoa_permanova}) and
+      ({ref:stool/bacteroides_change_by_response}): center line, median; box, interquartile range; whiskers, 1.5 ×
+      interquartile range; points, patients. Taxa as in the Genome Taxonomy Database. CLR, centered log-ratio; MPR,
+      major pathological response; PCo, principal coordinate; PERMANOVA, permutational multivariate analysis of
+      variance.
+  S18:
+    title: "Gut microbiome composition by response, plasma granulopoiesis proteins, and a plasma granulocyte module"
+    related_to: 3
+    height_mm: 215.79
+    panels:
+      - {letter: A, id: stool/selected_genera_by_response, box: [0, 0, 174, 98.84], size: [174, 100]}
+      - {letter: B, id: stool/response_species_lollipops, box: [0, 100.34, 174, 56]}
+      - {letter: C, id: plasma_olink/granulopoiesis_proteins_t1_t3, box: [0, 157.84, 56, 48.81], size: [56, 55]}
+      - {letter: D, id: plasma_olink/granulopoiesis_score_by_stool_group, box: [60, 157.84, 56, 51.09], size: [56, 55]}
+      - {letter: E, id: plasma_olink/granulocyte_module_by_response, box: [120, 157.84, 46, 57.95], size: [46, 62]}
+    closing: >-
+      Stool and plasma were collected in the treated cohort only; one sample per patient and time point. T1, first
+      treatment visit (baseline); T3, after two cycles of Pembro + Lenva (pembrolizumab plus lenvatinib), before
+      surgery. All tests are two-sided, on per-patient values, unadjusted, and exploratory: Mann–Whitney U between
+      groups, Wilcoxon signed-rank for the paired changes in the upper block of
+      ({ref:stool/selected_genera_by_response}) and in ({ref:plasma_olink/granulopoiesis_proteins_t1_t3}) and
+      ({ref:plasma_olink/granulocyte_module_by_response}): *p < 0.05, **p < 0.01, ***p < 0.001; ns, not significant.
+      Lines connect a patient's two samples. Box plots: center line, median; box, interquartile range; whiskers, 1.5 ×
+      interquartile range; points, patients. Red, non-MPR; green, MPR. Taxa as in the Genome Taxonomy Database. C/EBP,
+      CCAAT/enhancer-binding protein; G-CSF and GM-CSF, granulocyte and granulocyte-macrophage colony-stimulating
+      factor; IL, interleukin; MPR, major pathological response; SCF, stem cell factor; SD, standard deviation.
+  S19:
+    title: "The neutrophil niche: NicheCompass, CD66b immunofluorescence, distance to vessels, and cell types per patient"
+    related_to: 4
+    height_mm: 229.78
+    panels:
+      - {letter: A, id: spatial_niches/nichecompass_umap, box: [0, 0, 174, 59.22], size: [174, 60]}
+      - {letter: B, id: flow_if_he/cd66b_if_neutrophil_clusters_by_group, box: [0, 60.72, 174, 72]}
+      - {letter: C, id: spatial_niches/neutrophil_surroundings_in_vs_out_niche, box: [0, 134.22, 174, 42.2], size: [174, 50]}
+      - {letter: D, id: spatial_niches/xenium_cell_types_per_patient_bars, box: [0, 177.92, 86, 51.85], size: [86, 56]}
+    closing: >-
+      All tests are two-sided and unadjusted. Box plots: center line, median; box, interquartile range; whiskers, 1.5
+      × interquartile range; points, patients; symmetric-log axis in
+      ({ref:flow_if_he/cd66b_if_neutrophil_clusters_by_group}). Gray, treatment-naive; red, non-MPR; green, MPR; in
+      ({ref:flow_if_he/cd66b_if_neutrophil_clusters_by_group}), filled, LUSC, and open, LUAD. Immunofluorescence
+      clusters are defined by cell density alone. Xenium regions were selected toward viable tumor, so comparisons
+      between response groups in ({ref:spatial_niches/neutrophil_surroundings_in_vs_out_niche}) and
+      ({ref:spatial_niches/xenium_cell_types_per_patient_bars}) are descriptive. In
+      ({ref:spatial_niches/xenium_cell_types_per_patient_bars}), treatment-naive, n = 12; non-MPR, n = 15; MPR, n = 8
+      patients, labeled by study code (P14, NSCLC_P14). cDCs, conventional dendritic cells; DAPI,
+      4′,6-diamidino-2-phenylindole; DBSCAN, density-based spatial clustering of applications with noise; LUAD, lung
+      adenocarcinoma; LUSC, lung squamous cell carcinoma; Mono/Mac, monocytes and macrophages; MPR, major pathological
+      response; NK, natural killer; pDCs, plasmacytoid dendritic cells; Stroma, fibroblasts, smooth-muscle cells, and
+      pericytes; TLS, tertiary lymphoid structure; UMAP, uniform manifold approximation and projection.
+  S20:
+    title: "Niche composition per patient and neutrophil markers per niche"
+    related_to: 4
+    height_mm: 137.47
+    panels:
+      - {letter: A, id: spatial_niches/xenium_niches_per_patient_boxes, box: [0, 0, 174, 51.85]}
+      - {letter: B, id: spatial_niches/neutrophil_markers_and_axis_genes_per_niche, box: [0, 53.35, 174, 84.11], size: [174, 88]}
+    closing: >-
+      Xenium; all statements hold within the Xenium regions, which were selected toward viable tumor, so comparisons
+      between response groups are descriptive. In ({ref:spatial_niches/xenium_niches_per_patient_boxes}),
+      treatment-naive, n = 12; non-MPR, n = 15; MPR, n = 8 patients; all tests are two-sided and unadjusted. Box
+      plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      Gray, treatment-naive; red, non-MPR; green, MPR; Pembro + Lenva, pembrolizumab plus lenvatinib. Adj. Stroma,
+      Adjacent Stromal; Antigen pres., antigen presentation; Endo–Str, Endothelial–Stromal; Epi excl., Epithelial
+      excluded; Epi–Myel, Epithelial–Myeloid; Epi–Str, Epithelial–Stromal; KW, Kruskal–Wallis; MPR, major pathological
+      response; NAN, normal adjacent tissue-associated neutrophil; TAN, tumor-associated neutrophil; TLS, tertiary
+      lymphoid structure; TLS/Lymph, tertiary lymphoid structure / Lymphocyte niche.
+  S21:
+    title: "Neutrophils inside the niche and neutrophil exclusion around lymphoid aggregates"
+    related_to: 4
+    height_mm: 119.18
+    panels:
+      - {letter: A, id: spatial_niches/neutrophils_in_cellcharter_niche, box: [0, 0, 112, 42.2], size: [112, 45]}
+      - {letter: B, id: spatial_niches/lymphoid_aggregate_shell_composition, box: [0, 43.7, 52, 75.48], size: [52, 76]}
+      - {letter: C, id: spatial_niches/lymphoid_aggregate_example_field, box: [56, 43.7, 88, 68.62], size: [88, 70]}
+    closing: >-
+      Xenium; all statements hold within the Xenium regions, which were selected toward viable tumor, so the
+      comparison between response groups in ({ref:spatial_niches/neutrophils_in_cellcharter_niche}) is descriptive.
+      All tests are two-sided and unadjusted. Box plots: center line, median; box, interquartile range; whiskers, 1.5
+      × interquartile range; points, patients; symmetric-log axis in
+      ({ref:spatial_niches/neutrophils_in_cellcharter_niche}). Gray, treatment-naive; red, non-MPR; green, MPR. cDCs,
+      conventional dendritic cells; Mono/Mac, monocytes and macrophages; MPR, major pathological response; NK, natural
+      killer; pDCs, plasmacytoid dendritic cells; Stroma, fibroblasts, smooth-muscle cells, and pericytes.
+  S22:
+    title: "Cell-type prioritization, neutrophil cycling, and the ligand–receptor repertoire"
+    related_to: 5
+    height_mm: 178.88
+    panels:
+      - {letter: A, id: response/augur_cell_types, box: [0, 0, 133, 55.16], size: [133, 56]}
+      - {letter: B, id: neutrophil_states/cycling_cells_by_state, box: [136, 0, 38, 53.38], size: [38, 56]}
+      - {letter: C, id: neutrophil_states/ligand_receptor_repertoire_by_state, box: [0, 56.66, 174, 57.95], size: [174, 64]}
+      - {letter: D, id: neutrophil_states/tumor_states_pct_of_neutrophils, box: [0, 116.11, 174, 62.78], size: [174, 63]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      Brackets, two-sided Mann–Whitney U test, unadjusted (*p < 0.05, **p < 0.01, ***p < 0.001; ns, not significant).
+      Gray, treatment-naive; red, non-MPR; green, MPR after Pembro + Lenva (pembrolizumab plus lenvatinib). AUC, area
+      under the receiver operating characteristic curve; cDCs, conventional dendritic cells; LUAD, lung
+      adenocarcinoma; LUSC, lung squamous cell carcinoma; Mac, macrophages; mono., monocytes; Mono / Mac, monocytes
+      and macrophages; MPR, major pathological response; NAN, normal adjacent tissue-associated neutrophil; NK,
+      natural killer; pDCs, plasmacytoid dendritic cells; Stroma, fibroblasts, smooth-muscle cells, and pericytes;
+      TAM, tumor-associated macrophage; TAN, tumor-associated neutrophil.
+  S23:
+    title: "Neighborhood differential abundance by response, tumor content, and paired biopsies of neutrophils"
+    related_to: 5
+    height_mm: 244.68
+    panels:
+      - {letter: A, id: response/milo_response_neighborhoods, box: [0, 0, 174, 112.81], size: [174, 115]}
+      - {letter: B, id: neutrophil_states/tan_share_vs_malignant_content, box: [0, 113.81, 102, 62.52], size: [102, 68]}
+      - {letter: C, id: neutrophil_states/paired_biopsy_resection_tan, box: [0, 177.34, 69, 67.35], size: [69, 68]}
+      - {letter: C, id: neutrophil_states/paired_biopsy_resection_cd274_neutrophils, box: [73, 177.34, 60, 67.09], size: [60, 68], join: true}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      Gray, treatment-naive; red, non-MPR; green, MPR after Pembro + Lenva (pembrolizumab plus lenvatinib). Tests
+      two-sided; Mann–Whitney U unless stated. AT2, alveolar type 2 cells; cDCs, conventional dendritic cells; EC,
+      endothelial cell; FDR, false discovery rate; Mono / Mac, monocytes and macrophages; MPR, major pathological
+      response; NAN, normal adjacent tissue-associated neutrophil; pDCs, plasmacytoid dendritic cells; Stroma,
+      fibroblasts, smooth-muscle cells, and pericytes; TAM, tumor-associated macrophage; TAN, tumor-associated
+      neutrophil; Tem, effector memory; Tex, exhausted; Tfh, follicular helper; UMAP, uniform manifold approximation
+      and projection.
+  S24:
+    title: "Neutrophils in adjacent lung, plasma granulocyte proteins, RNA velocity, and pseudotime"
+    related_to: 5
+    height_mm: 201.08
+    panels:
+      - {letter: A, id: neutrophil_states/state_composition_tumor_vs_lung, box: [0, 0, 174, 33.4]}
+      - {letter: B, id: flow_if_he/adjacent_lung_flow_composition, box: [0, 34.9, 52, 53.38], size: [52, 56]}
+      - {letter: B, id: flow_if_he/adjacent_lung_flow_neutrophils, box: [53.5, 34.9, 54, 53.38], size: [54, 56], join: true}
+      - {letter: C, id: plasma_olink/gcsf_change_by_response, box: [109, 34.9, 65, 51.09], size: [65, 51.5]}
+      - {letter: D, id: neutrophil_states/velocity_field_by_group, box: [0, 89.78, 174, 50.33], size: [174, 52]}
+      - {letter: E, id: neutrophil_states/pseudotime_per_patient, box: [0, 141.61, 86, 59.47], size: [86, 60]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      Brackets, two-sided Mann–Whitney U test, unadjusted (numbers, p; *p < 0.05, **p < 0.01, ***p < 0.001; ns, not
+      significant). Gray, treatment-naive; red, non-MPR; green, MPR after Pembro + Lenva (pembrolizumab plus
+      lenvatinib); in ({ref:flow_if_he/adjacent_lung_flow_composition}), orange, treatment-naive, and blue, Pembro +
+      Lenva, numbers are percentages, and ribbons connect the same cell type. Plasma (Olink Reveal; NPX) was collected
+      in the treated cohort only; T1, baseline; T3, after two cycles of Pembro + Lenva, before surgery. C/EBPβ,
+      CCAAT/enhancer-binding protein β; G-CSF, granulocyte colony-stimulating factor; Mono/Mac, monocytes and
+      macrophages; MPR, major pathological response; NAN, normal adjacent tissue-associated neutrophil; NK, natural
+      killer; NPX, normalized protein expression; PADI4, peptidyl arginine deiminase 4; TAN, tumor-associated
+      neutrophil.
+  S25:
+    title: "Checkpoint ligands and interferon programs of neutrophils, the interferon class of the neutrophil states, and CD274 by cell compartment"
+    related_to: 6
+    height_mm: 212.42
+    panels:
+      - {letter: A, id: neutrophil_pdl1_ifng/tan_checkpoint_ligands_ido1_spp1_lgals9, box: [0, 0, 84, 54.65]}
+      - {letter: B, id: neutrophil_pdl1_ifng/interferon_polarization_of_states, box: [87, 0, 38, 54.14], size: [38, 54.7]}
+      - {letter: C, id: neutrophil_pdl1_ifng/neutrophil_ifng_signaling_module, box: [128, 0, 46, 54.39], size: [46, 54.7]}
+      - {letter: D, id: neutrophil_pdl1_ifng/interferon_class_of_neutrophil_states, box: [0, 56.15, 174, 39.15], size: [174, 42]}
+      - {letter: E, id: neutrophil_pdl1_ifng/cd274_by_immune_compartment, box: [0, 96.8, 174, 65.82]}
+      - {letter: F, id: neutrophil_pdl1_ifng/neutrophil_abundance_per_tumor, box: [0, 164.13, 174, 48.3], size: [174, 50]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients;
+      n under each box. Two-sided Mann–Whitney U test, unadjusted: p on brackets in
+      ({ref:neutrophil_pdl1_ifng/tan_checkpoint_ligands_ido1_spp1_lgals9}) and
+      ({ref:neutrophil_pdl1_ifng/neutrophil_ifng_signaling_module}) (bold, p < 0.05), stars elsewhere (*p < 0.05, **p
+      < 0.01, ***p < 0.001; ns, not significant). In
+      ({ref:neutrophil_pdl1_ifng/interferon_class_of_neutrophil_states}), red, above the mean of the six states; blue,
+      below. Gray, treatment-naive; red, non-MPR; green, MPR after Pembro + Lenva (pembrolizumab plus lenvatinib).
+      cDCs, conventional dendritic cells; CPM, counts per million; IFN, interferon; Mono/Mac, monocytes and
+      macrophages; MPR, major pathological response; NAN, normal adjacent tissue-associated neutrophil; NK, natural
+      killer; pDCs, plasmacytoid dendritic cells; Stroma, fibroblasts, smooth-muscle cells, and pericytes; TAN,
+      tumor-associated neutrophil.
+  S26:
+    title: "Neutrophil CD274 by state, the IFN-γ supplied by T and NK cells, and robustness of the CD274–IFN-γ association"
+    related_to: 6
+    height_mm: 231.98
+    panels:
+      - {letter: A, id: neutrophil_pdl1_ifng/cd274_by_neutrophil_state, box: [0, 0, 174, 63.54], size: [174, 66]}
+      - {letter: B, id: neutrophil_pdl1_ifng/ifng_by_t_nk_state, box: [0, 65.04, 174, 50.84], size: [174, 54]}
+      - {letter: C, id: plasma_olink/plasma_interferons_paired, box: [0, 117.38, 139, 59.47], size: [139, 62]}
+      - {letter: D, id: neutrophil_pdl1_ifng/cd274_ifng_dose_response_robustness, box: [0, 178.35, 58, 53.63], size: [58, 54]}
+      - {letter: E, id: neutrophil_pdl1_ifng/mhc2_vs_ifng_supply, box: [62, 178.35, 59, 53.38], size: [59, 54]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      Brackets, two-sided Mann–Whitney U, unadjusted (*p < 0.05, **p < 0.01, ***p < 0.001; ns, not significant); ρ,
+      Spearman. Expression, log1p counts per million (CPM). Gray band in
+      ({ref:neutrophil_pdl1_ifng/mhc2_vs_ifng_supply}), housekeeping genes. One time point per patient: nothing here
+      orders IFN-γ and CD274 in time. Gray, treatment-naive; red, non-MPR; green, MPR after Pembro + Lenva
+      (pembrolizumab plus lenvatinib). IFN, interferon; MHC, major histocompatibility complex; MPR, major pathological
+      response; NAN, normal adjacent tissue-associated neutrophil; NK, natural killer; NPX, normalized protein
+      expression; prolif., proliferating; TAN, tumor-associated neutrophil; Tem, effector memory; Tex, exhausted;
+      Th1-like, T helper 1-like; Tm, memory; Trm, tissue-resident memory T cells.
+  S27:
+    title: "CD274 at a given IFN-γ supply, GM-CSF, and the IFN-γ response of neutrophils next to T cells in situ"
+    related_to: 6
+    height_mm: 239.86
+    panels:
+      - {letter: A, id: neutrophil_pdl1_ifng/cd274_residual_given_ifng_supply, box: [0, 0, 100, 53.89]}
+      - {letter: B, id: neutrophil_pdl1_ifng/cd274_ifng_not_gmcsf, box: [103, 0, 71, 53.89]}
+      - {letter: C, id: neutrophil_pdl1_ifng/ifng_response_near_t_cells, box: [0, 55.39, 174, 52.87], size: [174, 58]}
+      - {letter: D, id: neutrophil_pdl1_ifng/t_cells_near_cd274_neutrophils, box: [0, 109.76, 44, 49.57], size: [44, 56]}
+      - {letter: E, id: neutrophil_pdl1_ifng/cd274_neighbors_vs_rare_genes, box: [47, 109.76, 127, 53.12], size: [127, 56]}
+      - {letter: F, id: neutrophil_pdl1_ifng/cd274_neutrophil_example_field_i, box: [0, 164.38, 174, 75.48], size: [174, 76]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      **p < 0.01, ***p < 0.001; ρ, Spearman. Expression, log1p counts per million (CPM). One time point per patient:
+      nothing here orders IFN-γ and CD274 in time. ({ref:neutrophil_pdl1_ifng/ifng_response_near_t_cells}) to
+      ({ref:neutrophil_pdl1_ifng/cd274_neutrophil_example_field_i}), Xenium; descriptive, within the Xenium regions.
+      Gray, treatment-naive; red, non-MPR; green, MPR after Pembro + Lenva (pembrolizumab plus lenvatinib). CXCL9⁺
+      TAM, CXCL9⁺ tumor-associated macrophages; Classical mono., classical monocytes; GM-CSF, granulocyte-macrophage
+      colony-stimulating factor; IFN, interferon; MPR, major pathological response; NK, natural killer; TAN,
+      tumor-associated neutrophil.
+  S28:
+    title: "TAN MHC-II and two external cohorts"
+    related_to: 6
+    height_mm: 99.37
+    panels:
+      - {letter: A, id: neutrophil_pdl1_ifng/tan_mhc2_class2_costimulation, box: [0, 0, 118, 41.95], size: [118, 44]}
+      - {letter: B, id: neutrophil_pdl1_ifng/hu_cohort_cd274, box: [0, 43.45, 71, 50.33], size: [71, 56]}
+      - {letter: C, id: neutrophil_pdl1_ifng/liu_cohort_sensitivity, box: [75, 43.45, 76, 55.92]}
+    closing: >-
+      Box plots: center line, median; box, interquartile range; whiskers, 1.5 × interquartile range; points, patients.
+      Brackets, two-sided Mann–Whitney U, unadjusted (ns, not significant). One time point per patient: nothing here
+      orders IFN-γ and CD274 in time. Red, non-MPR; green, MPR after Pembro + Lenva (pembrolizumab plus lenvatinib).
+      CI, confidence interval; CPM, counts per million; IFN, interferon; MHC, major histocompatibility complex; MPR,
+      major pathological response; NAN, normal adjacent tissue-associated neutrophil; NK, natural killer; pCR,
+      pathological complete response; TAN, tumor-associated neutrophil.
+  S29:
+    title: "Sex as a biological variable in the tumor, plasma, and stool data"
+    related_to: 6
+    height_mm: 179
+    panels:
+      - {letter: A, id: cohort_clinical/sex_cell_types_treated_tumors, box: [0, 0, 174, 50]}
+      - {letter: B, id: cohort_clinical/sex_response_readouts, box: [0, 51.5, 86, 64]}
+      - {letter: C, id: cohort_clinical/sex_response_within_each_sex, box: [89, 51.5, 85, 64]}
+      - {letter: D, id: cohort_clinical/sex_plasma_proteins_baseline, box: [0, 117, 123, 62]}
+      - {letter: E, id: cohort_clinical/sex_stool_microbiome, box: [126, 117, 48, 62]}
+    closing: >-
+      Treated patients (Pembro + Lenva, pembrolizumab plus lenvatinib), per patient; two-sided Mann–Whitney U unless
+      stated, p unadjusted unless q is given. Not powered for comparisons by sex. Box plots: center line, median; box,
+      interquartile range; whiskers, 1.5 × interquartile range; points, patients. Pink, women; teal, men. Δ, change T1
+      to T3; cDCs and pDCs, conventional and plasmacytoid dendritic cells; CI, confidence interval; FDR, false
+      discovery rate; H&E, hematoxylin and eosin; IFN, interferon; Mono/Mac, monocytes and macrophages; MPR, major
+      pathological response; NK, natural killer; PD-L1, programmed death-ligand 1; T1, baseline; T3, before surgery;
+      TAN, tumor-associated neutrophil; Tem, effector memory; Tex, exhausted; Treg, regulatory T cells; W/M,
+      women/men.
+  S30:
+    title: "Gating strategy for whole-blood flow cytometry"
+    related_to: "STAR Methods"
+    height_mm: 217.3
+    panels:
+      - {letter: "", id: flow_if_he/blood_flow_gating_strategy, box: [0, 0, 174, 217.3]}
+    closing: >-
+      Representative whole-blood sample from a disease control, stained in Trucount tubes (antibodies, Table S3B).
+      After a time gate, CD45⁺ leukocytes, scatter, and single cells (FSC and SSC) were gated. Granulocytes and PBMCs
+      were separated by CD14 and side scatter. CD15⁺ SSC-high granulocytes were split into CD193⁺ eosinophils and
+      neutrophils (CD16⁺ and CD16⁻). Within PBMCs, the gates were: CD34⁺ progenitors; CD3⁺ T cells (αβ and γδ; CD4⁺,
+      CD8⁺, and CD4⁻CD8⁻, each with CD38 and HLA-DR); CD19⁺ B cells and plasma cells; CD123⁺CD193⁺ basophils; NK cells
+      (CD56-high and CD56-low); classical, intermediate, and non-classical monocytes; CD141⁺ and CD1c⁺ dendritic cells
+      and pDCs. Numbers, percentage of the parent gate. Tissue samples were gated as described for the NSCLC
+      single-cell atlas (PMID: 36368318).

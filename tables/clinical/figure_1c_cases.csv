@@ -1,0 +1,3 @@
+case,patient_id,ct_long_axis_baseline_mm,ct_long_axis_restaging_mm,fdg_uptake
+non,NSCLC_P46,23.6,22.9,FDG uptake persists
+mpr,NSCLC_P34,29.5,20.4,FDG uptake decreased

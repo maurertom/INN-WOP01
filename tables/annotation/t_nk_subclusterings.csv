@@ -1,0 +1,64 @@
+step,subcluster,label,markers
+cluster 11,0,stressed T cells,
+cluster 11,1,NK cells,NCAM1
+cluster 11,2,T reg,FOXP3
+cluster 13,0,CD8+ T cells,CD8A CD3E
+cluster 13,1,CD4+ T cells,CD4
+cluster 13,2,CD8+ T cells,CD8A CD3E
+NK cells,0,NK cells,NKG7
+NK cells,1,NK cells,NKG7
+NK cells,2,NK cells,NKG7
+NK cells,3,NK cells,NKG7
+NK cells,4,NK cells,NKG7
+NK cells,5,NK cells,NKG7
+NK cells,6,NK cells,NKG7
+NK cells,7,ILC,KIT LST1 IL4I1
+CD8 and NKT cells,0,CD8+ T cells Tem,
+CD8 and NKT cells,1,CD8+ T cells Tex,PDCD1 TOX LAG3 TIGIT HAVCR2 CTLA4 CXCL13 ENTPD1 LAYN ITGAE
+CD8 and NKT cells,2,CD8+ T cells Teff,
+CD8 and NKT cells,3,CD8+ T cells Teff,
+CD8 and NKT cells,4,NKT cells/TEMRA,
+CD8 and NKT cells,5,NKT cells/TEMRA,
+CD8 and NKT cells,6,CD4+ T cells,
+CD8 and NKT cells,7,CD8+ T cells Teff,
+CD8 and NKT cells,8,CD8+ T cells Tex,PDCD1 TOX LAG3 TIGIT HAVCR2 CTLA4 CXCL13 ENTPD1 LAYN ITGAE
+CD8 and NKT cells,9,CD8+ T cells MAIT,
+CD8 Teff,0,CD8+ T cells Teff,
+CD8 Teff,1,CD8+ T cells Teff,
+CD8 Teff,2,CD8+ T cells Teff,
+CD8 Teff,3,CD8+ T cells Teff,
+CD8 Teff,4,CD8+ T cells Teff,
+CD8 Teff,6,CD8+ T cells Teff,
+CD8 Teff,5,CD8+ T cells TISG,ISG15 IFIT1 IFIT2 IFIT3 MX1 OAS1 OAS2 STAT1 IRF7
+CD8 names,CD8+ T cells Teff,CD8+ T cells Tem,
+CD8 names,CD8+ T cells Tem,CD8+ T cells Trm,
+CD4 among CD8,0,CD4+ T cells,
+CD4 among CD8,1,CD4+ T cells,
+CD4 among CD8,2,CD4+ T cells,
+CD4 among CD8,5,CD4+ T cells,
+CD4 among CD8,7,CD4+ T cells,
+CD4 among CD8,3,CD8+ T cells Tem,
+CD4 among CD8,4,NKT cells/TEMRA,
+CD4 among CD8,6,NKT cells/TEMRA,
+CD4 T cells,0,CD 4+ T cells reg,FOXP3 IL2RA CTLA4 CCR8 TNFRSF4 TNFRSF18
+CD4 T cells,1,CD 4+ T cells n,CCR7 LEF1 SELL TCF7
+CD4 T cells,2,CD 4+ T cells n,CCR7 LEF1 SELL TCF7
+CD4 T cells,3,CD 4+ T cells m,IL7R
+CD4 T cells,4,CD 4+ T fh,CXCL13 PDCD1 TCF7 ICOS TOX MAF
+CD4 T cells,5,CD 4+ T cells n,CCR7 LEF1 SELL TCF7
+CD4 T cells,6,CD 4+ T cells m,IL7R
+CD4 T cells,7,NK cells,
+CD4 T cells,8,CD 4+ T cells em,GZMA GZMK
+CD4 T cells,9,CD 4+ T cells reg,FOXP3 IL2RA CTLA4 CCR8 TNFRSF4 TNFRSF18
+CD4 T cells,10,CD 8+ T cells,
+CD4 T cells,11,CD 8+ T cells,
+Tfh and Th1-like,0,CD 4+ T fh,CXCL13 PDCD1 TCF7 ICOS TOX MAF
+Tfh and Th1-like,1,CD 4+ T th1-like_CXCL13,IFNG CXCR6 GZMA TBX21
+Tfh and Th1-like,2,CD 4+ T fh,CXCL13 PDCD1 TCF7 ICOS TOX MAF
+Tfh and Th1-like,3,CD 4+ T th1-like_CXCL13,IFNG CXCR6 GZMA TBX21
+proliferating NK and T cells,0,CD 8+ T prolif,MKI67 STMN1 TOP2A
+proliferating NK and T cells,1,CD 8+ T prolif,MKI67 STMN1 TOP2A
+proliferating NK and T cells,2,CD 4+ T prolif,MKI67 STMN1 TOP2A
+proliferating NK and T cells,3,NK cells prolif,MKI67 STMN1 TOP2A
+proliferating NK and T cells,4,CD 4+ T prolif,MKI67 STMN1 TOP2A
+proliferating NK and T cells,5,CD 4+ T regs prolif,MKI67 STMN1 TOP2A FOXP3

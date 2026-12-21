@@ -1,0 +1,370 @@
+{
+ "A": {
+  "panel_id": "treatment_effect/myeloid_tumor_vs_lung",
+  "pooled_pct": {
+   "tumor": {
+    "Classical monocytes": 7.7,
+    "Non-classical monocytes": 4.3,
+    "Macrophages": 30.5,
+    "CXCL9 TAM": 3.5,
+    "SPP1 TAM": 22.1,
+    "Cycling macrophages": 4.2,
+    "Alveolar macrophages": 25.9,
+    "Cycling alveolar macrophages": 1.8
+   },
+   "lung": {
+    "Classical monocytes": 11.6,
+    "Non-classical monocytes": 5.5,
+    "Macrophages": 14.3,
+    "CXCL9 TAM": 0.3,
+    "SPP1 TAM": 1.8,
+    "Cycling macrophages": 0.2,
+    "Alveolar macrophages": 62.9,
+    "Cycling alveolar macrophages": 3.5
+   }
+  },
+  "n_units": {
+   "tumor": 47,
+   "lung": 47
+  },
+  "n_cells": {
+   "tumor": 50863,
+   "lung": 132152
+  },
+  "compartment_pct_of_all_cells": {
+   "n_pairs": 44,
+   "median": {
+    "tumor": 10.747845251563863,
+    "lung": 34.84921429596808
+   },
+   "p_wilcoxon": 1.1368683772161605e-12,
+   "p_mann_whitney_unpaired": 2.345177692750373e-13
+  },
+  "states": {
+   "Classical monocytes": {
+    "median_tumor": 6.9,
+    "median_lung": 12.6,
+    "p": 0.0053923061873319,
+    "q_bh_8_states": 0.0053923061873319,
+    "rank_biserial": -0.47,
+    "q_density_not_drawn": 4.547473508864641e-12,
+    "rank_biserial_density": -0.99
+   },
+   "Non-classical monocytes": {
+    "median_tumor": 3.7,
+    "median_lung": 6.8,
+    "p": 0.0008575647601674,
+    "q_bh_8_states": 0.0009800740116198,
+    "rank_biserial": -0.56,
+    "q_density_not_drawn": 9.094947017729282e-13,
+    "rank_biserial_density": -1.0
+   },
+   "Macrophages": {
+    "median_tumor": 27.4,
+    "median_lung": 9.7,
+    "p": 2.090238240270992e-07,
+    "q_bh_8_states": 4.180476480541984e-07,
+    "rank_biserial": 0.82,
+    "q_density_not_drawn": 0.3882707152907869,
+    "rank_biserial_density": -0.15
+   },
+   "CXCL9 TAM": {
+    "median_tumor": 0.9,
+    "median_lung": 0.1,
+    "p": 3.186878984706709e-06,
+    "q_bh_8_states": 4.780736920414104e-06,
+    "rank_biserial": 0.77,
+    "q_density_not_drawn": 0.0008683700117606,
+    "rank_biserial_density": 0.58
+   },
+   "SPP1 TAM": {
+    "median_tumor": 20.7,
+    "median_lung": 1.2,
+    "p": 3.410605131648481e-13,
+    "q_bh_8_states": 2.7284841053187847e-12,
+    "rank_biserial": 1.0,
+    "q_density_not_drawn": 2.8592148737516256e-08,
+    "rank_biserial_density": 0.87
+   },
+   "Cycling macrophages": {
+    "median_tumor": 3.2,
+    "median_lung": 0.2,
+    "p": 2.8421709430404007e-12,
+    "q_bh_8_states": 1.1368683772161605e-11,
+    "rank_biserial": 0.98,
+    "q_density_not_drawn": 4.7361603113434586e-07,
+    "rank_biserial_density": 0.81
+   },
+   "Alveolar macrophages": {
+    "median_tumor": 13.1,
+    "median_lung": 60.2,
+    "p": 1.5575096767861396e-11,
+    "q_bh_8_states": 4.153359138096372e-11,
+    "rank_biserial": -0.97,
+    "q_density_not_drawn": 1.3036090725411972e-11,
+    "rank_biserial_density": -0.98
+   },
+   "Cycling alveolar macrophages": {
+    "median_tumor": 0.9,
+    "median_lung": 3.2,
+    "p": 3.5855526903105783e-06,
+    "q_bh_8_states": 4.780736920414104e-06,
+    "rank_biserial": -0.75,
+    "q_density_not_drawn": 3.9540282159578055e-10,
+    "rank_biserial_density": -0.94
+   }
+  },
+  "n_pairs": 44
+ },
+ "B": {
+  "panel_id": "treatment_effect/hu_cohort_sccoda",
+  "n_references": 15,
+  "n_states": 69,
+  "fdr": 0.1,
+  "min_abs_median_log2fc": 0.5,
+  "left_out_of_the_composition": [
+   "stressed T cells"
+  ],
+  "rows": {
+   "Macrophages SPP1": {
+    "median_log2fc": 0.781,
+    "min_log2fc": 0.716,
+    "max_log2fc": 0.79,
+    "credible_in": "14/15"
+   },
+   "CD8+ T cells Trm": {
+    "median_log2fc": -0.655,
+    "min_log2fc": -0.668,
+    "max_log2fc": -0.606,
+    "credible_in": "13/14"
+   },
+   "NAN Mature": {
+    "median_log2fc": -0.681,
+    "min_log2fc": -0.699,
+    "max_log2fc": -0.642,
+    "credible_in": "13/14"
+   },
+   "NK cells": {
+    "median_log2fc": -0.829,
+    "min_log2fc": -0.847,
+    "max_log2fc": -0.772,
+    "credible_in": "14/14"
+   }
+  },
+  "credible_not_shown": {
+   "CD 4+ T cells n": -0.456,
+   "Macrophages alveolar": -0.48
+  }
+ },
+ "C": {
+  "panel_id": "treatment_effect/vegfa_by_cell_state_pooled",
+  "n_tumors": {
+   "naive": 17,
+   "INNWOP": 27
+  },
+  "vegfa_umis": {
+   "naive": 213417,
+   "INNWOP": 194346
+  },
+  "rows": [
+   "Malignant cells",
+   "Macrophages SPP1",
+   "cDC2",
+   "TAN Angiogenic",
+   "Macrophages",
+   "Monocyte classical",
+   "Macrophages CXCL9",
+   "Macrophages dividing",
+   "Mast cells"
+  ],
+  "malignant_states": [
+   "LUAD",
+   "LUSC",
+   "LUAD MSLN",
+   "Neuroendocrine"
+  ],
+  "n_boot": 2000,
+  "pooled_pct": {
+   "naive": {
+    "Malignant cells": 48.46,
+    "Macrophages SPP1": 19.36,
+    "cDC2": 6.82,
+    "TAN Angiogenic": 11.52,
+    "Macrophages": 2.87,
+    "Monocyte classical": 1.43,
+    "Macrophages CXCL9": 0.29,
+    "Macrophages dividing": 1.67,
+    "Mast cells": 0.75
+   },
+   "INNWOP": {
+    "Malignant cells": 17.15,
+    "Macrophages SPP1": 18.29,
+    "cDC2": 15.56,
+    "TAN Angiogenic": 8.23,
+    "Macrophages": 5.49,
+    "Monocyte classical": 4.83,
+    "Macrophages CXCL9": 4.46,
+    "Macrophages dividing": 1.65,
+    "Mast cells": 2.62
+   }
+  },
+  "pooled_ci95": {
+   "naive": {
+    "Malignant cells": [
+     28.98,
+     65.06
+    ],
+    "Macrophages SPP1": [
+     9.62,
+     32.07
+    ],
+    "cDC2": [
+     4.72,
+     9.99
+    ],
+    "TAN Angiogenic": [
+     1.63,
+     22.34
+    ],
+    "Macrophages": [
+     1.63,
+     5.41
+    ],
+    "Monocyte classical": [
+     0.83,
+     2.34
+    ],
+    "Macrophages CXCL9": [
+     0.16,
+     0.46
+    ],
+    "Macrophages dividing": [
+     1.01,
+     2.83
+    ],
+    "Mast cells": [
+     0.38,
+     1.33
+    ]
+   },
+   "INNWOP": {
+    "Malignant cells": [
+     10.22,
+     23.8
+    ],
+    "Macrophages SPP1": [
+     12.22,
+     24.91
+    ],
+    "cDC2": [
+     12.62,
+     19.34
+    ],
+    "TAN Angiogenic": [
+     2.46,
+     14.22
+    ],
+    "Macrophages": [
+     3.95,
+     7.52
+    ],
+    "Monocyte classical": [
+     3.52,
+     6.57
+    ],
+    "Macrophages CXCL9": [
+     1.53,
+     9.07
+    ],
+    "Macrophages dividing": [
+     0.95,
+     2.48
+    ],
+    "Mast cells": [
+     1.79,
+     3.7
+    ]
+   }
+  },
+  "median_pct": {
+   "naive": {
+    "Malignant cells": 37.22,
+    "Macrophages SPP1": 9.01,
+    "cDC2": 6.98,
+    "TAN Angiogenic": 0.42,
+    "Macrophages": 2.55,
+    "Monocyte classical": 1.46,
+    "Macrophages CXCL9": 0.16,
+    "Macrophages dividing": 1.28,
+    "Mast cells": 0.74
+   },
+   "INNWOP": {
+    "Malignant cells": 9.6,
+    "Macrophages SPP1": 12.67,
+    "cDC2": 15.43,
+    "TAN Angiogenic": 0.63,
+    "Macrophages": 4.21,
+    "Monocyte classical": 3.95,
+    "Macrophages CXCL9": 1.97,
+    "Macrophages dividing": 0.67,
+    "Mast cells": 2.22
+   }
+  },
+  "p": {
+   "Malignant cells": 0.0002,
+   "Macrophages SPP1": 0.7909,
+   "cDC2": 0.0038,
+   "TAN Angiogenic": 0.9134,
+   "Macrophages": 0.1931,
+   "Monocyte classical": 0.0052,
+   "Macrophages CXCL9": 0.0059,
+   "Macrophages dividing": 0.3725,
+   "Mast cells": 0.0019
+  },
+  "q": {
+   "Malignant cells": 0.0018,
+   "Macrophages SPP1": 0.8898,
+   "cDC2": 0.0106,
+   "TAN Angiogenic": 0.9134,
+   "Macrophages": 0.2896,
+   "Monocyte classical": 0.0106,
+   "Macrophages CXCL9": 0.0106,
+   "Macrophages dividing": 0.4789,
+   "Mast cells": 0.0084
+  }
+ },
+ "D": {
+  "panel_id": "treatment_effect/spp1_tam_vs_angiogenic_ec",
+  "n": {
+   "naive": 17,
+   "INNWOP": 26
+  },
+  "spearman": {
+   "naive": {
+    "rho": 0.712,
+    "p": 0.0013552410420681
+   },
+   "INNWOP": {
+    "rho": 0.099,
+    "p": 0.6308496833524609
+   }
+  },
+  "rho_difference": 0.613,
+  "rho_difference_ci95": [
+   0.122,
+   1.037
+  ],
+  "fisher_z_p": 0.0195708923098969
+ },
+ "E": {
+  "panel_id": "treatment_effect/macrophage_distance_to_t_cells",
+  "n": 35,
+  "median_um": {
+   "CXCL9+": 20.5,
+   "SPP1+": 30.8
+  },
+  "cxcl9_closer": "30 of 35",
+  "wilcoxon_p_log10": 5.779438652098179e-07,
+  "median_ratio_spp1_over_cxcl9": 1.27
+ }
+}

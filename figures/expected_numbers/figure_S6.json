@@ -1,0 +1,346 @@
+{
+ "A": {
+  "panel_id": "atlas_overview/xenium_umap_cell_states",
+  "n_cells": 2370951,
+  "n_sections": 46,
+  "n_patients": 35,
+  "n_states": 38
+ },
+ "B": {
+  "panel_id": "atlas_overview/xenium_annotation_sections_cell_type",
+  "n_sections": 46,
+  "sections": [
+   "NSCLC_P2",
+   "NSCLC_P3",
+   "NSCLC_P6",
+   "NSCLC_P8",
+   "NSCLC_P9",
+   "NSCLC_P10",
+   "NSCLC_P11",
+   "NSCLC_P12",
+   "NSCLC_P13",
+   "NSCLC_P14",
+   "NSCLC_P16",
+   "NSCLC_P17",
+   "NSCLC_P21_C",
+   "NSCLC_P21_M",
+   "NSCLC_P22_C",
+   "NSCLC_P22_M",
+   "NSCLC_P23",
+   "NSCLC_P24_C",
+   "NSCLC_P24_M",
+   "NSCLC_P25_C",
+   "NSCLC_P25_M",
+   "NSCLC_P26_C",
+   "NSCLC_P26_M",
+   "NSCLC_P28",
+   "NSCLC_P29",
+   "NSCLC_P32_C",
+   "NSCLC_P32_M",
+   "NSCLC_P33",
+   "NSCLC_P34_C",
+   "NSCLC_P34_M",
+   "NSCLC_P35_C",
+   "NSCLC_P35_M",
+   "NSCLC_P36",
+   "NSCLC_P37",
+   "NSCLC_P38_C",
+   "NSCLC_P38_M",
+   "NSCLC_P39",
+   "NSCLC_P40_C",
+   "NSCLC_P40_M",
+   "NSCLC_P42",
+   "NSCLC_P43_C",
+   "NSCLC_P43_M",
+   "NSCLC_P44",
+   "NSCLC_P46",
+   "NSCLC_P47",
+   "NSCLC_P49"
+  ],
+  "cells_drawn": 1106855
+ },
+ "C": {
+  "panel_id": "treatment_effect/xenium_composition_by_arm",
+  "n_patients": {
+   "naive": 12,
+   "INNWOP": 23
+  },
+  "n_cells": {
+   "naive": 466631,
+   "INNWOP": 1565736
+  },
+  "n_cells_with_adjacent_stromal": {
+   "naive": 557967,
+   "INNWOP": 1812984
+  },
+  "pooled_pct": {
+   "naive": {
+    "B cells": 3.2,
+    "Endothelial": 5.02,
+    "Eosinophils": 0.0,
+    "Epithelial": 41.24,
+    "Mast cells": 0.81,
+    "Monocytes/Macrophages": 10.45,
+    "NK cells": 0.35,
+    "Neutrophils": 8.08,
+    "Plasma cells": 6.3,
+    "Stroma (Fibro/SMC/Pericyte)": 12.57,
+    "T cells": 8.79,
+    "cDCs": 3.07,
+    "pDCs": 0.1
+   },
+   "INNWOP": {
+    "B cells": 8.33,
+    "Endothelial": 4.8,
+    "Eosinophils": 0.0,
+    "Epithelial": 24.32,
+    "Mast cells": 0.94,
+    "Monocytes/Macrophages": 11.28,
+    "NK cells": 0.5,
+    "Neutrophils": 2.91,
+    "Plasma cells": 13.69,
+    "Stroma (Fibro/SMC/Pericyte)": 17.09,
+    "T cells": 13.53,
+    "cDCs": 2.43,
+    "pDCs": 0.17
+   }
+  },
+  "per_patient_median_pct": {
+   "naive": {
+    "B cells": 1.56,
+    "Endothelial": 5.04,
+    "Eosinophils": NaN,
+    "Epithelial": 42.62,
+    "Mast cells": 0.74,
+    "Monocytes/Macrophages": 10.25,
+    "NK cells": 0.21,
+    "Neutrophils": 2.48,
+    "Plasma cells": 5.12,
+    "Stroma (Fibro/SMC/Pericyte)": 11.81,
+    "T cells": 5.89,
+    "cDCs": 1.75,
+    "pDCs": 0.08
+   },
+   "INNWOP": {
+    "B cells": 6.21,
+    "Endothelial": 4.97,
+    "Eosinophils": NaN,
+    "Epithelial": 16.92,
+    "Mast cells": 0.94,
+    "Monocytes/Macrophages": 10.02,
+    "NK cells": 0.39,
+    "Neutrophils": 1.49,
+    "Plasma cells": 11.81,
+    "Stroma (Fibro/SMC/Pericyte)": 16.13,
+    "T cells": 14.28,
+    "cDCs": 1.99,
+    "pDCs": 0.11
+   }
+  }
+ },
+ "D": {
+  "panel_id": "treatment_effect/paired_biopsy_excess",
+  "test": "none (descriptive)",
+  "table": {
+   "Monocytes/Macrophages": {
+    "treated_median": 5.38,
+    "naive_median": 21.2,
+    "excess": -15.83,
+    "unanimous": false,
+    "outside": false,
+    "flagged": false
+   },
+   "Epithelial": {
+    "treated_median": 0.74,
+    "naive_median": 4.27,
+    "excess": -3.53,
+    "unanimous": false,
+    "outside": false,
+    "flagged": false
+   },
+   "Plasma cells": {
+    "treated_median": -4.35,
+    "naive_median": -1.97,
+    "excess": -2.38,
+    "unanimous": false,
+    "outside": false,
+    "flagged": false
+   },
+   "Stroma (Fibro/SMC/Pericyte)": {
+    "treated_median": -2.01,
+    "naive_median": -0.88,
+    "excess": -1.13,
+    "unanimous": true,
+    "outside": false,
+    "flagged": false
+   },
+   "cDCs": {
+    "treated_median": 0.41,
+    "naive_median": 1.2,
+    "excess": -0.8,
+    "unanimous": false,
+    "outside": false,
+    "flagged": false
+   },
+   "Neutrophils": {
+    "treated_median": 4.56,
+    "naive_median": 4.82,
+    "excess": -0.26,
+    "unanimous": true,
+    "outside": false,
+    "flagged": false
+   },
+   "pDCs": {
+    "treated_median": 0.08,
+    "naive_median": 0.07,
+    "excess": 0.0,
+    "unanimous": false,
+    "outside": false,
+    "flagged": false
+   },
+   "Eosinophils": {
+    "treated_median": 0.15,
+    "naive_median": -0.04,
+    "excess": 0.19,
+    "unanimous": true,
+    "outside": false,
+    "flagged": false
+   },
+   "Endothelial": {
+    "treated_median": 0.13,
+    "naive_median": -0.84,
+    "excess": 0.98,
+    "unanimous": false,
+    "outside": true,
+    "flagged": false
+   },
+   "Mast cells": {
+    "treated_median": -0.06,
+    "naive_median": -2.02,
+    "excess": 1.96,
+    "unanimous": false,
+    "outside": true,
+    "flagged": false
+   },
+   "NK cells": {
+    "treated_median": 3.43,
+    "naive_median": -0.72,
+    "excess": 4.15,
+    "unanimous": false,
+    "outside": true,
+    "flagged": false
+   },
+   "B cells": {
+    "treated_median": 5.22,
+    "naive_median": 0.96,
+    "excess": 4.25,
+    "unanimous": true,
+    "outside": true,
+    "flagged": true
+   },
+   "T cells": {
+    "treated_median": -5.91,
+    "naive_median": -20.27,
+    "excess": 14.36,
+    "unanimous": false,
+    "outside": false,
+    "flagged": false
+   }
+  },
+  "flagged": [
+   "B cells"
+  ]
+ },
+ "E": {
+  "panel_id": "treatment_effect/milo_treatment_by_cell_state",
+  "n_states_with_10_neighborhoods": 51,
+  "lower_in_treated": [
+   "LUAD",
+   "Macrophages dividing",
+   "TAN Angiogenic",
+   "LUSC",
+   "Macrophages SPP1",
+   "LUAD MSLN",
+   "Macrophages",
+   "Macrophage alveolar dividing",
+   "Mast cells APC",
+   "cDC2"
+  ],
+  "higher_in_treated": [
+   "ILC",
+   "Smooth Muscle cells",
+   "Alveolar cell type 2",
+   "Endothelial cells arterial",
+   "CD8+ T cells Tem",
+   "Naïve B cells",
+   "NAN Classical",
+   "B cells",
+   "CD 4+ T cells em",
+   "Endothelial cells capillary"
+  ],
+  "median_logfc": {
+   "LUAD": -1.521,
+   "Macrophages dividing": -1.505,
+   "TAN Angiogenic": -1.447,
+   "LUSC": -1.423,
+   "Macrophages SPP1": -1.032,
+   "LUAD MSLN": -0.975,
+   "Macrophages": -0.944,
+   "Macrophage alveolar dividing": -0.8,
+   "Mast cells APC": -0.649,
+   "cDC2": -0.64,
+   "ILC": 1.115,
+   "Smooth Muscle cells": 1.198,
+   "Alveolar cell type 2": 1.373,
+   "Endothelial cells arterial": 1.451,
+   "CD8+ T cells Tem": 1.453,
+   "Naïve B cells": 1.513,
+   "NAN Classical": 1.715,
+   "B cells": 1.784,
+   "CD 4+ T cells em": 2.005,
+   "Endothelial cells capillary": 2.123
+  },
+  "n_neighborhoods": {
+   "LUAD": 758,
+   "Macrophages dividing": 48,
+   "TAN Angiogenic": 486,
+   "LUSC": 279,
+   "Macrophages SPP1": 546,
+   "LUAD MSLN": 48,
+   "Macrophages": 532,
+   "Macrophage alveolar dividing": 14,
+   "Mast cells APC": 10,
+   "cDC2": 323,
+   "ILC": 13,
+   "Smooth Muscle cells": 10,
+   "Alveolar cell type 2": 111,
+   "Endothelial cells arterial": 10,
+   "CD8+ T cells Tem": 1132,
+   "Naïve B cells": 87,
+   "NAN Classical": 75,
+   "B cells": 822,
+   "CD 4+ T cells em": 52,
+   "Endothelial cells capillary": 32
+  },
+  "not_analyzed_states_left_out": {
+   "stressed T cells": {
+    "n_nhoods": 146,
+    "median_logfc": 1.574
+   },
+   "Stressed B cells": {
+    "n_nhoods": 168,
+    "median_logfc": 2.199
+   }
+  },
+  "not_analyzed_neighborhoods_in_graph": {
+   "n": 321,
+   "spatialfdr_below_0_1": 197
+  },
+  "tan_angiogenic": {
+   "median_logfc": -1.447,
+   "n": 486,
+   "n_sig": 90,
+   "n_sig_lower": 89
+  }
+ }
+}

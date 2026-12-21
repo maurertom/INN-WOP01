@@ -1,0 +1,61 @@
+figure: 2
+title: Multimodal profiling reveals local and systemic effects of neoadjuvant Pembro/Lenva
+page: {width_mm: 174.0, height_mm: 245.0}
+
+panels:
+  A:
+    box: [0.0, 0.0, 174.0, 36.5]
+    title: Study overview
+    stem: study_overview
+  B:
+    box: [0.0, 37.8, 52.0, 58.0]
+    title: scRNA-seq · 769,055 cells
+    stem: atlas_umap_cell_states
+  C:
+    box: [55.0, 37.8, 54.0, 58.0]
+    title: Treatment-associated cell states
+    stem: sccoda_treatment_cell_states
+  D:
+    box: [112.0, 37.8, 62.0, 58.0]
+    title: Lymphocytes and TLS on H&E
+    stem: he_lymphocytes_tls
+  E:
+    box: [0.0, 97.1, 37.0, 49.0]
+    title: Epithelial cells
+    stem: epithelial_umap_composition
+  F:
+    box: [40.0, 97.1, 35.0, 49.0]
+    title: Malignant cells
+    stem: malignant_hypoxia_vegfa
+  G:
+    box: [78.0, 97.1, 48.0, 49.0]
+    title: Monocytes and macrophages
+    stem: macrophage_umap_composition
+  H:
+    box: [129.0, 97.1, 45.0, 49.0]
+    title: CXCL9 and SPP1 in tumor macrophages
+    stem: cxcl9_spp1_macrophages
+  I:
+    box: [0.0, 147.4, 35.0, 48.0]
+    title: Endothelial cells
+    stem: endothelial_umap_composition
+  J:
+    box: [38.0, 147.4, 37.0, 48.0]
+    title: Endothelial states per patient
+    stem: endothelial_states_per_patient
+  K:
+    box: [78.0, 147.4, 96.0, 48.0]
+    title: CD31 and αSMA immunofluorescence
+    stem: cd31_asma_immunofluorescence
+  L:
+    box: [0.0, 196.7, 75.0, 42.5]
+    title: Plasma protein changes
+    stem: plasma_protein_volcano
+  M:
+    box: [78.0, 196.7, 41.0, 42.5]
+    title: PD-1 and VEGFR2
+    stem: plasma_pd1_vegfr2_time_course
+  N:
+    box: [122.0, 196.7, 52.0, 42.5]
+    title: Plasma protein modules
+    stem: plasma_protein_modules_paired

@@ -1,0 +1,6 @@
+resolution,cluster,label,markers
+0.8,2,T_CD8_Trm,ITGAE ZNF683
+0.8,5,T_CD_8_Tex,ENTPD1 HAVCR2 LAYN
+0.8,6,T_prolif,MKI67 TOP2A
+0.8,other,T_CD_8_Tem,GZMK EOMES
+0.5,3,T_CD8_Trm,ITGAE ZNF683

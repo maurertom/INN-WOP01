@@ -1,0 +1,200 @@
+{
+ "A": {
+  "panel_id": "response/milo_response_neighborhoods",
+  "n_nhoods": 10800,
+  "n_significant": 1212,
+  "n_patients": {
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "alpha_spatial_fdr": 0.1,
+  "states_ranked": 37,
+  "min_nhoods_to_rank": 20,
+  "median_logfc": {
+   "TAN MHC-II": -2.951,
+   "TAN Angiogenic": -2.216,
+   "Malignant cells": -2.098,
+   "pDC": -1.61,
+   "CXCL9$^{+}$ TAM": -1.605,
+   "NAN Interferon": -1.375,
+   "SPP1$^{+}$ TAM": -1.226,
+   "Eosinophils": -1.078,
+   "cDC2": -1.059,
+   "CD8 proliferating": -0.835,
+   "CD4 Tfh": 0.507,
+   "CD8 Tem": 0.562,
+   "Capillary EC": 0.585,
+   "Fibroblasts": 0.604,
+   "B cells": 0.696,
+   "Plasma cells": 0.744,
+   "CD8 Tex": 0.909,
+   "Memory B cells": 1.039,
+   "Naive B cells": 1.168,
+   "AT2": 1.359
+  },
+  "n_nhoods_shown": {
+   "TAN MHC-II": 132,
+   "TAN Angiogenic": 178,
+   "Malignant cells": 421,
+   "pDC": 42,
+   "CXCL9$^{+}$ TAM": 59,
+   "NAN Interferon": 35,
+   "SPP1$^{+}$ TAM": 208,
+   "Eosinophils": 20,
+   "cDC2": 194,
+   "CD8 proliferating": 52,
+   "CD4 Tfh": 172,
+   "CD8 Tem": 950,
+   "Capillary EC": 27,
+   "Fibroblasts": 32,
+   "B cells": 557,
+   "Plasma cells": 262,
+   "CD8 Tex": 723,
+   "Memory B cells": 202,
+   "Naive B cells": 64,
+   "AT2": 82
+  }
+ },
+ "B": {
+  "panel_id": "neutrophil_states/tan_share_vs_malignant_content",
+  "n": {
+   "Treatment-naive": 16,
+   "non-MPR": 18,
+   "MPR": 9
+  },
+  "min_neutrophils_per_sample": 20,
+  "malignant_states": [
+   "LUAD",
+   "LUSC",
+   "LUAD MSLN",
+   "Neuroendocrine"
+  ],
+  "median_malignant_pct": {
+   "Treatment-naive": 12.244,
+   "non-MPR": 2.708,
+   "MPR": 0.076
+  },
+  "kruskal_wallis_p": 2.55e-05,
+  "p_mann_whitney": {
+   "Treatment-naive vs non-MPR": 0.0112,
+   "non-MPR vs MPR": 0.00156,
+   "Treatment-naive vs MPR": 5.17e-05
+  },
+  "q_bh_three_pairs": {
+   "Treatment-naive vs non-MPR": 0.0112,
+   "non-MPR vs MPR": 0.00234,
+   "Treatment-naive vs MPR": 0.000155
+  },
+  "median_tan_pct_of_neutrophils": {
+   "Treatment-naive": 37.63,
+   "non-MPR": 34.22,
+   "MPR": 3.49
+  },
+  "spearman_within_group": {
+   "Treatment-naive": {
+    "rho": -0.029,
+    "p": 0.914
+   },
+   "non-MPR": {
+    "rho": 0.065,
+    "p": 0.798
+   },
+   "MPR": {
+    "rho": 0.317,
+    "p": 0.406
+   }
+  },
+  "mpr_range_of_malignant_pct": [
+   0.011,
+   0.861
+  ],
+  "non_mpr_inside_mpr_range": {
+   "NSCLC_P30": {
+    "malignant_pct": 0.02,
+    "tan_pct": 4.0
+   },
+   "NSCLC_P31": {
+    "malignant_pct": 0.24,
+    "tan_pct": 29.8
+   },
+   "NSCLC_P39": {
+    "malignant_pct": 0.0,
+    "tan_pct": 3.2
+   }
+  },
+  "without_one_patient": {
+   "left_out": "NSCLC_P32",
+   "n": {
+    "Treatment-naive": 16,
+    "non-MPR": 18,
+    "MPR": 8
+   },
+   "median_tan_pct": [
+    37.6,
+    34.2,
+    2.9
+   ],
+   "kruskal_wallis_p": 0.006,
+   "q_with_mpr": 0.005,
+   "q_naive_vs_nonmpr": 0.6663
+  },
+  "whole_cohort": {
+   "median_tan_pct": [
+    37.6,
+    34.2,
+    3.5
+   ],
+   "kruskal_wallis_p": 0.0427,
+   "q_with_mpr": 0.0492
+  }
+ },
+ "C": {
+  "panel_id": "neutrophil_states/paired_biopsy_resection_cd274_neutrophils",
+  "n_pairs": {
+   "Treatment-naive": 4,
+   "non-MPR": 3,
+   "MPR": 1
+  },
+  "pct_per_sample": {
+   "NSCLC_P5 Biopsy": 3.37,
+   "NSCLC_P5 Resection": 8.33,
+   "NSCLC_P6 Biopsy": 1.19,
+   "NSCLC_P6 Resection": 5.69,
+   "NSCLC_P9 Biopsy": 4.33,
+   "NSCLC_P9 Resection": 3.33,
+   "NSCLC_P10 Biopsy": 1.45,
+   "NSCLC_P10 Resection": 0.72,
+   "NSCLC_P22 Biopsy": 0.71,
+   "NSCLC_P22 Resection": 2.44,
+   "NSCLC_P23 Biopsy": 8.43,
+   "NSCLC_P23 Resection": 6.67,
+   "NSCLC_P31 Biopsy": 3.23,
+   "NSCLC_P31 Resection": 13.55,
+   "NSCLC_P24 Biopsy": 9.95,
+   "NSCLC_P24 Resection": 7.39
+  },
+  "change_per_patient": {
+   "NSCLC_P5": 4.96,
+   "NSCLC_P6": 4.5,
+   "NSCLC_P9": -1.0,
+   "NSCLC_P10": -0.72,
+   "NSCLC_P22": 1.74,
+   "NSCLC_P23": -1.77,
+   "NSCLC_P31": 10.33,
+   "NSCLC_P24": -2.57
+  },
+  "mean_change_percentage_points": {
+   "Treatment-naive": 1.94,
+   "non-MPR": 3.43,
+   "MPR": -2.57
+  },
+  "smallest_samples_neutrophils": [
+   48,
+   69,
+   83,
+   89,
+   93
+  ],
+  "test": "none (descriptive)"
+ }
+}

@@ -1,0 +1,720 @@
+{
+ "A": {
+  "panel_id": "neutrophil_pdl1_ifng/tan_checkpoint_ligands_ido1_spp1_lgals9",
+  "genes": [
+   "IDO1",
+   "SPP1",
+   "LGALS9"
+  ],
+  "n": {
+   "not treated": 16,
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "colour_clip_99_9th_percentile": {
+   "IDO1": 2.9,
+   "SPP1": 4.2,
+   "LGALS9": 2.1
+  },
+  "medians": {
+   "IDO1": [
+    0.067,
+    0.243,
+    0.0
+   ],
+   "SPP1": [
+    0.294,
+    0.33,
+    0.0
+   ],
+   "LGALS9": [
+    0.112,
+    0.143,
+    0.0
+   ]
+  },
+  "p": {
+   "IDO1": {
+    "naive_vs_nonMPR": 0.0471,
+    "nonMPR_vs_MPR": 0.0367,
+    "naive_vs_MPR": 0.4687
+   },
+   "SPP1": {
+    "naive_vs_nonMPR": 0.6163,
+    "nonMPR_vs_MPR": 0.021,
+    "naive_vs_MPR": 0.044
+   },
+   "LGALS9": {
+    "naive_vs_nonMPR": 0.5011,
+    "nonMPR_vs_MPR": 0.0036,
+    "naive_vs_MPR": 0.0097
+   }
+  },
+  "q_bh": {
+   "IDO1": {
+    "naive_vs_nonMPR": 0.0706,
+    "nonMPR_vs_MPR": 0.0706,
+    "naive_vs_MPR": 0.5637
+   },
+   "SPP1": {
+    "naive_vs_nonMPR": 0.6163,
+    "nonMPR_vs_MPR": 0.0629,
+    "naive_vs_MPR": 0.0706
+   },
+   "LGALS9": {
+    "naive_vs_nonMPR": 0.5637,
+    "nonMPR_vs_MPR": 0.032,
+    "naive_vs_MPR": 0.0437
+   }
+  },
+  "q_nonMPR_vs_MPR_BH_5_candidates": {
+   "IDO1": 0.046,
+   "SPP1": 0.046,
+   "LGALS9": 0.018
+  }
+ },
+ "B": {
+  "panel_id": "neutrophil_pdl1_ifng/interferon_polarization_of_states",
+  "states": [
+   "TAN Interferon",
+   "NAN Interferon",
+   "NAN Classical",
+   "NAN Mature",
+   "TAN Angiogenic",
+   "TAN 1"
+  ],
+  "type_I_minus_type_II": {
+   "TAN Interferon": 1.422,
+   "NAN Interferon": 0.239,
+   "NAN Classical": 0.002,
+   "NAN Mature": -0.216,
+   "TAN Angiogenic": -0.654,
+   "TAN 1": -0.726
+  },
+  "test": "none (descriptive)"
+ },
+ "C": {
+  "panel_id": "neutrophil_pdl1_ifng/neutrophil_ifng_signaling_module",
+  "genes": [
+   "STAT1",
+   "IRF1",
+   "GBP1",
+   "GBP5",
+   "NLRC5"
+  ],
+  "n": {
+   "not treated": 17,
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "medians": {
+   "not treated": 0.754,
+   "nonMPR": 1.095,
+   "MPR": 0.861
+  },
+  "p_naive_vs_nonMPR": 0.0035,
+  "p_nonMPR_vs_MPR": 0.0605,
+  "p_naive_vs_MPR": 0.5178,
+  "q_bh": {
+   "naive_vs_nonMPR": 0.0105,
+   "nonMPR_vs_MPR": 0.0907,
+   "naive_vs_MPR": 0.5178
+  },
+  "labels_bold": [
+   "naive_vs_nonMPR"
+  ]
+ },
+ "D": {
+  "panel_id": "neutrophil_pdl1_ifng/interferon_class_of_neutrophil_states",
+  "patients_per_state": {
+   "NAN Classical": 30,
+   "NAN Mature": 40,
+   "NAN Interferon": 35,
+   "TAN Angiogenic": 27,
+   "TAN 1": 30,
+   "TAN Interferon": 10
+  },
+  "type_I_genes": [
+   "ISG15",
+   "IFI6",
+   "IFI44",
+   "IFI44L",
+   "IFI27",
+   "OAS1",
+   "OAS2",
+   "OAS3",
+   "OASL",
+   "USP18",
+   "XAF1",
+   "SAMD9L",
+   "EPSTI1",
+   "LY6E",
+   "BST2",
+   "HERC5",
+   "HERC6",
+   "CMPK2",
+   "RIGI",
+   "IFIH1",
+   "SIGLEC1"
+  ],
+  "type_II_genes": [
+   "CXCL9",
+   "CXCL10",
+   "GBP1",
+   "GBP4",
+   "GBP5",
+   "SERPING1",
+   "APOL1",
+   "APOL2",
+   "APOL3",
+   "BATF2",
+   "SOCS1",
+   "IL15RA"
+  ],
+  "not_detected": [
+   "CXCL11"
+  ],
+  "type_I_minus_type_II": {
+   "NAN Classical": 0.002,
+   "NAN Mature": -0.216,
+   "NAN Interferon": 0.239,
+   "TAN Angiogenic": -0.654,
+   "TAN 1": -0.726,
+   "TAN Interferon": 1.422
+  },
+  "tf_paired": {
+   "IRF9": {
+    "n": 10,
+    "delta_median": 0.788,
+    "q": 0.0039
+   },
+   "STAT2": {
+    "n": 10,
+    "delta_median": 0.36,
+    "q": 0.0039
+   },
+   "STAT1": {
+    "n": 10,
+    "delta_median": 0.265,
+    "q": 0.0445
+   },
+   "IRF1": {
+    "n": 10,
+    "delta_median": -0.717,
+    "q": 0.0059
+   },
+   "IRF2": {
+    "n": 10,
+    "delta_median": 0.274,
+    "q": 1.0
+   },
+   "NFKB1": {
+    "n": 10,
+    "delta_median": -0.709,
+    "q": 0.0039
+   }
+  },
+  "matched_draws_significant": {
+   "type_I_clean": 5,
+   "isgf3_obligate": 5,
+   "IRF9": 4,
+   "IRF1": 0,
+   "type_II_clean": 0
+  }
+ },
+ "E": {
+  "panel_id": "neutrophil_pdl1_ifng/cd274_by_immune_compartment",
+  "compartments": {
+   "Neutrophils": {
+    "n": {
+     "not treated": 16,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 0.0732,
+     "nonMPR": 0.1614,
+     "MPR": 0.0285
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.361,
+     "p": 0.0756,
+     "q_12_compartments": 0.328
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": -0.568,
+     "p": 0.0193,
+     "q_12_compartments": 0.231
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": -0.257,
+     "p": 0.3081,
+     "q_12_compartments": 0.706
+    }
+   },
+   "B cells": {
+    "n": {
+     "not treated": 16,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 0.0132,
+     "nonMPR": 0.0214,
+     "MPR": 0.0158
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.368,
+     "p": 0.0701,
+     "q_12_compartments": 0.328
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": -0.457,
+     "p": 0.0605,
+     "q_12_compartments": 0.284
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": 0.028,
+     "p": 0.9323,
+     "q_12_compartments": 1.0
+    }
+   },
+   "Monocytes/Macrophages": {
+    "n": {
+     "not treated": 17,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 0.0876,
+     "nonMPR": 0.0855,
+     "MPR": 0.0609
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.163,
+     "p": 0.4187,
+     "q_12_compartments": 0.778
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": -0.407,
+     "p": 0.0946,
+     "q_12_compartments": 0.284
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": -0.229,
+     "p": 0.3595,
+     "q_12_compartments": 0.706
+    }
+   },
+   "T cells": {
+    "n": {
+     "not treated": 17,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 0.0318,
+     "nonMPR": 0.0326,
+     "MPR": 0.0275
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.039,
+     "p": 0.856,
+     "q_12_compartments": 0.927
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": -0.407,
+     "p": 0.0946,
+     "q_12_compartments": 0.284
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": -0.294,
+     "p": 0.2357,
+     "q_12_compartments": 0.706
+    }
+   },
+   "pDCs": {
+    "n": {
+     "not treated": 8,
+     "nonMPR": 15,
+     "MPR": 4
+    },
+    "median": {
+     "not treated": 0.0,
+     "nonMPR": 0.0094,
+     "MPR": 0.006
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.325,
+     "p": 0.2103,
+     "q_12_compartments": 0.456
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": -0.367,
+     "p": 0.2894,
+     "q_12_compartments": 0.562
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": 0.062,
+     "p": 0.9246,
+     "q_12_compartments": 1.0
+    }
+   },
+   "Plasma cells": {
+    "n": {
+     "not treated": 13,
+     "nonMPR": 17,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 0.0145,
+     "nonMPR": 0.0173,
+     "MPR": 0.0112
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.33,
+     "p": 0.131,
+     "q_12_compartments": 0.426
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": -0.353,
+     "p": 0.1531,
+     "q_12_compartments": 0.368
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": -0.043,
+     "p": 0.8932,
+     "q_12_compartments": 1.0
+    }
+   },
+   "cDCs": {
+    "n": {
+     "not treated": 16,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 0.0719,
+     "nonMPR": 0.0877,
+     "MPR": 0.0955
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.361,
+     "p": 0.0756,
+     "q_12_compartments": 0.328
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": -0.136,
+     "p": 0.5892,
+     "q_12_compartments": 0.7
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": 0.208,
+     "p": 0.4117,
+     "q_12_compartments": 0.706
+    }
+   },
+   "NK cells": {
+    "n": {
+     "not treated": 16,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 0.0187,
+     "nonMPR": 0.0237,
+     "MPR": 0.0233
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.271,
+     "p": 0.1841,
+     "q_12_compartments": 0.456
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": -0.111,
+     "p": 0.662,
+     "q_12_compartments": 0.7
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": 0.208,
+     "p": 0.4117,
+     "q_12_compartments": 0.706
+    }
+   },
+   "Epithelial": {
+    "n": {
+     "not treated": 17,
+     "nonMPR": 18,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 0.0179,
+     "nonMPR": 0.0204,
+     "MPR": 0.0191
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.007,
+     "p": 0.9868,
+     "q_12_compartments": 0.987
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": -0.099,
+     "p": 0.6997,
+     "q_12_compartments": 0.7
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": -0.007,
+     "p": 1.0,
+     "q_12_compartments": 1.0
+    }
+   },
+   "Stroma (Fibro/SMC/Pericyte)": {
+    "n": {
+     "not treated": 9,
+     "nonMPR": 10,
+     "MPR": 7
+    },
+    "median": {
+     "not treated": 0.0185,
+     "nonMPR": 0.0074,
+     "MPR": 0.0111
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": -0.111,
+     "p": 0.7132,
+     "q_12_compartments": 0.919
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": 0.143,
+     "p": 0.6691,
+     "q_12_compartments": 0.7
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": -0.302,
+     "p": 0.3393,
+     "q_12_compartments": 0.706
+    }
+   },
+   "Mast cells": {
+    "n": {
+     "not treated": 11,
+     "nonMPR": 17,
+     "MPR": 9
+    },
+    "median": {
+     "not treated": 0.1086,
+     "nonMPR": 0.1033,
+     "MPR": 0.1096
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": -0.07,
+     "p": 0.7778,
+     "q_12_compartments": 0.919
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": 0.242,
+     "p": 0.332,
+     "q_12_compartments": 0.562
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": 0.091,
+     "p": 0.7612,
+     "q_12_compartments": 1.0
+    }
+   },
+   "Endothelial": {
+    "n": {
+     "not treated": 4,
+     "nonMPR": 12,
+     "MPR": 8
+    },
+    "median": {
+     "not treated": 0.0281,
+     "nonMPR": 0.0374,
+     "MPR": 0.0618
+    },
+    "not treated vs nonMPR": {
+     "cliffs_delta": 0.167,
+     "p": 0.6703,
+     "q_12_compartments": 0.919
+    },
+    "nonMPR vs MPR": {
+     "cliffs_delta": 0.25,
+     "p": 0.3748,
+     "q_12_compartments": 0.562
+    },
+    "not treated vs MPR": {
+     "cliffs_delta": 0.5,
+     "p": 0.2141,
+     "q_12_compartments": 0.706
+    }
+   }
+  },
+  "housekeeping_neutrophils": {
+   "band": [
+    -0.2,
+    0.43
+   ],
+   "side": "against drift"
+  },
+  "y_axis": {
+   "shared": true,
+   "ylim": [
+    -0.015,
+    0.8
+   ],
+   "ticks": [
+    0,
+    0.2,
+    0.4,
+    0.6
+   ],
+   "largest_value_drawn": 0.636,
+   "set_by": "Neutrophils"
+  }
+ },
+ "F": {
+  "panel_id": "neutrophil_pdl1_ifng/neutrophil_abundance_per_tumor",
+  "unit": "patient (tumor sample)",
+  "n_tumors": 44,
+  "groups": {
+   "not treated": 17,
+   "nonMPR": 18,
+   "MPR": 9
+  },
+  "readouts": {
+   "pct_neutrophils_of_all": {
+    "n": [
+     17,
+     18,
+     9
+    ],
+    "median": [
+     3.289,
+     8.256,
+     7.787
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.1813,
+     "nonMPR vs MPR": 0.2688,
+     "not treated vs MPR": 0.706
+    },
+    "cliffs_delta": {
+     "not treated vs nonMPR": 0.268,
+     "nonMPR vs MPR": -0.272,
+     "not treated vs MPR": 0.098
+    }
+   },
+   "pct_tan1_of_neutrophils": {
+    "n": [
+     16,
+     18,
+     9
+    ],
+    "median": [
+     7.514,
+     18.497,
+     3.488
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.1425,
+     "nonMPR vs MPR": 0.0168,
+     "not treated vs MPR": 0.0388
+    },
+    "cliffs_delta": {
+     "not treated vs nonMPR": 0.299,
+     "nonMPR vs MPR": -0.58,
+     "not treated vs MPR": -0.514
+    }
+   },
+   "pct_tan1_of_all": {
+    "n": [
+     17,
+     18,
+     9
+    ],
+    "median": [
+     0.221,
+     0.994,
+     0.056
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.0391,
+     "nonMPR vs MPR": 0.0037,
+     "not treated vs MPR": 0.0846
+    },
+    "cliffs_delta": {
+     "not treated vs nonMPR": 0.412,
+     "nonMPR vs MPR": -0.704,
+     "not treated vs MPR": -0.425
+    }
+   },
+   "log10_drawn": {
+    "n": [
+     17,
+     18,
+     9
+    ],
+    "median": [
+     2.342,
+     2.797,
+     2.831
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.02,
+     "nonMPR vs MPR": 0.4874,
+     "not treated vs MPR": 0.2811
+    },
+    "cliffs_delta": {
+     "not treated vs nonMPR": 0.464,
+     "nonMPR vs MPR": -0.173,
+     "not treated vs MPR": 0.268
+    }
+   },
+   "tan1_pct_cd274_min5": {
+    "n": [
+     16,
+     18,
+     6
+    ],
+    "median": [
+     19.441,
+     39.187,
+     35.542
+    ],
+    "p": {
+     "not treated vs nonMPR": 0.0091,
+     "nonMPR vs MPR": 0.4432,
+     "not treated vs MPR": 0.4792
+    },
+    "cliffs_delta": {
+     "not treated vs nonMPR": 0.528,
+     "nonMPR vs MPR": -0.222,
+     "not treated vs MPR": 0.208
+    }
+   }
+  },
+  "median_tan1_cells_per_tumor": {
+   "not treated": 12.0,
+   "nonMPR": 81.0,
+   "MPR": 5.0
+  },
+  "q_BH_15_tests_of_the_panel": {
+   "pct_neutrophils_of_all: not treated vs nonMPR": 0.302,
+   "pct_neutrophils_of_all: nonMPR vs MPR": 0.383,
+   "pct_neutrophils_of_all: not treated vs MPR": 0.706,
+   "pct_tan1_of_neutrophils: not treated vs nonMPR": 0.267,
+   "pct_tan1_of_neutrophils: nonMPR vs MPR": 0.075,
+   "pct_tan1_of_neutrophils: not treated vs MPR": 0.098,
+   "pct_tan1_of_all: not treated vs nonMPR": 0.098,
+   "pct_tan1_of_all: nonMPR vs MPR": 0.055,
+   "pct_tan1_of_all: not treated vs MPR": 0.181,
+   "log10_drawn: not treated vs nonMPR": 0.075,
+   "log10_drawn: nonMPR vs MPR": 0.522,
+   "log10_drawn: not treated vs MPR": 0.383,
+   "tan1_pct_cd274_min5: not treated vs nonMPR": 0.068,
+   "tan1_pct_cd274_min5: nonMPR vs MPR": 0.522,
+   "tan1_pct_cd274_min5: not treated vs MPR": 0.522
+  }
+ }
+}

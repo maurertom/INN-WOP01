@@ -1,0 +1,4 @@
+label,cell_type,cells,reason
+stressed T cells,T cells,9002,"a stress-signature cluster of the T-cell annotation, not an activation state"
+Stressed B cells,B cells,5861,"a stress-signature cluster of the B-cell annotation, not an activation state"
+NAN high MT,Neutrophils,2412,"a doublet cluster with high mitochondrial and ribosomal counts"

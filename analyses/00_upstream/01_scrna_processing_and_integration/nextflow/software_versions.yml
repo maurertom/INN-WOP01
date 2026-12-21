@@ -1,0 +1,103 @@
+ADATA_EXTEND:
+  anndata: 0.12.7
+  numpy: 2.4.0
+  pandas: 2.3.3
+  python: 3.13.11
+ADATA_MERGE:
+  anndata: 0.12.7
+  python: 3.13.11
+  scanpy: 1.11.5
+  scipy: 1.16.3
+ADATA_PREPCELLXGENE:
+  anndata: 0.12.7
+  numpy: 2.3.5
+  python: 3.13.11
+  scipy: 1.16.3
+ADATA_UNIFY:
+  anndata: 0.12.7
+  numpy: 2.4.0
+  python: 3.13.11
+  scipy: 1.16.3
+CELDA_DECONTX:
+  r: 4.4.3
+  anndataR: 0.99.0
+  celda: 1.22.0
+CELLTYPES_CELLTYPIST:
+  python: 3.12.8
+  pandas: 2.2.3
+  scanpy: 1.10.4
+  celltypist: 1.6.3
+COLLECT_SIZES:
+  python: 3.13.0
+  pandas: 2.2.3
+DOUBLET_REMOVAL:
+  python: 3.13.1
+  anndata: 0.11.1
+  pandas: 2.2.3
+  matplotlib: 3.10.0
+  upsetplot: 0.9.0
+ENTROPY:
+  python: 3.13.11
+  scanpy: 1.11.5
+  scipy: 1.16.3
+FINALIZE_QC_ANNDATAS:
+  anndata: 0.12.7
+  numpy: 2.4.0
+  pandas: 2.3.3
+  python: 3.13.11
+GET_DEDOUBLETED_SIZE:
+  python: 3.13.0
+  anndata: 0.10.9
+GET_FILTERED_SIZE:
+  python: 3.13.0
+  anndata: 0.10.9
+GET_THRESHOLDED_SIZE:
+  python: 3.13.0
+  anndata: 0.10.9
+GET_UNFILTERED_SIZE:
+  python: 3.13.0
+  anndata: 0.10.9
+LEIDEN:
+  python: 3.14.2
+  scanpy: 1.11.5
+NEIGHBORS:
+  python: 3.14.2
+  scanpy: 1.11.5
+QC_FILTERED:
+  matplotlib: 3.10.3
+  python: 3.13.3
+  scanpy: 1.11.2
+QC_RAW:
+  matplotlib: 3.10.3
+  python: 3.13.3
+  scanpy: 1.11.2
+SCANPY_FILTER:
+  python: 3.13.11
+  scanpy: 1.11.5
+SCANPY_HVGS:
+  python: 3.13.11
+  scanpy: 1.11.5
+SCANPY_PAGA:
+  python: 3.14.2
+  scanpy: 1.11.5
+SCANPY_RANKGENESGROUPS:
+  pandas: 2.3.3
+  python: 3.13.11
+  scanpy: 1.11.5
+SCANPY_SCRUBLET:
+  python: 3.12.11
+  scanpy: 1.11.2
+SCVITOOLS_SCVI:
+  scvi: 1.4.1
+UMAP:
+  pandas: 2.3.3
+  python: 3.13.11
+  scanpy: 1.11.5
+UPSET_GENES:
+  python: 3.12.8
+  scanpy: 1.10.4
+  matplotlib: 3.10.0
+  upsetplot: 0.9.0
+Workflow:
+    nf-core/scdownstream: v0.0.1dev-g566308f
+    Nextflow: 25.04.0

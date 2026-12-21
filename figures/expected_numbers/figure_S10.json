@@ -1,0 +1,575 @@
+{
+ "A": {
+  "panel_id": "treatment_effect/myeloid_states_three_regimens",
+  "n": {
+   "naive": 17,
+   "INNWOP": 27,
+   "anti-PD-1 + chemotherapy": 12
+  },
+  "median_pct": {
+   "Classical monocytes": [
+    6.2,
+    7.4,
+    6.0
+   ],
+   "Non-classical monocytes": [
+    1.8,
+    4.5,
+    1.2
+   ],
+   "Macrophages": [
+    33.3,
+    27.1,
+    23.1
+   ],
+   "CXCL9 TAM": [
+    0.4,
+    1.7,
+    2.6
+   ],
+   "SPP1 TAM": [
+    32.3,
+    20.0,
+    36.0
+   ],
+   "Cycling macrophages": [
+    4.5,
+    1.8,
+    1.4
+   ],
+   "Alveolar macrophages": [
+    17.2,
+    13.7,
+    7.1
+   ],
+   "Cycling alveolar macrophages": [
+    0.9,
+    0.9,
+    0.7
+   ]
+  },
+  "pairwise": {
+   "Classical monocytes: naive vs Pembro + Lenva": {
+    "p": 0.0220316663343214,
+    "q_bh_24": 0.1057519984047429
+   },
+   "Classical monocytes: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.2293841702487432,
+    "q_bh_24": 0.423478468151526
+   },
+   "Classical monocytes: naive vs anti-PD-1 + chemo": {
+    "p": 0.7066297099055592,
+    "q_bh_24": 0.847955651886671
+   },
+   "Non-classical monocytes: naive vs Pembro + Lenva": {
+    "p": 0.0220316663343214,
+    "q_bh_24": 0.1057519984047429
+   },
+   "Non-classical monocytes: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.0092767787204215,
+    "q_bh_24": 0.1057519984047429
+   },
+   "Non-classical monocytes: naive vs anti-PD-1 + chemo": {
+    "p": 0.4126758693072543,
+    "q_bh_24": 0.5826012272573001
+   },
+   "Macrophages: naive vs Pembro + Lenva": {
+    "p": 0.6819838224307582,
+    "q_bh_24": 0.847955651886671
+   },
+   "Macrophages: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.2800395053827357,
+    "q_bh_24": 0.4800677235132611
+   },
+   "Macrophages: naive vs anti-PD-1 + chemo": {
+    "p": 0.387876626417958,
+    "q_bh_24": 0.5826012272573001
+   },
+   "CXCL9 TAM: naive vs Pembro + Lenva": {
+    "p": 0.0424897440510235,
+    "q_bh_24": 0.1456791224606522
+   },
+   "CXCL9 TAM: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.5323468914733351,
+    "q_bh_24": 0.7097958552977802
+   },
+   "CXCL9 TAM: naive vs anti-PD-1 + chemo": {
+    "p": 0.0371817510723063,
+    "q_bh_24": 0.1456791224606522
+   },
+   "SPP1 TAM: naive vs Pembro + Lenva": {
+    "p": 0.1930590608764355,
+    "q_bh_24": 0.423478468151526
+   },
+   "SPP1 TAM: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.0855706346172552,
+    "q_bh_24": 0.2567119038517657
+   },
+   "SPP1 TAM: naive vs anti-PD-1 + chemo": {
+    "p": 0.4126758693072543,
+    "q_bh_24": 0.5826012272573001
+   },
+   "Cycling macrophages: naive vs Pembro + Lenva": {
+    "p": 0.0193857818034626,
+    "q_bh_24": 0.1057519984047429
+   },
+   "Cycling macrophages: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.1959302031738837,
+    "q_bh_24": 0.423478468151526
+   },
+   "Cycling macrophages: naive vs anti-PD-1 + chemo": {
+    "p": 0.0013257161415806,
+    "q_bh_24": 0.0318171873979365
+   },
+   "Alveolar macrophages: naive vs Pembro + Lenva": {
+    "p": 0.9231921413909692,
+    "q_bh_24": 0.9514477023363052
+   },
+   "Alveolar macrophages: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.139975385979812,
+    "q_bh_24": 0.3732676959461654
+   },
+   "Alveolar macrophages: naive vs anti-PD-1 + chemo": {
+    "p": 0.2232732029960337,
+    "q_bh_24": 0.423478468151526
+   },
+   "Cycling alveolar macrophages: naive vs Pembro + Lenva": {
+    "p": 0.8374690710426279,
+    "q_bh_24": 0.9514477023363052
+   },
+   "Cycling alveolar macrophages: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.9514477023363052,
+    "q_bh_24": 0.9514477023363052
+   },
+   "Cycling alveolar macrophages: naive vs anti-PD-1 + chemo": {
+    "p": 0.9293435740415334,
+    "q_bh_24": 0.9514477023363052
+   }
+  }
+ },
+ "B": {
+  "panel_id": "treatment_effect/macrophage_pole_proximity",
+  "n_patients": {
+   "CXCL9": 34,
+   "SPP1": 35
+  },
+  "treated_and_naive": {
+   "CXCL9": [
+    22,
+    12
+   ],
+   "SPP1": [
+    23,
+    12
+   ]
+  },
+  "rows": {
+   "CXCL9 | B cells": {
+    "median_z": -2.67,
+    "ci95": [
+     -5.6,
+     -1.05
+    ],
+    "p": 0.0009027274791151,
+    "q_bh_12": 0.0018054549582302
+   },
+   "CXCL9 | CD4 T cells": {
+    "median_z": -2.77,
+    "ci95": [
+     -4.53,
+     -1.07
+    ],
+    "p": 0.005164177971892,
+    "q_bh_12": 0.0068855706291894
+   },
+   "CXCL9 | CD8 T cells": {
+    "median_z": -6.4,
+    "ci95": [
+     -7.47,
+     -4.32
+    ],
+    "p": 2.3283064365386963e-10,
+    "q_bh_12": 2.7939677238464355e-09
+   },
+   "CXCL9 | Epithelial cells": {
+    "median_z": 0.45,
+    "ci95": [
+     -0.76,
+     1.94
+    ],
+    "p": 0.8792931246571243,
+    "q_bh_12": 0.8792931246571243
+   },
+   "CXCL9 | NK cells": {
+    "median_z": -1.9,
+    "ci95": [
+     -3.44,
+     -0.5
+    ],
+    "p": 0.0081303050974383,
+    "q_bh_12": 0.009756366116926
+   },
+   "CXCL9 | Tregs": {
+    "median_z": -4.61,
+    "ci95": [
+     -5.15,
+     -3.1
+    ],
+    "p": 7.450580596923828e-08,
+    "q_bh_12": 2.2351741790771487e-07
+   },
+   "SPP1 | B cells": {
+    "median_z": 4.25,
+    "ci95": [
+     1.88,
+     6.85
+    ],
+    "p": 1.4187535271048546e-06,
+    "q_bh_12": 3.405008465051651e-06
+   },
+   "SPP1 | CD4 T cells": {
+    "median_z": 5.17,
+    "ci95": [
+     2.38,
+     10.11
+    ],
+    "p": 7.33998604118824e-08,
+    "q_bh_12": 2.2351741790771487e-07
+   },
+   "SPP1 | CD8 T cells": {
+    "median_z": 3.01,
+    "ci95": [
+     0.64,
+     4.39
+    ],
+    "p": 0.0012532108230516,
+    "q_bh_12": 0.0020068679004907
+   },
+   "SPP1 | Epithelial cells": {
+    "median_z": 0.72,
+    "ci95": [
+     -1.69,
+     1.93
+    ],
+    "p": 0.6215162658481859,
+    "q_bh_12": 0.6780177445616573
+   },
+   "SPP1 | NK cells": {
+    "median_z": 4.85,
+    "ci95": [
+     3.13,
+     6.58
+    ],
+    "p": 2.601882442831993e-08,
+    "q_bh_12": 1.561129465699196e-07
+   },
+   "SPP1 | Tregs": {
+    "median_z": 2.14,
+    "ci95": [
+     0.28,
+     4.7
+    ],
+    "p": 0.0013379119336605,
+    "q_bh_12": 0.0020068679004907
+   }
+  },
+  "treated_only": {
+   "CXCL9 | B cells": {
+    "n": 22,
+    "median_z": -2.63,
+    "p": 0.0092744827270507,
+    "q_bh_12": 0.0185489654541015
+   },
+   "CXCL9 | CD4 T cells": {
+    "n": 22,
+    "median_z": -3.15,
+    "p": 0.0794272422790527,
+    "q_bh_12": 0.1059029897054036
+   },
+   "CXCL9 | CD8 T cells": {
+    "n": 22,
+    "median_z": -6.84,
+    "p": 9.5367431640625e-07,
+    "q_bh_12": 1.1444091796875e-05
+   },
+   "CXCL9 | Epithelial cells": {
+    "n": 22,
+    "median_z": 0.86,
+    "p": 0.9746217727661132,
+    "q_bh_12": 0.9746217727661132
+   },
+   "CXCL9 | NK cells": {
+    "n": 22,
+    "median_z": -3.19,
+    "p": 0.0114727020263671,
+    "q_bh_12": 0.019667489188058
+   },
+   "CXCL9 | Tregs": {
+    "n": 22,
+    "median_z": -4.81,
+    "p": 1.5735626220703125e-05,
+    "q_bh_12": 6.29425048828125e-05
+   },
+   "SPP1 | B cells": {
+    "n": 23,
+    "median_z": 4.03,
+    "p": 0.0001814365386962,
+    "q_bh_12": 0.000435447692871
+   },
+   "SPP1 | CD4 T cells": {
+    "n": 23,
+    "median_z": 4.95,
+    "p": 3.266334533691406e-05,
+    "q_bh_12": 9.79900360107422e-05
+   },
+   "SPP1 | CD8 T cells": {
+    "n": 23,
+    "median_z": 1.81,
+    "p": 0.0698170661926269,
+    "q_bh_12": 0.1047255992889404
+   },
+   "SPP1 | Epithelial cells": {
+    "n": 23,
+    "median_z": 0.22,
+    "p": 0.6220676898956299,
+    "q_bh_12": 0.67861929806796
+   },
+   "SPP1 | NK cells": {
+    "n": 23,
+    "median_z": 3.31,
+    "p": 1.3113021850585938e-05,
+    "q_bh_12": 6.29425048828125e-05
+   },
+   "SPP1 | Tregs": {
+    "n": 23,
+    "median_z": 1.78,
+    "p": 0.0979881286621093,
+    "q_bh_12": 0.1175857543945312
+   }
+  }
+ },
+ "C": {
+  "panel_id": "treatment_effect/endothelial_umap_states",
+  "n_cells": 8709,
+  "n_cells_by_tissue": {
+   "GG": 4831,
+   "CB": 1976,
+   "TU": 1902
+  }
+ },
+ "D": {
+  "panel_id": "treatment_effect/endothelial_three_regimens",
+  "n_samples": {
+   "naive": 27,
+   "INNWOP": 22,
+   "anti-PD-1 + chemotherapy": 7
+  },
+  "n_patients_treatment_naive": 24,
+  "n_cells": {
+   "naive": 2249,
+   "INNWOP": 1650,
+   "anti-PD-1 + chemotherapy": 186
+  },
+  "pooled_pct": {
+   "naive": {
+    "Angiogenic": 57.4,
+    "Capillary": 28.3,
+    "Arterial": 3.6,
+    "Venous": 6.5,
+    "Lymphatic": 4.2
+   },
+   "INNWOP": {
+    "Angiogenic": 29.1,
+    "Capillary": 35.0,
+    "Arterial": 12.2,
+    "Venous": 12.1,
+    "Lymphatic": 11.6
+   },
+   "anti-PD-1 + chemotherapy": {
+    "Angiogenic": 48.4,
+    "Capillary": 18.8,
+    "Arterial": 5.4,
+    "Venous": 9.1,
+    "Lymphatic": 18.3
+   }
+  },
+  "kruskal_wallis": {
+   "Angiogenic": {
+    "p": 0.0013513861479889,
+    "q_bh_5_states": 0.0022523102466482,
+    "gated": true
+   },
+   "Capillary": {
+    "p": 0.0001986429652407,
+    "q_bh_5_states": 0.0009932148262036,
+    "gated": true
+   },
+   "Arterial": {
+    "p": 0.0236511897472858,
+    "q_bh_5_states": 0.0295639871841073,
+    "gated": true
+   },
+   "Venous": {
+    "p": 0.2122240978083991,
+    "q_bh_5_states": 0.2122240978083991,
+    "gated": false
+   },
+   "Lymphatic": {
+    "p": 0.0005602191938481,
+    "q_bh_5_states": 0.0014005479846203,
+    "gated": true
+   }
+  },
+  "pairwise": {
+   "Angiogenic: naive vs Pembro + Lenva": {
+    "p": 0.0005657091776112,
+    "q_gated": 0.0037227656908448,
+    "cliffs_delta": -0.58
+   },
+   "Angiogenic: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.0975677053017916,
+    "q_gated": 0.121353254314318,
+    "cliffs_delta": 0.43
+   },
+   "Angiogenic: naive vs anti-PD-1 + chemo": {
+    "p": 0.1304730879721408,
+    "q_gated": 0.14233427778779,
+    "cliffs_delta": -0.38
+   },
+   "Capillary: naive vs Pembro + Lenva": {
+    "p": 0.0012409218969482,
+    "q_gated": 0.0037227656908448,
+    "cliffs_delta": 0.54
+   },
+   "Capillary: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.0006904704439787,
+    "q_gated": 0.0037227656908448,
+    "cliffs_delta": -0.87
+   },
+   "Capillary: naive vs anti-PD-1 + chemo": {
+    "p": 0.1011277119285983,
+    "q_gated": 0.121353254314318,
+    "cliffs_delta": -0.41
+   },
+   "Arterial: naive vs Pembro + Lenva": {
+    "p": 0.0258676395990592,
+    "q_gated": 0.0443445250269587,
+    "cliffs_delta": 0.37
+   },
+   "Arterial: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.0339837356950299,
+    "q_gated": 0.0509756035425449,
+    "cliffs_delta": -0.55
+   },
+   "Arterial: naive vs anti-PD-1 + chemo": {
+    "p": 0.3058305801957373,
+    "q_gated": 0.3058305801957373,
+    "cliffs_delta": -0.25
+   },
+   "Venous: naive vs Pembro + Lenva": {
+    "p": 0.0833676579961315,
+    "q_gated": null,
+    "cliffs_delta": 0.29
+   },
+   "Venous: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.5744960939505366,
+    "q_gated": null,
+    "cliffs_delta": -0.15
+   },
+   "Venous: naive vs anti-PD-1 + chemo": {
+    "p": 0.5276261122104683,
+    "q_gated": null,
+    "cliffs_delta": 0.16
+   },
+   "Lymphatic: naive vs Pembro + Lenva": {
+    "p": 0.0125612537478338,
+    "q_gated": 0.0251225074956676,
+    "cliffs_delta": 0.41
+   },
+   "Lymphatic: Pembro + Lenva vs anti-PD-1 + chemo": {
+    "p": 0.0116028835486999,
+    "q_gated": 0.0251225074956676,
+    "cliffs_delta": 0.65
+   },
+   "Lymphatic: naive vs anti-PD-1 + chemo": {
+    "p": 0.0011816689410047,
+    "q_gated": 0.0037227656908448,
+    "cliffs_delta": 0.79
+   }
+  }
+ },
+ "E": {
+  "panel_id": "treatment_effect/xenium_endothelium_epithelium_field",
+  "section": "NSCLC_P26_C",
+  "n_cells": 67812,
+  "n_by_class": {
+   "other": 56010,
+   "epithelial": 8722,
+   "other_ec": 2447,
+   "angiogenic_ec": 633
+  },
+  "median_distance_um": {
+   "angiogenic_ec": 37.0,
+   "other_ec": 112.9
+  },
+  "window_um": [
+   10080.4,
+   9239.4,
+   800.0
+  ],
+  "n_outlines": 6999
+ },
+ "F": {
+  "panel_id": "treatment_effect/endothelial_gene_panel",
+  "n": {
+   "naive": 8,
+   "INNWOP": 20
+  },
+  "fdr": 0.05,
+  "n_genes_in_family": 75,
+  "delta_log2_cpm": {
+   "KDR": -0.482,
+   "FLT1": -0.345,
+   "FLT4": -0.588,
+   "ESM1": -2.908,
+   "APLN": -2.242,
+   "ANGPT2": -0.577,
+   "LAMB1": -0.961,
+   "TMEM100": 3.487,
+   "BMX": 1.172,
+   "LYVE1": 1.354,
+   "VCAM1": 0.423,
+   "SELE": 0.239
+  },
+  "q": {
+   "KDR": 0.24765572591659546,
+   "FLT1": 0.4652027455931627,
+   "FLT4": 0.21204468409437352,
+   "ESM1": 0.042447515121869624,
+   "APLN": 0.14003557498780733,
+   "ANGPT2": 0.355511753027281,
+   "LAMB1": 0.019183714835888745,
+   "TMEM100": 0.042447515121869624,
+   "BMX": 0.042447515121869624,
+   "LYVE1": 0.13223836205202663,
+   "VCAM1": 0.5273573708218332,
+   "SELE": 0.9073811951049803
+  },
+  "significant": [
+   "ESM1",
+   "LAMB1",
+   "TMEM100",
+   "BMX"
+  ],
+  "housekeeping_interval_delta_log2_cpm": [
+   -0.833,
+   -0.193
+  ],
+  "inside_housekeeping_interval": [
+   "KDR",
+   "FLT1",
+   "FLT4",
+   "ANGPT2"
+  ]
+ }
+}

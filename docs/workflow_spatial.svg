@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 516" width="1100" height="516" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Spatial transcriptomics (Xenium): from the sections to the figures">
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5a6770"/></marker></defs>
+<rect x="0.5" y="0.5" width="1099" height="515" rx="12" fill="#ffffff" stroke="#d5dbe0"/>
+<text x="32" y="38" font-size="19" font-weight="700" fill="#182026">Spatial transcriptomics (Xenium): from the sections to the figures</text>
+<text x="32" y="60" font-size="13.5" fill="#37434b">47 sections of 35 patients. Both data files are in the bundle; everything in orange runs from this repository.</text>
+<rect x="32" y="86" width="232" height="140" rx="9" fill="#f3f5f6" stroke="#b3bdc5" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="46" y="109" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#5a6770">SAMPLES</text>
+<text x="46" y="132" font-size="16" font-weight="700" fill="#182026">Tumor tissue sections</text>
+<text x="46" y="154" font-size="13.5" fill="#37434b">47 sections, 35 patients</text>
+<text x="46" y="172" font-size="13.5" fill="#37434b">Xenium panel of 5,090 genes</text>
+<text x="46" y="213" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#46545d">laboratory</text>
+<line x1="267" y1="156.0" x2="291" y2="156.0" stroke="#5a6770" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="300" y="86" width="232" height="140" rx="9" fill="#f3f5f6" stroke="#b3bdc5" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="314" y="109" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#5a6770">INSTRUMENT</text>
+<text x="314" y="132" font-size="16" font-weight="700" fill="#182026">Xenium Onboard Analysis</text>
+<text x="314" y="154" font-size="13.5" fill="#37434b">version 4.0.1: cells segmented,</text>
+<text x="314" y="172" font-size="13.5" fill="#37434b">transcripts assigned to cells</text>
+<text x="314" y="213" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#46545d">per slide</text>
+<line x1="535" y1="156.0" x2="559" y2="156.0" stroke="#5a6770" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="568" y="86" width="232" height="140" rx="9" fill="#f3f5f6" stroke="#b3bdc5" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="582" y="109" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#5a6770">CLUSTER · GPU</text>
+<text x="582" y="132" font-size="16" font-weight="700" fill="#182026">Integration and niches</text>
+<text x="582" y="154" font-size="13.5" fill="#37434b">SpatialData, scVI integration,</text>
+<text x="582" y="172" font-size="13.5" fill="#37434b">Leiden clusters,</text>
+<text x="582" y="190" font-size="13.5" fill="#37434b">CellCharter niches</text>
+<text x="582" y="213" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#46545d">analyses/00_upstream</text>
+<line x1="803" y1="156.0" x2="827" y2="156.0" stroke="#5a6770" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="836" y="86" width="232" height="140" rx="9" fill="#e9f1fa" stroke="#2E6DB4" stroke-width="1.4"/>
+<text x="850" y="109" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#245a96">DATA BUNDLE</text>
+<text x="850" y="132" font-size="16" font-weight="700" fill="#182026">Pipeline output</text>
+<text x="850" y="154" font-size="13.5" fill="#37434b">2,533,472 cells</text>
+<text x="850" y="172" font-size="13.5" fill="#37434b">counts, positions, scVI space,</text>
+<text x="850" y="190" font-size="13.5" fill="#37434b">clusters</text>
+<text x="850" y="213" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#46545d">xenium_pipeline_output.h5ad</text>
+<path d="M952.0 229 V254.0 H148.0 V273" fill="none" stroke="#5a6770" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="32" y="282" width="232" height="140" rx="9" fill="#fdf1e2" stroke="#E08214" stroke-width="1.8" stroke-dasharray="7 4"/>
+<text x="46" y="305" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#a85c08">OPTIONAL · DEEP DIVE</text>
+<text x="46" y="328" font-size="16" font-weight="700" fill="#182026">Annotation build</text>
+<text x="46" y="350" font-size="13.5" fill="#37434b">from the stored clusters:</text>
+<text x="46" y="368" font-size="13.5" fill="#37434b">12 cell types, 39 states,</text>
+<text x="46" y="386" font-size="13.5" fill="#37434b">8 niches; 151,752 removed</text>
+<text x="46" y="409" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#46545d">analyses/03_annotation</text>
+<line x1="267" y1="352.0" x2="291" y2="352.0" stroke="#5a6770" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="300" y="282" width="232" height="140" rx="9" fill="#e9f1fa" stroke="#2E6DB4" stroke-width="1.4"/>
+<rect x="422" y="271" width="92" height="22" rx="11" fill="#2E6DB4"/><text x="468" y="286" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#ffffff">START HERE</text>
+<text x="314" y="305" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#245a96">DATA BUNDLE</text>
+<text x="314" y="328" font-size="16" font-weight="700" fill="#182026">Annotated object</text>
+<text x="314" y="350" font-size="13.5" fill="#37434b">2,381,720 cells</text>
+<text x="314" y="368" font-size="13.5" fill="#37434b">checked equal to the object</text>
+<text x="314" y="386" font-size="13.5" fill="#37434b">the paper used</text>
+<text x="314" y="409" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#46545d">xenium.h5ad</text>
+<line x1="535" y1="352.0" x2="559" y2="352.0" stroke="#5a6770" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="568" y="282" width="232" height="140" rx="9" fill="#fdf1e2" stroke="#E08214" stroke-width="1.4"/>
+<text x="582" y="305" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#a85c08">RUNS HERE</text>
+<text x="582" y="328" font-size="16" font-weight="700" fill="#182026">Analyses</text>
+<text x="582" y="350" font-size="13.5" fill="#37434b">niches, lymphoid aggregates,</text>
+<text x="582" y="368" font-size="13.5" fill="#37434b">cell neighborhoods,</text>
+<text x="582" y="386" font-size="13.5" fill="#37434b">vessels</text>
+<text x="582" y="409" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#46545d">analyses/30, parts of 10–50</text>
+<line x1="803" y1="352.0" x2="827" y2="352.0" stroke="#5a6770" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="836" y="282" width="232" height="140" rx="9" fill="#fdf1e2" stroke="#E08214" stroke-width="1.4"/>
+<text x="850" y="305" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#a85c08">RUNS HERE</text>
+<text x="850" y="328" font-size="16" font-weight="700" fill="#182026">Figures and checks</text>
+<text x="850" y="350" font-size="13.5" fill="#37434b">Figure 4 and the supplement;</text>
+<text x="850" y="368" font-size="13.5" fill="#37434b">every number compared</text>
+<text x="850" y="386" font-size="13.5" fill="#37434b">with the paper&#x27;s</text>
+<text x="850" y="409" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#46545d">figures/  checks/</text>
+<rect x="32" y="455" width="20" height="13" rx="3" fill="#f3f5f6" stroke="#b3bdc5" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="60" y="466" font-size="12.5" fill="#37434b">before this repository; code shown in analyses/00_upstream</text>
+<rect x="485.5" y="455" width="20" height="13" rx="3" fill="#e9f1fa" stroke="#2E6DB4" stroke-width="1.3"/>
+<text x="513.5" y="466" font-size="12.5" fill="#37434b">file of the data bundle</text>
+<rect x="702.75" y="455" width="20" height="13" rx="3" fill="#fdf1e2" stroke="#E08214" stroke-width="1.3"/>
+<text x="730.75" y="466" font-size="12.5" fill="#37434b">runs in this repository</text>
+<rect x="32" y="481" width="20" height="13" rx="3" fill="#fdf1e2" stroke="#E08214" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="60" y="492" font-size="12.5" fill="#37434b">optional, a deep dive: builds the annotated object from the pipeline output and checks it</text>
+<rect x="694.75" y="477" width="92" height="22" rx="11" fill="#2E6DB4"/><text x="741" y="492" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#ffffff">START HERE</text>
+<text x="806.75" y="492" font-size="12.5" fill="#37434b">the analyses start from the annotated object</text>
+</svg>

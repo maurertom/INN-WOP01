@@ -1,0 +1,6 @@
+step,subcluster,label,markers
+macrophages,2,Macrophages SPP1,SPP1 MMP9
+macrophages,5,Macrophages SPP1,SPP1 MMP9
+macrophages,14,Macrophages low quality,
+macrophages,15,Macrophages CXCL9,CXCL9 CXCL10 CXCL11
+macrophages,other,Macrophages,C1QC SELENOP

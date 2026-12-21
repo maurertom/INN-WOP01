@@ -1,0 +1,26 @@
+cluster,label,markers,next
+0,Monocyte classical,FCN1 CD14 S100A8,
+1,Macrophage alveolar,FABP4 MARCO MCEMP1,
+2,Macrophage,CD68 CD163 C1QA C1QC APOE,macrophages
+3,Macrophage alveolar,FABP4 MARCO MCEMP1,
+4,Macrophage alveolar,FABP4 MARCO MCEMP1,
+5,Macrophage alveolar,FABP4 MARCO MCEMP1,
+6,Macrophage,CD68 CD163 C1QA C1QC APOE,macrophages
+7,cDC2,CD1C FCER1A CD1E,
+8,Macrophage alveolar,FABP4 MARCO MCEMP1,
+9,Monocyte non-classical,FCGR3A LST1 CX3CR1,
+10,Macrophage alveolar,FABP4 MARCO MCEMP1,
+11,Macrophage,CD68 CD163 C1QA C1QC APOE,macrophages
+12,Macrophage,CD68 CD163 C1QA C1QC APOE,macrophages
+13,Macrophage alveolar dividing,FABP4 MARCO MCEMP1 MKI67,
+14,Macrophage alveolar,FABP4 MARCO MCEMP1,
+15,Macrophage,CD68 CD163 C1QA C1QC APOE,macrophages
+16,Macrophage,CD68 CD163 C1QA C1QC APOE,macrophages
+17,Macrophage alveolar,FABP4 MARCO MCEMP1,
+18,Macrophage alveolar,FABP4 MARCO MCEMP1,
+19,Macrophage,CD68 CD163 C1QA C1QC APOE,macrophages
+20,Macrophage dividing,MKI67 CDK1,
+21,Macrophage alveolar,FABP4 MARCO MCEMP1,
+22,cDC Mature LAMP3,LAMP3 CCR7 FSCN1,
+23,cDC1,CLEC9A XCR1 CLNK BATF3,
+24,Macrophage alveolar,FABP4 MARCO MCEMP1,

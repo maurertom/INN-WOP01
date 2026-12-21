@@ -1,0 +1,31 @@
+contrast,reference_state
+treatment,B cells
+treatment,CD 4+ T cells n
+treatment,CD 4+ T prolif
+treatment,CD 4+ T regs prolif
+treatment,CD8+ T cells Tem
+treatment,CD8+ T cells Tex
+treatment,Macrophages dividing
+treatment,Mast cells
+treatment,Mast cells APC
+treatment,Monocyte classical
+treatment,Monocyte non-classical
+treatment,NK cells
+treatment,cDC1
+treatment,cDC2
+treatment,pDCs
+response,B cells
+response,B cells FCRL4+
+response,CD 4+ T cells n
+response,CD 4+ T prolif
+response,CD 4+ T regs prolif
+response,CD8+ T cells MAIT
+response,CD8+ T cells Tem
+response,CD8+ T cells Tex
+response,ILC
+response,Mast cells APC
+response,NAN high MT
+response,NK cells
+response,NK cells prolif
+response,cDC1
+response,pDCs

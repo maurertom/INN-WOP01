@@ -1,0 +1,11 @@
+# Data bundle and results; INNWOP_DATA and INNWOP_RESULTS take precedence.
+data_dir: data
+results_dir: results
+
+# Objects built by analyses/03_annotation instead of the bundle's (or INNWOP_ATLAS, INNWOP_XENIUM, INNWOP_XENIUM_CELLS).
+# atlas_file: results/03_annotation/atlas.h5ad
+# xenium_file: results/03_annotation/xenium.h5ad
+# xenium_cells_file: results/03_annotation/xenium_cells.parquet
+
+# GSE207422 tables built by analyses/04_external_cohorts instead of precomputed/ (or INNWOP_GSE207422_TABLES).
+# gse207422_tables: results/04_external_cohorts

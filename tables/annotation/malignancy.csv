@@ -1,0 +1,11 @@
+cell_type_fine,cell_type_fine_pooled,malignancy
+LUAD,LUAD,Malignant
+LUSC,LUSC,Malignant
+LUAD MSLN,LUAD,Malignant
+Alveolar cell type 2,Alveolar cell type 2,Non-malignant
+Alveolar cell type 1,Alveolar cell type 1,Non-malignant
+Ciliated,Ciliated,Non-malignant
+Goblet cells,Goblet cells,Non-malignant
+Club cells,Club cells,Non-malignant
+Basal cells,Basal cells,Non-malignant
+Neuroendocrine,LUAD,Malignant

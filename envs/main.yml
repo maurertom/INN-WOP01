@@ -1,0 +1,15 @@
+# Main environment: all analysis and figure notebooks except RNA velocity and copy-number inference.
+#
+#   conda env create -f envs/main.yml
+#   conda activate innwop01
+#   pip install -r envs/main.lock.txt     # exact versions used for the paper
+#   pip install -e .                      # the helper package in src/innwop
+#
+# Conda only provides the interpreter; every package comes from pip so that the versions
+# in main.lock.txt are the ones that get installed.
+name: innwop01
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.13
+  - pip

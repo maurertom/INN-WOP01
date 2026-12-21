@@ -1,0 +1,18 @@
+subcluster,label,markers
+0,Unknown,MSR1 PPARG
+1,Unknown,FYN THEMIS
+2,Unknown,SFTPB
+3,Unknown,IL1B CXCL8
+4,Unknown,DNAH12
+5,Unknown,HLA-DQA1
+6,Unknown,IGKC
+7,Plasma cells,IGKC JCHAIN IGHG1
+8,Unknown,GNLY
+9,Unknown,COL1A1
+10,Epithelial,EPCAM BCAM
+11,Unknown,IGKC
+12,T cells,CD3E TRAC
+13,Eosinophils,ALOX5AP PLAUR SIGLEC8 CLC ALOX15 CCR3 ADGRE1
+14,Epithelial,TACSTD2 S100A6
+15,Unknown,KIT HDC
+16,Unknown,

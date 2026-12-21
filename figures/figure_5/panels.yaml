@@ -1,0 +1,41 @@
+figure: 5
+title: TANs drive resistance to Pembro/Lenva
+page: {width_mm: 174.0, height_mm: 218.5}
+
+panels:
+  A:
+    box: [0.0, 0.0, 57.0, 89.9]
+    title: Neutrophil states
+    stem: neutrophil_states_umap_composition
+  B:
+    box: [59.0, 0.0, 81.0, 39.1]
+    title: Marker genes per state
+    stem: marker_genes_per_state
+  C:
+    box: [142.0, 0.0, 32.0, 39.1]
+    title: State transitions
+    stem: velocity_paga_graph
+  D:
+    box: [59.0, 40.6, 115.0, 49.3]
+    title: Pathways and TFs per state
+    stem: pathways_tfs_per_state
+  E:
+    box: [0.0, 91.4, 89.0, 55.5]
+    title: Tumor neutrophil states by group
+    stem: density_states_by_group
+  F:
+    box: [92.0, 91.4, 30.0, 55.5]
+    title: Flow cytometry
+    stem: facs_hla_dr_neutrophils
+  G:
+    box: [125.0, 91.4, 49.0, 55.5]
+    title: Diffusion pseudotime
+    stem: pseudotime_density_heatmap
+  H:
+    box: [0.0, 148.4, 64.0, 64.0]
+    title: Tumor neutrophils, MPR versus non-MPR
+    stem: neutrophil_volcano
+  I:
+    box: [67.0, 148.4, 107.0, 64.0]
+    title: Gene-set activity
+    stem: pathway_lollipop

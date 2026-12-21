@@ -1,0 +1,46 @@
+label,cell_type,cell_type_fine_harmonized,removed
+Epithelial,Epithelial,Epithelial,False
+AT1_AT2,Epithelial,Alveolar cell type 1/2,False
+Epithelial_SPIB,Epithelial,Epithelial SPIB,False
+T_CD8,T cells,T cells CD8,False
+T_CD4,T cells,T cells CD4,False
+T_reg,T cells,T regs,False
+T_Prolif,T cells,T cells dividing,False
+T_CD4_CXCL13,T cells,T cells CD4 CXCL13,False
+NK cells,NK cells,NK cells,False
+B cell,B cells,B cells,False
+Plasma_IGHG,Plasma cells,Plasma cells IGHG,False
+Plasma_JCHAIN,Plasma cells,Plasma cells JCHAIN,False
+Plasma_Early,Plasma cells,Plasmablasts,False
+Macrophage_unknown,Monocytes/Macrophages,Macrophage,False
+Macrophages,Monocytes/Macrophages,Macrophage,False
+Macrophages_CXCL9,Monocytes/Macrophages,Macrophage CXCL9,False
+Macrophages_TAM_SPP1,Monocytes/Macrophages,TAM_SPP1,False
+Macrophages_Resident_MARCO,Monocytes/Macrophages,Macrophage Resident MARCO,False
+Mono_Classical_S100A8,Monocytes/Macrophages,Monocyte Classical S100A8,False
+Neutrophils,Neutrophils,Neutrophil,False
+DC_Mature_LAMP3,cDCs,cDC Mature LAMP3,False
+cDC2,cDCs,cDC2,False
+DC_cDC1_CLEC9A,cDCs,cDC1,False
+pDCs,pDCs,pDCs,False
+Mast cells,Mast cells,Mast cells,False
+Pericytes,Stroma (Fibro/SMC/Pericyte),Pericytes,False
+Perivascular Mural Cells,Stroma (Fibro/SMC/Pericyte),Perivascular Mural Cells,False
+Fibroblast_1,Stroma (Fibro/SMC/Pericyte),Fibroblasts 1,False
+Fibroblast_2,Stroma (Fibro/SMC/Pericyte),Fibroblasts 2,False
+Fibroblast_3,Stroma (Fibro/SMC/Pericyte),Fibroblasts 3,False
+inflammatory Fibroblast,Stroma (Fibro/SMC/Pericyte),Fibroblasts infl,False
+Fibroblast_Tcells,Stroma (Fibro/SMC/Pericyte),Fibroblasts T-cell associated,False
+EC_capillary,Endothelial,Endothelial cells capillary,False
+EC_venous,Endothelial,Endothelial cells venous,False
+EC_lymphatic,Endothelial,Endothelial cells lymphatic,False
+EC_angiogenic,Endothelial,Endothelial cells angiogenic,False
+EC_arterial,Endothelial,Endothelial cells arterial,False
+Neural Cells Doublets,,,True
+Fibroblast_Exclude,,,True
+Plasma_LOW_Quality,,,True
+Plasma exclude,,,True
+Exclude T cell Doublets,,,True
+Exclude_Macrophage,,,True
+LowQC_Empty,,,True
+Exclude_LowQC,,,True

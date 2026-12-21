@@ -1,0 +1,361 @@
+{
+ "A": {
+  "panel_id": "atlas_overview/study_workflow",
+  "time_points": [
+   [
+    "T0",
+    "screening"
+   ],
+   [
+    "T1",
+    "0"
+   ],
+   [
+    "T2",
+    "3"
+   ],
+   [
+    "T3",
+    "6"
+   ],
+   [
+    "T4",
+    "surgery"
+   ],
+   [
+    "T5",
+    "start"
+   ],
+   [
+    "T6",
+    "cycle 5"
+   ],
+   [
+    "T7",
+    "cycle 9"
+   ],
+   [
+    "T8",
+    "end"
+   ]
+  ],
+  "blood_flow_cytometry_time_points": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8"
+  ],
+  "blood_flow_cytometry_samples": 179,
+  "stool": "sequenced at T1 and T3"
+ },
+ "B": {
+  "panel_id": "cohort_clinical/samples_modalities_grid",
+  "n_columns": 51,
+  "n_by_group": {
+   "not treated": 20,
+   "nonMPR": 21,
+   "MPR": 10
+  },
+  "n_rows": 19,
+  "patients_per_row": {
+   "scrna_biopsy": 11,
+   "he_biopsy": 21,
+   "ngs": 31,
+   "scrna_tumor": 44,
+   "scrna_adjacent_lung": 47,
+   "xenium": 35,
+   "he_resection": 47,
+   "flow_tumor": 38,
+   "flow_adjacent_lung": 41,
+   "if_cd31_asma": 45,
+   "if_cd66b": 15,
+   "if_cd66b_pdl1": 15,
+   "olink_t1": 30,
+   "olink_t3": 31,
+   "olink_t5": 14,
+   "flow_blood": 33,
+   "stool": 24,
+   "radiomics": 31,
+   "pet_suvmax": 31
+  },
+  "patients_per_row_by_group": {
+   "scrna_biopsy": {
+    "not treated": 7,
+    "nonMPR": 3,
+    "MPR": 1
+   },
+   "he_biopsy": {
+    "not treated": 0,
+    "nonMPR": 15,
+    "MPR": 6
+   },
+   "ngs": {
+    "not treated": 0,
+    "nonMPR": 21,
+    "MPR": 10
+   },
+   "scrna_tumor": {
+    "not treated": 17,
+    "nonMPR": 18,
+    "MPR": 9
+   },
+   "scrna_adjacent_lung": {
+    "not treated": 17,
+    "nonMPR": 21,
+    "MPR": 9
+   },
+   "xenium": {
+    "not treated": 12,
+    "nonMPR": 15,
+    "MPR": 8
+   },
+   "he_resection": {
+    "not treated": 19,
+    "nonMPR": 20,
+    "MPR": 8
+   },
+   "flow_tumor": {
+    "not treated": 13,
+    "nonMPR": 16,
+    "MPR": 9
+   },
+   "flow_adjacent_lung": {
+    "not treated": 12,
+    "nonMPR": 20,
+    "MPR": 9
+   },
+   "if_cd31_asma": {
+    "not treated": 17,
+    "nonMPR": 20,
+    "MPR": 8
+   },
+   "if_cd66b": {
+    "not treated": 5,
+    "nonMPR": 5,
+    "MPR": 5
+   },
+   "if_cd66b_pdl1": {
+    "not treated": 5,
+    "nonMPR": 5,
+    "MPR": 5
+   },
+   "olink_t1": {
+    "not treated": 0,
+    "nonMPR": 21,
+    "MPR": 9
+   },
+   "olink_t3": {
+    "not treated": 0,
+    "nonMPR": 21,
+    "MPR": 10
+   },
+   "olink_t5": {
+    "not treated": 0,
+    "nonMPR": 9,
+    "MPR": 5
+   },
+   "flow_blood": {
+    "not treated": 2,
+    "nonMPR": 21,
+    "MPR": 10
+   },
+   "stool": {
+    "not treated": 0,
+    "nonMPR": 16,
+    "MPR": 8
+   },
+   "radiomics": {
+    "not treated": 0,
+    "nonMPR": 21,
+    "MPR": 10
+   },
+   "pet_suvmax": {
+    "not treated": 0,
+    "nonMPR": 21,
+    "MPR": 10
+   }
+  },
+  "rows_treated_cohort_only": [
+   "he_biopsy",
+   "ngs",
+   "olink_t1",
+   "olink_t3",
+   "olink_t5",
+   "stool",
+   "radiomics",
+   "pet_suvmax"
+  ],
+  "if_stained_excluded": {
+   "if_cd31_asma": 1
+  },
+  "patients_without_tissue": 1
+ },
+ "C": {
+  "panel_id": "cohort_clinical/baseline_by_arm",
+  "n_naive": 20,
+  "n_treated": 31,
+  "counts": {
+   "histology": {
+    "naive": {
+     "LUAD": 14,
+     "LUSC": 5,
+     "Other": 1
+    },
+    "INNWOP": {
+     "LUAD": 25,
+     "LUSC": 6,
+     "Other": 0
+    }
+   },
+   "stage": {
+    "naive": {
+     "I": 13,
+     "II": 3,
+     "III": 3,
+     "IV": 1
+    },
+    "INNWOP": {
+     "I": 25,
+     "II": 4,
+     "III": 2,
+     "IV": 0
+    }
+   },
+   "sex": {
+    "naive": {
+     "Female": 12,
+     "Male": 8
+    },
+    "INNWOP": {
+     "Female": 15,
+     "Male": 16
+    }
+   },
+   "ecog": {
+    "naive": {
+     "0": 10,
+     "≥1": 10
+    },
+    "INNWOP": {
+     "0": 27,
+     "≥1": 4
+    }
+   },
+   "smoking": {
+    "naive": {
+     "Ever": 19,
+     "Never": 1
+    },
+    "INNWOP": {
+     "Ever": 31,
+     "Never": 0
+    }
+   },
+   "pdl1": {
+    "naive": {
+     "<1%": 4,
+     "1–49%": 9,
+     "≥50%": 5
+    },
+    "INNWOP": {
+     "<1%": 6,
+     "1–49%": 14,
+     "≥50%": 11
+    }
+   }
+  },
+  "n_with_value": {
+   "histology": {
+    "naive": 20,
+    "INNWOP": 31
+   },
+   "stage": {
+    "naive": 20,
+    "INNWOP": 31
+   },
+   "sex": {
+    "naive": 20,
+    "INNWOP": 31
+   },
+   "ecog": {
+    "naive": 20,
+    "INNWOP": 31
+   },
+   "smoking": {
+    "naive": 20,
+    "INNWOP": 31
+   },
+   "pdl1": {
+    "naive": 18,
+    "INNWOP": 31
+   }
+  },
+  "missing": {
+   "histology": {
+    "naive": 0,
+    "INNWOP": 0
+   },
+   "stage": {
+    "naive": 0,
+    "INNWOP": 0
+   },
+   "sex": {
+    "naive": 0,
+    "INNWOP": 0
+   },
+   "ecog": {
+    "naive": 0,
+    "INNWOP": 0
+   },
+   "smoking": {
+    "naive": 0,
+    "INNWOP": 0
+   },
+   "pdl1": {
+    "naive": 2,
+    "INNWOP": 0
+   }
+  },
+  "p": {
+   "histology": 0.4741,
+   "stage": 0.4139,
+   "sex": 0.5667,
+   "ecog": 0.0085,
+   "smoking": 0.3922,
+   "pdl1": 0.8607
+  },
+  "q": {
+   "histology": 0.6801,
+   "stage": 0.6801,
+   "sex": 0.6801,
+   "ecog": 0.0511,
+   "smoking": 0.6801,
+   "pdl1": 0.8607
+  },
+  "q_ecog_table_s1_family": 0.1193
+ },
+ "D": {
+  "panel_id": "atlas_overview/scrna_umap_major_cell_types",
+  "n_cells": 769055,
+  "n_cell_types": 13,
+  "cells_per_type": {
+   "T cells": 284720,
+   "B cells": 36181,
+   "Plasma cells": 17731,
+   "NK cells": 60931,
+   "Monocytes/Macrophages": 183015,
+   "Neutrophils": 90604,
+   "Eosinophils": 1747,
+   "cDCs": 15246,
+   "pDCs": 3578,
+   "Mast cells": 9664,
+   "Endothelial": 8709,
+   "Stroma (Fibro/SMC/Pericyte)": 8606,
+   "Epithelial": 48323
+  }
+ }
+}

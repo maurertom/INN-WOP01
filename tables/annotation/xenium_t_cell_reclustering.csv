@@ -1,0 +1,14 @@
+parent_cluster,parent_label,resolution,cluster,label
+1,T_reg,0.35,0,T_reg
+1,T_reg,0.35,1,T_reg
+1,T_reg,0.35,2,T_CD4_CXCL13
+1,T_reg,0.35,3,T_reg
+1,T_reg,0.35,4,T_reg
+1,T_reg,0.35,5,T_reg
+2,NK/T,0.3,0,T_CD8
+2,NK/T,0.3,1,T_CD8
+2,NK/T,0.3,2,NK cells
+5,Doublet_Plasma_Neutrophil,0.3,0,Plasma cells
+5,Doublet_Plasma_Neutrophil,0.3,1,Plasma cells
+5,Doublet_Plasma_Neutrophil,0.3,2,Neutrophils low
+5,Doublet_Plasma_Neutrophil,0.3,3,Plasma cells

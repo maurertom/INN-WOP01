@@ -1,0 +1,12 @@
+cluster,label,markers
+0,Fibroblast_1,
+1,Fibroblast_2,
+2,Fibroblast_2,
+3,Perivascular Mural Cells,
+4,Fibroblast_3,
+5,Fibroblast_1,
+6,inflammatory Fibroblast,
+7,Fibroblast_Tcells,
+8,Fibroblast_1,
+9,Neural Cells Doublets,
+10,Exclude T cell Doublets,

@@ -1,0 +1,10 @@
+gene,use,panels
+CCR8,UMAP color; share of cells with a count,Fig 3H
+CD274,UMAP color; mean and share of cells with a count per state; cells with a count,Fig 6A; Fig 6B; Fig 6C; Fig 6L; S35C
+CXCL9,mean per sample and state,Fig 2H
+IDO1,neutrophil UMAP color; mean per patient in TANs; share of cells with a count,S35C; S39C
+IFNG,mean per state; mean per patient in CD8 Tex,Fig 6G; Fig 6H
+LGALS9,neutrophil UMAP color; mean per patient in TANs; share of cells with a count,S35C; S39C
+PDCD1LG2,share of cells with a count,S35C
+SPP1,mean per sample and state; neutrophil UMAP color; mean per patient in TANs,Fig 2H; S39C
+VSIR,share of cells with a count,S35C

@@ -1,0 +1,1477 @@
+set,label,gene
+Ayers_IFNG6,IFN-γ 6-gene (Ayers),IFNG
+Ayers_IFNG6,IFN-γ 6-gene (Ayers),STAT1
+Ayers_IFNG6,IFN-γ 6-gene (Ayers),CXCL9
+Ayers_IFNG6,IFN-γ 6-gene (Ayers),CXCL10
+Ayers_IFNG6,IFN-γ 6-gene (Ayers),IDO1
+Ayers_IFNG6,IFN-γ 6-gene (Ayers),HLA-DRA
+Ayers_expanded18,Expanded immune 18-gene (Ayers),CD3D
+Ayers_expanded18,Expanded immune 18-gene (Ayers),IDO1
+Ayers_expanded18,Expanded immune 18-gene (Ayers),CIITA
+Ayers_expanded18,Expanded immune 18-gene (Ayers),CD3E
+Ayers_expanded18,Expanded immune 18-gene (Ayers),CCL5
+Ayers_expanded18,Expanded immune 18-gene (Ayers),GZMK
+Ayers_expanded18,Expanded immune 18-gene (Ayers),CD2
+Ayers_expanded18,Expanded immune 18-gene (Ayers),HLA-DRA
+Ayers_expanded18,Expanded immune 18-gene (Ayers),CXCL13
+Ayers_expanded18,Expanded immune 18-gene (Ayers),IL2RG
+Ayers_expanded18,Expanded immune 18-gene (Ayers),NKG7
+Ayers_expanded18,Expanded immune 18-gene (Ayers),HLA-E
+Ayers_expanded18,Expanded immune 18-gene (Ayers),CXCR6
+Ayers_expanded18,Expanded immune 18-gene (Ayers),LAG3
+Ayers_expanded18,Expanded immune 18-gene (Ayers),TAGAP
+Ayers_expanded18,Expanded immune 18-gene (Ayers),CXCL10
+Ayers_expanded18,Expanded immune 18-gene (Ayers),STAT1
+Ayers_expanded18,Expanded immune 18-gene (Ayers),GZMB
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),CCL5
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),CD27
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),CD274
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),CD276
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),CD8A
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),CMKLR1
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),CXCL9
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),CXCR6
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),HLA-DQA1
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),HLA-DRB1
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),HLA-E
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),IDO1
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),LAG3
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),NKG7
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),PDCD1LG2
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),PSMB10
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),STAT1
+Tcell_inflamed_GEP18,T cell-inflamed GEP (Ayers/Cristescu),TIGIT
+Rooney_CYT,Cytolytic activity (Rooney),GZMA
+Rooney_CYT,Cytolytic activity (Rooney),PRF1
+Danaher_T,T cells (Danaher),CD3D
+Danaher_T,T cells (Danaher),CD3E
+Danaher_T,T cells (Danaher),CD3G
+Danaher_T,T cells (Danaher),CD6
+Danaher_T,T cells (Danaher),SH2D1A
+Danaher_T,T cells (Danaher),TRAT1
+Danaher_CD8,CD8 T cells (Danaher),CD8A
+Danaher_CD8,CD8 T cells (Danaher),CD8B
+Danaher_cytotoxic,Cytotoxic cells (Danaher),CTSW
+Danaher_cytotoxic,Cytotoxic cells (Danaher),GNLY
+Danaher_cytotoxic,Cytotoxic cells (Danaher),GZMA
+Danaher_cytotoxic,Cytotoxic cells (Danaher),GZMB
+Danaher_cytotoxic,Cytotoxic cells (Danaher),GZMH
+Danaher_cytotoxic,Cytotoxic cells (Danaher),KLRB1
+Danaher_cytotoxic,Cytotoxic cells (Danaher),KLRD1
+Danaher_cytotoxic,Cytotoxic cells (Danaher),KLRK1
+Danaher_cytotoxic,Cytotoxic cells (Danaher),NKG7
+Danaher_cytotoxic,Cytotoxic cells (Danaher),PRF1
+Danaher_exhausted_CD8,Exhausted CD8 (Danaher),CD244
+Danaher_exhausted_CD8,Exhausted CD8 (Danaher),EOMES
+Danaher_exhausted_CD8,Exhausted CD8 (Danaher),LAG3
+Danaher_exhausted_CD8,Exhausted CD8 (Danaher),PTGER4
+H_ALLOGRAFT,Allograft rejection (Hallmark),AARS1
+H_ALLOGRAFT,Allograft rejection (Hallmark),ABCE1
+H_ALLOGRAFT,Allograft rejection (Hallmark),ABI1
+H_ALLOGRAFT,Allograft rejection (Hallmark),ACHE
+H_ALLOGRAFT,Allograft rejection (Hallmark),ACVR2A
+H_ALLOGRAFT,Allograft rejection (Hallmark),AKT1
+H_ALLOGRAFT,Allograft rejection (Hallmark),APBB1
+H_ALLOGRAFT,Allograft rejection (Hallmark),B2M
+H_ALLOGRAFT,Allograft rejection (Hallmark),BCAT1
+H_ALLOGRAFT,Allograft rejection (Hallmark),BCL10
+H_ALLOGRAFT,Allograft rejection (Hallmark),BCL3
+H_ALLOGRAFT,Allograft rejection (Hallmark),BRCA1
+H_ALLOGRAFT,Allograft rejection (Hallmark),C2
+H_ALLOGRAFT,Allograft rejection (Hallmark),CAPG
+H_ALLOGRAFT,Allograft rejection (Hallmark),CARTPT
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCL11
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCL13
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCL19
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCL2
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCL22
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCL4
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCL5
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCL7
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCND2
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCND3
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCR1
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCR2
+H_ALLOGRAFT,Allograft rejection (Hallmark),CCR5
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD1D
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD2
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD247
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD28
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD3D
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD3E
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD3G
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD4
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD40
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD40LG
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD47
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD7
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD74
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD79A
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD80
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD86
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD8A
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD8B
+H_ALLOGRAFT,Allograft rejection (Hallmark),CD96
+H_ALLOGRAFT,Allograft rejection (Hallmark),CDKN2A
+H_ALLOGRAFT,Allograft rejection (Hallmark),CFP
+H_ALLOGRAFT,Allograft rejection (Hallmark),CRTAM
+H_ALLOGRAFT,Allograft rejection (Hallmark),CSF1
+H_ALLOGRAFT,Allograft rejection (Hallmark),CSK
+H_ALLOGRAFT,Allograft rejection (Hallmark),CTSS
+H_ALLOGRAFT,Allograft rejection (Hallmark),CXCL13
+H_ALLOGRAFT,Allograft rejection (Hallmark),CXCL9
+H_ALLOGRAFT,Allograft rejection (Hallmark),CXCR3
+H_ALLOGRAFT,Allograft rejection (Hallmark),DARS1
+H_ALLOGRAFT,Allograft rejection (Hallmark),DEGS1
+H_ALLOGRAFT,Allograft rejection (Hallmark),DYRK3
+H_ALLOGRAFT,Allograft rejection (Hallmark),EGFR
+H_ALLOGRAFT,Allograft rejection (Hallmark),EIF3A
+H_ALLOGRAFT,Allograft rejection (Hallmark),EIF3D
+H_ALLOGRAFT,Allograft rejection (Hallmark),EIF3J
+H_ALLOGRAFT,Allograft rejection (Hallmark),EIF4G3
+H_ALLOGRAFT,Allograft rejection (Hallmark),EIF5A
+H_ALLOGRAFT,Allograft rejection (Hallmark),ELANE
+H_ALLOGRAFT,Allograft rejection (Hallmark),ELF4
+H_ALLOGRAFT,Allograft rejection (Hallmark),EREG
+H_ALLOGRAFT,Allograft rejection (Hallmark),ETS1
+H_ALLOGRAFT,Allograft rejection (Hallmark),F2
+H_ALLOGRAFT,Allograft rejection (Hallmark),F2R
+H_ALLOGRAFT,Allograft rejection (Hallmark),FAS
+H_ALLOGRAFT,Allograft rejection (Hallmark),FASLG
+H_ALLOGRAFT,Allograft rejection (Hallmark),FCGR2B
+H_ALLOGRAFT,Allograft rejection (Hallmark),FGR
+H_ALLOGRAFT,Allograft rejection (Hallmark),FLNA
+H_ALLOGRAFT,Allograft rejection (Hallmark),FYB1
+H_ALLOGRAFT,Allograft rejection (Hallmark),GALNT1
+H_ALLOGRAFT,Allograft rejection (Hallmark),GBP2
+H_ALLOGRAFT,Allograft rejection (Hallmark),GCNT1
+H_ALLOGRAFT,Allograft rejection (Hallmark),GLMN
+H_ALLOGRAFT,Allograft rejection (Hallmark),GPR65
+H_ALLOGRAFT,Allograft rejection (Hallmark),GZMA
+H_ALLOGRAFT,Allograft rejection (Hallmark),GZMB
+H_ALLOGRAFT,Allograft rejection (Hallmark),HCLS1
+H_ALLOGRAFT,Allograft rejection (Hallmark),HDAC9
+H_ALLOGRAFT,Allograft rejection (Hallmark),HIF1A
+H_ALLOGRAFT,Allograft rejection (Hallmark),HLA-A
+H_ALLOGRAFT,Allograft rejection (Hallmark),HLA-DMA
+H_ALLOGRAFT,Allograft rejection (Hallmark),HLA-DMB
+H_ALLOGRAFT,Allograft rejection (Hallmark),HLA-DOA
+H_ALLOGRAFT,Allograft rejection (Hallmark),HLA-DOB
+H_ALLOGRAFT,Allograft rejection (Hallmark),HLA-DQA1
+H_ALLOGRAFT,Allograft rejection (Hallmark),HLA-DRA
+H_ALLOGRAFT,Allograft rejection (Hallmark),HLA-E
+H_ALLOGRAFT,Allograft rejection (Hallmark),HLA-G
+H_ALLOGRAFT,Allograft rejection (Hallmark),ICAM1
+H_ALLOGRAFT,Allograft rejection (Hallmark),ICOSLG
+H_ALLOGRAFT,Allograft rejection (Hallmark),IFNAR2
+H_ALLOGRAFT,Allograft rejection (Hallmark),IFNG
+H_ALLOGRAFT,Allograft rejection (Hallmark),IFNGR1
+H_ALLOGRAFT,Allograft rejection (Hallmark),IFNGR2
+H_ALLOGRAFT,Allograft rejection (Hallmark),IGSF6
+H_ALLOGRAFT,Allograft rejection (Hallmark),IKBKB
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL10
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL11
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL12A
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL12B
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL12RB1
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL13
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL15
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL16
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL18
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL18RAP
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL1B
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL2
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL27RA
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL2RA
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL2RB
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL2RG
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL4
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL4R
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL6
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL7
+H_ALLOGRAFT,Allograft rejection (Hallmark),IL9
+H_ALLOGRAFT,Allograft rejection (Hallmark),INHBA
+H_ALLOGRAFT,Allograft rejection (Hallmark),INHBB
+H_ALLOGRAFT,Allograft rejection (Hallmark),IRF4
+H_ALLOGRAFT,Allograft rejection (Hallmark),IRF7
+H_ALLOGRAFT,Allograft rejection (Hallmark),IRF8
+H_ALLOGRAFT,Allograft rejection (Hallmark),ITGAL
+H_ALLOGRAFT,Allograft rejection (Hallmark),ITGB2
+H_ALLOGRAFT,Allograft rejection (Hallmark),ITK
+H_ALLOGRAFT,Allograft rejection (Hallmark),JAK2
+H_ALLOGRAFT,Allograft rejection (Hallmark),KLRD1
+H_ALLOGRAFT,Allograft rejection (Hallmark),KRT1
+H_ALLOGRAFT,Allograft rejection (Hallmark),LCK
+H_ALLOGRAFT,Allograft rejection (Hallmark),LCP2
+H_ALLOGRAFT,Allograft rejection (Hallmark),LIF
+H_ALLOGRAFT,Allograft rejection (Hallmark),LTB
+H_ALLOGRAFT,Allograft rejection (Hallmark),LY75
+H_ALLOGRAFT,Allograft rejection (Hallmark),LY86
+H_ALLOGRAFT,Allograft rejection (Hallmark),LYN
+H_ALLOGRAFT,Allograft rejection (Hallmark),MAP3K7
+H_ALLOGRAFT,Allograft rejection (Hallmark),MAP4K1
+H_ALLOGRAFT,Allograft rejection (Hallmark),MBL2
+H_ALLOGRAFT,Allograft rejection (Hallmark),MMP9
+H_ALLOGRAFT,Allograft rejection (Hallmark),MRPL3
+H_ALLOGRAFT,Allograft rejection (Hallmark),MTIF2
+H_ALLOGRAFT,Allograft rejection (Hallmark),NCF4
+H_ALLOGRAFT,Allograft rejection (Hallmark),NCK1
+H_ALLOGRAFT,Allograft rejection (Hallmark),NCR1
+H_ALLOGRAFT,Allograft rejection (Hallmark),NLRP3
+H_ALLOGRAFT,Allograft rejection (Hallmark),NME1
+H_ALLOGRAFT,Allograft rejection (Hallmark),NOS2
+H_ALLOGRAFT,Allograft rejection (Hallmark),NPM1
+H_ALLOGRAFT,Allograft rejection (Hallmark),PF4
+H_ALLOGRAFT,Allograft rejection (Hallmark),PRF1
+H_ALLOGRAFT,Allograft rejection (Hallmark),PRKCB
+H_ALLOGRAFT,Allograft rejection (Hallmark),PRKCG
+H_ALLOGRAFT,Allograft rejection (Hallmark),PSMB10
+H_ALLOGRAFT,Allograft rejection (Hallmark),PTPN6
+H_ALLOGRAFT,Allograft rejection (Hallmark),PTPRC
+H_ALLOGRAFT,Allograft rejection (Hallmark),RARS1
+H_ALLOGRAFT,Allograft rejection (Hallmark),RIPK2
+H_ALLOGRAFT,Allograft rejection (Hallmark),RPL39
+H_ALLOGRAFT,Allograft rejection (Hallmark),RPL3L
+H_ALLOGRAFT,Allograft rejection (Hallmark),RPL9P8
+H_ALLOGRAFT,Allograft rejection (Hallmark),RPS19
+H_ALLOGRAFT,Allograft rejection (Hallmark),RPS3A
+H_ALLOGRAFT,Allograft rejection (Hallmark),RPS9
+H_ALLOGRAFT,Allograft rejection (Hallmark),SIT1
+H_ALLOGRAFT,Allograft rejection (Hallmark),SOCS1
+H_ALLOGRAFT,Allograft rejection (Hallmark),SOCS5
+H_ALLOGRAFT,Allograft rejection (Hallmark),SPI1
+H_ALLOGRAFT,Allograft rejection (Hallmark),SRGN
+H_ALLOGRAFT,Allograft rejection (Hallmark),ST8SIA4
+H_ALLOGRAFT,Allograft rejection (Hallmark),STAB1
+H_ALLOGRAFT,Allograft rejection (Hallmark),STAT1
+H_ALLOGRAFT,Allograft rejection (Hallmark),STAT4
+H_ALLOGRAFT,Allograft rejection (Hallmark),TAP1
+H_ALLOGRAFT,Allograft rejection (Hallmark),TAP2
+H_ALLOGRAFT,Allograft rejection (Hallmark),TAPBP
+H_ALLOGRAFT,Allograft rejection (Hallmark),TGFB1
+H_ALLOGRAFT,Allograft rejection (Hallmark),TGFB2
+H_ALLOGRAFT,Allograft rejection (Hallmark),THY1
+H_ALLOGRAFT,Allograft rejection (Hallmark),TIMP1
+H_ALLOGRAFT,Allograft rejection (Hallmark),TLR1
+H_ALLOGRAFT,Allograft rejection (Hallmark),TLR2
+H_ALLOGRAFT,Allograft rejection (Hallmark),TLR3
+H_ALLOGRAFT,Allograft rejection (Hallmark),TLR6
+H_ALLOGRAFT,Allograft rejection (Hallmark),TNF
+H_ALLOGRAFT,Allograft rejection (Hallmark),TPD52
+H_ALLOGRAFT,Allograft rejection (Hallmark),TRAF2
+H_ALLOGRAFT,Allograft rejection (Hallmark),TRAT1
+H_ALLOGRAFT,Allograft rejection (Hallmark),UBE2D1
+H_ALLOGRAFT,Allograft rejection (Hallmark),UBE2N
+H_ALLOGRAFT,Allograft rejection (Hallmark),WARS1
+H_ALLOGRAFT,Allograft rejection (Hallmark),WAS
+H_ALLOGRAFT,Allograft rejection (Hallmark),ZAP70
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ABCB1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ADAM19
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),AGER
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),AHCY
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),AHNAK
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),AHR
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ALCAM
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),AMACR
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ANXA4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),APLP1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ARL4A
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),BATF
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),BATF3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),BCL2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),BCL2L1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),BHLHE40
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),BMP2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),BMPR2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CA2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CAPG
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CAPN3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CASP3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CCND2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CCND3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CCNE1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CCR4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CD44
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CD48
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CD79B
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CD81
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CD83
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CD86
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CDC42SE2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CDC6
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CDCP1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CDKN1C
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CISH
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CKAP4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),COCH
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),COL6A1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CSF1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CSF2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CST7
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CTLA4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CTSZ
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CXCL10
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),CYFIP1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),DCPS
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),DENND5A
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),DHRS3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),DRC1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ECM1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),EEF1AKMT1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),EMP1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ENO3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ENPP1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),EOMES
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ETFBKMT
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ETV4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),F2RL2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),FAH
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),FGL2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),FLT3LG
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),FURIN
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GABARAPL1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GADD45B
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GALM
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GATA1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GBP4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GLIPR2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GPR65
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GPR83
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GPX4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GSTO1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),GUCY1B1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),HIPK2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),HK2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),HOPX
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),HUWE1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),HYCC2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ICOS
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IFITM3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IFNGR1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IGF1R
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IGF2R
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IKZF2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IKZF4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL10
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL10RA
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL13
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL18R1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL1R2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL1RL1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL2RA
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL2RB
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL3RA
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IL4R
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IRF4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IRF6
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),IRF8
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ITGA6
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ITGAE
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ITGAV
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ITIH5
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),KLF6
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),LCLAT1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),LIF
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),LRIG1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),LRRC8C
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),LTB
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),MAFF
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),MAP3K8
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),MAP6
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),MAPKAPK2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),MUC1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),MXD1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),MYC
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),MYO1C
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),MYO1E
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),NCOA3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),NCS1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),NDRG1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),NFIL3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),NFKBIZ
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),NOP2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),NRP1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),NT5E
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ODC1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),P2RX4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),P4HA1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PDCD2L
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PENK
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PHLDA1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PHTF2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PIM1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PLAGL1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PLEC
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PLIN2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PLPP1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PLSCR1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PNP
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),POU2F1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PRAF2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PRKCH
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PRNP
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PTCH1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PTGER2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PTH1R
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PTRH2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),PUS1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),RABGAP1L
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),RGS16
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),RHOB
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),RHOH
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),RNH1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),RORA
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),RRAGD
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),S100A1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SCN9A
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SELL
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SELP
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SERPINB6
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SERPINC1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SH3BGRL2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SHE
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SLC1A5
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SLC29A2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SLC2A3
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SLC39A8
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SMPDL3A
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SNX14
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SNX9
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SOCS1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SOCS2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SPP1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SPRED2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SPRY4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),ST3GAL4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SWAP70
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SYNGR2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),SYT11
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TGM2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TIAM1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TLR7
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TNFRSF18
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TNFRSF1B
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TNFRSF21
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TNFRSF4
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TNFRSF8
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TNFRSF9
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TNFSF10
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TNFSF11
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TRAF1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TTC39B
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),TWSG1
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),UCK2
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),UMPS
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),WLS
+H_IL2_STAT5,IL-2/STAT5 signaling (Hallmark),XBP1
+H_IFNG,IFN-γ response (Hallmark),ADAR
+H_IFNG,IFN-γ response (Hallmark),APOL6
+H_IFNG,IFN-γ response (Hallmark),ARID5B
+H_IFNG,IFN-γ response (Hallmark),ARL4A
+H_IFNG,IFN-γ response (Hallmark),AUTS2
+H_IFNG,IFN-γ response (Hallmark),B2M
+H_IFNG,IFN-γ response (Hallmark),BANK1
+H_IFNG,IFN-γ response (Hallmark),BATF2
+H_IFNG,IFN-γ response (Hallmark),BPGM
+H_IFNG,IFN-γ response (Hallmark),BST2
+H_IFNG,IFN-γ response (Hallmark),BTG1
+H_IFNG,IFN-γ response (Hallmark),C1R
+H_IFNG,IFN-γ response (Hallmark),C1S
+H_IFNG,IFN-γ response (Hallmark),CASP1
+H_IFNG,IFN-γ response (Hallmark),CASP3
+H_IFNG,IFN-γ response (Hallmark),CASP4
+H_IFNG,IFN-γ response (Hallmark),CASP7
+H_IFNG,IFN-γ response (Hallmark),CASP8
+H_IFNG,IFN-γ response (Hallmark),CCL2
+H_IFNG,IFN-γ response (Hallmark),CCL5
+H_IFNG,IFN-γ response (Hallmark),CCL7
+H_IFNG,IFN-γ response (Hallmark),CD274
+H_IFNG,IFN-γ response (Hallmark),CD38
+H_IFNG,IFN-γ response (Hallmark),CD40
+H_IFNG,IFN-γ response (Hallmark),CD69
+H_IFNG,IFN-γ response (Hallmark),CD74
+H_IFNG,IFN-γ response (Hallmark),CD86
+H_IFNG,IFN-γ response (Hallmark),CDKN1A
+H_IFNG,IFN-γ response (Hallmark),CFB
+H_IFNG,IFN-γ response (Hallmark),CFH
+H_IFNG,IFN-γ response (Hallmark),CIITA
+H_IFNG,IFN-γ response (Hallmark),CMKLR1
+H_IFNG,IFN-γ response (Hallmark),CMPK2
+H_IFNG,IFN-γ response (Hallmark),CMTR1
+H_IFNG,IFN-γ response (Hallmark),CSF2RB
+H_IFNG,IFN-γ response (Hallmark),CXCL10
+H_IFNG,IFN-γ response (Hallmark),CXCL11
+H_IFNG,IFN-γ response (Hallmark),CXCL9
+H_IFNG,IFN-γ response (Hallmark),DDX60
+H_IFNG,IFN-γ response (Hallmark),DHX58
+H_IFNG,IFN-γ response (Hallmark),EIF2AK2
+H_IFNG,IFN-γ response (Hallmark),EIF4E3
+H_IFNG,IFN-γ response (Hallmark),EPSTI1
+H_IFNG,IFN-γ response (Hallmark),FAS
+H_IFNG,IFN-γ response (Hallmark),FCGR1A
+H_IFNG,IFN-γ response (Hallmark),FGL2
+H_IFNG,IFN-γ response (Hallmark),FPR1
+H_IFNG,IFN-γ response (Hallmark),GBP4
+H_IFNG,IFN-γ response (Hallmark),GBP6
+H_IFNG,IFN-γ response (Hallmark),GCH1
+H_IFNG,IFN-γ response (Hallmark),GPR18
+H_IFNG,IFN-γ response (Hallmark),GZMA
+H_IFNG,IFN-γ response (Hallmark),HELZ2
+H_IFNG,IFN-γ response (Hallmark),HERC6
+H_IFNG,IFN-γ response (Hallmark),HIF1A
+H_IFNG,IFN-γ response (Hallmark),HLA-A
+H_IFNG,IFN-γ response (Hallmark),HLA-B
+H_IFNG,IFN-γ response (Hallmark),HLA-DMA
+H_IFNG,IFN-γ response (Hallmark),HLA-DQA1
+H_IFNG,IFN-γ response (Hallmark),HLA-DRB1
+H_IFNG,IFN-γ response (Hallmark),HLA-G
+H_IFNG,IFN-γ response (Hallmark),ICAM1
+H_IFNG,IFN-γ response (Hallmark),IDO1
+H_IFNG,IFN-γ response (Hallmark),IFI27
+H_IFNG,IFN-γ response (Hallmark),IFI30
+H_IFNG,IFN-γ response (Hallmark),IFI35
+H_IFNG,IFN-γ response (Hallmark),IFI44
+H_IFNG,IFN-γ response (Hallmark),IFI44L
+H_IFNG,IFN-γ response (Hallmark),IFIH1
+H_IFNG,IFN-γ response (Hallmark),IFIT1
+H_IFNG,IFN-γ response (Hallmark),IFIT2
+H_IFNG,IFN-γ response (Hallmark),IFIT3
+H_IFNG,IFN-γ response (Hallmark),IFITM2
+H_IFNG,IFN-γ response (Hallmark),IFITM3
+H_IFNG,IFN-γ response (Hallmark),IFNAR2
+H_IFNG,IFN-γ response (Hallmark),IL10RA
+H_IFNG,IFN-γ response (Hallmark),IL15
+H_IFNG,IFN-γ response (Hallmark),IL15RA
+H_IFNG,IFN-γ response (Hallmark),IL18BP
+H_IFNG,IFN-γ response (Hallmark),IL2RB
+H_IFNG,IFN-γ response (Hallmark),IL4R
+H_IFNG,IFN-γ response (Hallmark),IL6
+H_IFNG,IFN-γ response (Hallmark),IL7
+H_IFNG,IFN-γ response (Hallmark),IRF1
+H_IFNG,IFN-γ response (Hallmark),IRF2
+H_IFNG,IFN-γ response (Hallmark),IRF4
+H_IFNG,IFN-γ response (Hallmark),IRF5
+H_IFNG,IFN-γ response (Hallmark),IRF7
+H_IFNG,IFN-γ response (Hallmark),IRF8
+H_IFNG,IFN-γ response (Hallmark),IRF9
+H_IFNG,IFN-γ response (Hallmark),ISG15
+H_IFNG,IFN-γ response (Hallmark),ISG20
+H_IFNG,IFN-γ response (Hallmark),ISOC1
+H_IFNG,IFN-γ response (Hallmark),ITGB7
+H_IFNG,IFN-γ response (Hallmark),JAK2
+H_IFNG,IFN-γ response (Hallmark),KLRK1
+H_IFNG,IFN-γ response (Hallmark),LAP3
+H_IFNG,IFN-γ response (Hallmark),LATS2
+H_IFNG,IFN-γ response (Hallmark),LCP2
+H_IFNG,IFN-γ response (Hallmark),LGALS3BP
+H_IFNG,IFN-γ response (Hallmark),LY6E
+H_IFNG,IFN-γ response (Hallmark),LYSMD2
+H_IFNG,IFN-γ response (Hallmark),MARCHF1
+H_IFNG,IFN-γ response (Hallmark),MT2A
+H_IFNG,IFN-γ response (Hallmark),MTHFD2
+H_IFNG,IFN-γ response (Hallmark),MVP
+H_IFNG,IFN-γ response (Hallmark),MX1
+H_IFNG,IFN-γ response (Hallmark),MX2
+H_IFNG,IFN-γ response (Hallmark),MYD88
+H_IFNG,IFN-γ response (Hallmark),NAMPT
+H_IFNG,IFN-γ response (Hallmark),NCOA3
+H_IFNG,IFN-γ response (Hallmark),NFKB1
+H_IFNG,IFN-γ response (Hallmark),NFKBIA
+H_IFNG,IFN-γ response (Hallmark),NLRC5
+H_IFNG,IFN-γ response (Hallmark),NMI
+H_IFNG,IFN-γ response (Hallmark),NOD1
+H_IFNG,IFN-γ response (Hallmark),NUP93
+H_IFNG,IFN-γ response (Hallmark),OAS2
+H_IFNG,IFN-γ response (Hallmark),OAS3
+H_IFNG,IFN-γ response (Hallmark),OASL
+H_IFNG,IFN-γ response (Hallmark),OGFR
+H_IFNG,IFN-γ response (Hallmark),P2RY14
+H_IFNG,IFN-γ response (Hallmark),PARP12
+H_IFNG,IFN-γ response (Hallmark),PARP14
+H_IFNG,IFN-γ response (Hallmark),PDE4B
+H_IFNG,IFN-γ response (Hallmark),PELI1
+H_IFNG,IFN-γ response (Hallmark),PFKP
+H_IFNG,IFN-γ response (Hallmark),PIM1
+H_IFNG,IFN-γ response (Hallmark),PLA2G4A
+H_IFNG,IFN-γ response (Hallmark),PLSCR1
+H_IFNG,IFN-γ response (Hallmark),PML
+H_IFNG,IFN-γ response (Hallmark),PNP
+H_IFNG,IFN-γ response (Hallmark),PNPT1
+H_IFNG,IFN-γ response (Hallmark),PSMA2
+H_IFNG,IFN-γ response (Hallmark),PSMA3
+H_IFNG,IFN-γ response (Hallmark),PSMB10
+H_IFNG,IFN-γ response (Hallmark),PSMB2
+H_IFNG,IFN-γ response (Hallmark),PSMB8
+H_IFNG,IFN-γ response (Hallmark),PSMB9
+H_IFNG,IFN-γ response (Hallmark),PSME1
+H_IFNG,IFN-γ response (Hallmark),PSME2
+H_IFNG,IFN-γ response (Hallmark),PTGS2
+H_IFNG,IFN-γ response (Hallmark),PTPN1
+H_IFNG,IFN-γ response (Hallmark),PTPN2
+H_IFNG,IFN-γ response (Hallmark),PTPN6
+H_IFNG,IFN-γ response (Hallmark),RAPGEF6
+H_IFNG,IFN-γ response (Hallmark),RBCK1
+H_IFNG,IFN-γ response (Hallmark),RIGI
+H_IFNG,IFN-γ response (Hallmark),RIPK1
+H_IFNG,IFN-γ response (Hallmark),RIPK2
+H_IFNG,IFN-γ response (Hallmark),RNF213
+H_IFNG,IFN-γ response (Hallmark),RNF31
+H_IFNG,IFN-γ response (Hallmark),RSAD2
+H_IFNG,IFN-γ response (Hallmark),RTP4
+H_IFNG,IFN-γ response (Hallmark),SAMD9L
+H_IFNG,IFN-γ response (Hallmark),SAMHD1
+H_IFNG,IFN-γ response (Hallmark),SECTM1
+H_IFNG,IFN-γ response (Hallmark),SELP
+H_IFNG,IFN-γ response (Hallmark),SERPING1
+H_IFNG,IFN-γ response (Hallmark),SLAMF7
+H_IFNG,IFN-γ response (Hallmark),SLC25A28
+H_IFNG,IFN-γ response (Hallmark),SOCS1
+H_IFNG,IFN-γ response (Hallmark),SOCS3
+H_IFNG,IFN-γ response (Hallmark),SOD2
+H_IFNG,IFN-γ response (Hallmark),SP110
+H_IFNG,IFN-γ response (Hallmark),SPPL2A
+H_IFNG,IFN-γ response (Hallmark),SRI
+H_IFNG,IFN-γ response (Hallmark),SSPN
+H_IFNG,IFN-γ response (Hallmark),ST3GAL5
+H_IFNG,IFN-γ response (Hallmark),ST8SIA4
+H_IFNG,IFN-γ response (Hallmark),STAT1
+H_IFNG,IFN-γ response (Hallmark),STAT2
+H_IFNG,IFN-γ response (Hallmark),STAT3
+H_IFNG,IFN-γ response (Hallmark),STAT4
+H_IFNG,IFN-γ response (Hallmark),TAP1
+H_IFNG,IFN-γ response (Hallmark),TAPBP
+H_IFNG,IFN-γ response (Hallmark),TDRD7
+H_IFNG,IFN-γ response (Hallmark),TMT1B
+H_IFNG,IFN-γ response (Hallmark),TNFAIP2
+H_IFNG,IFN-γ response (Hallmark),TNFAIP3
+H_IFNG,IFN-γ response (Hallmark),TNFAIP6
+H_IFNG,IFN-γ response (Hallmark),TNFSF10
+H_IFNG,IFN-γ response (Hallmark),TOR1B
+H_IFNG,IFN-γ response (Hallmark),TRAFD1
+H_IFNG,IFN-γ response (Hallmark),TRIM14
+H_IFNG,IFN-γ response (Hallmark),TRIM21
+H_IFNG,IFN-γ response (Hallmark),TRIM25
+H_IFNG,IFN-γ response (Hallmark),TRIM26
+H_IFNG,IFN-γ response (Hallmark),TXNIP
+H_IFNG,IFN-γ response (Hallmark),UBE2L6
+H_IFNG,IFN-γ response (Hallmark),UPP1
+H_IFNG,IFN-γ response (Hallmark),USP18
+H_IFNG,IFN-γ response (Hallmark),VAMP5
+H_IFNG,IFN-γ response (Hallmark),VAMP8
+H_IFNG,IFN-γ response (Hallmark),VCAM1
+H_IFNG,IFN-γ response (Hallmark),WARS1
+H_IFNG,IFN-γ response (Hallmark),XAF1
+H_IFNG,IFN-γ response (Hallmark),XCL1
+H_IFNG,IFN-γ response (Hallmark),ZBP1
+H_IFNG,IFN-γ response (Hallmark),ZNFX1
+GO_TCELL_ACT,T cell activation (GO:0042110),ABL1
+GO_TCELL_ACT,T cell activation (GO:0042110),ABL2
+GO_TCELL_ACT,T cell activation (GO:0042110),ACTB
+GO_TCELL_ACT,T cell activation (GO:0042110),ACTL6A
+GO_TCELL_ACT,T cell activation (GO:0042110),ACTL6B
+GO_TCELL_ACT,T cell activation (GO:0042110),ADA
+GO_TCELL_ACT,T cell activation (GO:0042110),ADAM17
+GO_TCELL_ACT,T cell activation (GO:0042110),ADAM8
+GO_TCELL_ACT,T cell activation (GO:0042110),ADORA2A
+GO_TCELL_ACT,T cell activation (GO:0042110),AGER
+GO_TCELL_ACT,T cell activation (GO:0042110),AIF1
+GO_TCELL_ACT,T cell activation (GO:0042110),AIRE
+GO_TCELL_ACT,T cell activation (GO:0042110),AKT1
+GO_TCELL_ACT,T cell activation (GO:0042110),ALKBH5
+GO_TCELL_ACT,T cell activation (GO:0042110),AMBRA1
+GO_TCELL_ACT,T cell activation (GO:0042110),ANXA1
+GO_TCELL_ACT,T cell activation (GO:0042110),AP3B1
+GO_TCELL_ACT,T cell activation (GO:0042110),AP3D1
+GO_TCELL_ACT,T cell activation (GO:0042110),APBB1IP
+GO_TCELL_ACT,T cell activation (GO:0042110),ARG1
+GO_TCELL_ACT,T cell activation (GO:0042110),ARG2
+GO_TCELL_ACT,T cell activation (GO:0042110),ARID1A
+GO_TCELL_ACT,T cell activation (GO:0042110),ARID1B
+GO_TCELL_ACT,T cell activation (GO:0042110),ARID2
+GO_TCELL_ACT,T cell activation (GO:0042110),ARMC5
+GO_TCELL_ACT,T cell activation (GO:0042110),ASCL2
+GO_TCELL_ACT,T cell activation (GO:0042110),ATF2
+GO_TCELL_ACT,T cell activation (GO:0042110),ATG5
+GO_TCELL_ACT,T cell activation (GO:0042110),ATP7A
+GO_TCELL_ACT,T cell activation (GO:0042110),AZI2
+GO_TCELL_ACT,T cell activation (GO:0042110),B2M
+GO_TCELL_ACT,T cell activation (GO:0042110),BAD
+GO_TCELL_ACT,T cell activation (GO:0042110),BAG6
+GO_TCELL_ACT,T cell activation (GO:0042110),BATF
+GO_TCELL_ACT,T cell activation (GO:0042110),BAX
+GO_TCELL_ACT,T cell activation (GO:0042110),BCL10
+GO_TCELL_ACT,T cell activation (GO:0042110),BCL11B
+GO_TCELL_ACT,T cell activation (GO:0042110),BCL2
+GO_TCELL_ACT,T cell activation (GO:0042110),BCL3
+GO_TCELL_ACT,T cell activation (GO:0042110),BCL6
+GO_TCELL_ACT,T cell activation (GO:0042110),BID
+GO_TCELL_ACT,T cell activation (GO:0042110),BMI1
+GO_TCELL_ACT,T cell activation (GO:0042110),BMP4
+GO_TCELL_ACT,T cell activation (GO:0042110),BRAF
+GO_TCELL_ACT,T cell activation (GO:0042110),BRD2
+GO_TCELL_ACT,T cell activation (GO:0042110),BRD4
+GO_TCELL_ACT,T cell activation (GO:0042110),BRD7
+GO_TCELL_ACT,T cell activation (GO:0042110),BTLA
+GO_TCELL_ACT,T cell activation (GO:0042110),BTN2A2
+GO_TCELL_ACT,T cell activation (GO:0042110),BTN3A1
+GO_TCELL_ACT,T cell activation (GO:0042110),BTNL2
+GO_TCELL_ACT,T cell activation (GO:0042110),CADM1
+GO_TCELL_ACT,T cell activation (GO:0042110),CAMK4
+GO_TCELL_ACT,T cell activation (GO:0042110),CARD11
+GO_TCELL_ACT,T cell activation (GO:0042110),CASP3
+GO_TCELL_ACT,T cell activation (GO:0042110),CASP8
+GO_TCELL_ACT,T cell activation (GO:0042110),CAV1
+GO_TCELL_ACT,T cell activation (GO:0042110),CBFB
+GO_TCELL_ACT,T cell activation (GO:0042110),CBLB
+GO_TCELL_ACT,T cell activation (GO:0042110),CCDC88B
+GO_TCELL_ACT,T cell activation (GO:0042110),CCL19
+GO_TCELL_ACT,T cell activation (GO:0042110),CCL2
+GO_TCELL_ACT,T cell activation (GO:0042110),CCL21
+GO_TCELL_ACT,T cell activation (GO:0042110),CCL5
+GO_TCELL_ACT,T cell activation (GO:0042110),CCND3
+GO_TCELL_ACT,T cell activation (GO:0042110),CCR2
+GO_TCELL_ACT,T cell activation (GO:0042110),CCR6
+GO_TCELL_ACT,T cell activation (GO:0042110),CCR7
+GO_TCELL_ACT,T cell activation (GO:0042110),CCR9
+GO_TCELL_ACT,T cell activation (GO:0042110),CD151
+GO_TCELL_ACT,T cell activation (GO:0042110),CD160
+GO_TCELL_ACT,T cell activation (GO:0042110),CD1C
+GO_TCELL_ACT,T cell activation (GO:0042110),CD1D
+GO_TCELL_ACT,T cell activation (GO:0042110),CD2
+GO_TCELL_ACT,T cell activation (GO:0042110),CD209
+GO_TCELL_ACT,T cell activation (GO:0042110),CD24
+GO_TCELL_ACT,T cell activation (GO:0042110),CD247
+GO_TCELL_ACT,T cell activation (GO:0042110),CD27
+GO_TCELL_ACT,T cell activation (GO:0042110),CD274
+GO_TCELL_ACT,T cell activation (GO:0042110),CD276
+GO_TCELL_ACT,T cell activation (GO:0042110),CD28
+GO_TCELL_ACT,T cell activation (GO:0042110),CD300A
+GO_TCELL_ACT,T cell activation (GO:0042110),CD37
+GO_TCELL_ACT,T cell activation (GO:0042110),CD3D
+GO_TCELL_ACT,T cell activation (GO:0042110),CD3E
+GO_TCELL_ACT,T cell activation (GO:0042110),CD3G
+GO_TCELL_ACT,T cell activation (GO:0042110),CD4
+GO_TCELL_ACT,T cell activation (GO:0042110),CD40LG
+GO_TCELL_ACT,T cell activation (GO:0042110),CD44
+GO_TCELL_ACT,T cell activation (GO:0042110),CD46
+GO_TCELL_ACT,T cell activation (GO:0042110),CD47
+GO_TCELL_ACT,T cell activation (GO:0042110),CD5
+GO_TCELL_ACT,T cell activation (GO:0042110),CD55
+GO_TCELL_ACT,T cell activation (GO:0042110),CD6
+GO_TCELL_ACT,T cell activation (GO:0042110),CD69
+GO_TCELL_ACT,T cell activation (GO:0042110),CD7
+GO_TCELL_ACT,T cell activation (GO:0042110),CD70
+GO_TCELL_ACT,T cell activation (GO:0042110),CD74
+GO_TCELL_ACT,T cell activation (GO:0042110),CD80
+GO_TCELL_ACT,T cell activation (GO:0042110),CD81
+GO_TCELL_ACT,T cell activation (GO:0042110),CD83
+GO_TCELL_ACT,T cell activation (GO:0042110),CD84
+GO_TCELL_ACT,T cell activation (GO:0042110),CD86
+GO_TCELL_ACT,T cell activation (GO:0042110),CD8A
+GO_TCELL_ACT,T cell activation (GO:0042110),CD8B
+GO_TCELL_ACT,T cell activation (GO:0042110),CDH26
+GO_TCELL_ACT,T cell activation (GO:0042110),CDK6
+GO_TCELL_ACT,T cell activation (GO:0042110),CDKN2A
+GO_TCELL_ACT,T cell activation (GO:0042110),CEACAM1
+GO_TCELL_ACT,T cell activation (GO:0042110),CEACAM21
+GO_TCELL_ACT,T cell activation (GO:0042110),CEBPB
+GO_TCELL_ACT,T cell activation (GO:0042110),CGAS
+GO_TCELL_ACT,T cell activation (GO:0042110),CHD7
+GO_TCELL_ACT,T cell activation (GO:0042110),CLC
+GO_TCELL_ACT,T cell activation (GO:0042110),CLEC2B
+GO_TCELL_ACT,T cell activation (GO:0042110),CLEC4A
+GO_TCELL_ACT,T cell activation (GO:0042110),CLEC4D
+GO_TCELL_ACT,T cell activation (GO:0042110),CLEC4E
+GO_TCELL_ACT,T cell activation (GO:0042110),CLEC4G
+GO_TCELL_ACT,T cell activation (GO:0042110),CLEC7A
+GO_TCELL_ACT,T cell activation (GO:0042110),CLECL1P
+GO_TCELL_ACT,T cell activation (GO:0042110),CLPTM1
+GO_TCELL_ACT,T cell activation (GO:0042110),CORO1A
+GO_TCELL_ACT,T cell activation (GO:0042110),CR1
+GO_TCELL_ACT,T cell activation (GO:0042110),CRACR2A
+GO_TCELL_ACT,T cell activation (GO:0042110),CRTAM
+GO_TCELL_ACT,T cell activation (GO:0042110),CSK
+GO_TCELL_ACT,T cell activation (GO:0042110),CTLA4
+GO_TCELL_ACT,T cell activation (GO:0042110),CTNNB1
+GO_TCELL_ACT,T cell activation (GO:0042110),CTPS1
+GO_TCELL_ACT,T cell activation (GO:0042110),CTSG
+GO_TCELL_ACT,T cell activation (GO:0042110),CTSL
+GO_TCELL_ACT,T cell activation (GO:0042110),CUL4A
+GO_TCELL_ACT,T cell activation (GO:0042110),CXADR
+GO_TCELL_ACT,T cell activation (GO:0042110),CYLD
+GO_TCELL_ACT,T cell activation (GO:0042110),CYP26B1
+GO_TCELL_ACT,T cell activation (GO:0042110),CYRIB
+GO_TCELL_ACT,T cell activation (GO:0042110),DAPL1
+GO_TCELL_ACT,T cell activation (GO:0042110),DCAF12
+GO_TCELL_ACT,T cell activation (GO:0042110),DDOST
+GO_TCELL_ACT,T cell activation (GO:0042110),DHPS
+GO_TCELL_ACT,T cell activation (GO:0042110),DLG1
+GO_TCELL_ACT,T cell activation (GO:0042110),DLG5
+GO_TCELL_ACT,T cell activation (GO:0042110),DLL4
+GO_TCELL_ACT,T cell activation (GO:0042110),DNAJA3
+GO_TCELL_ACT,T cell activation (GO:0042110),DOCK2
+GO_TCELL_ACT,T cell activation (GO:0042110),DOCK8
+GO_TCELL_ACT,T cell activation (GO:0042110),DPP4
+GO_TCELL_ACT,T cell activation (GO:0042110),DROSHA
+GO_TCELL_ACT,T cell activation (GO:0042110),DTX1
+GO_TCELL_ACT,T cell activation (GO:0042110),DUSP10
+GO_TCELL_ACT,T cell activation (GO:0042110),DUSP22
+GO_TCELL_ACT,T cell activation (GO:0042110),DUSP3
+GO_TCELL_ACT,T cell activation (GO:0042110),EBI3
+GO_TCELL_ACT,T cell activation (GO:0042110),EFNB1
+GO_TCELL_ACT,T cell activation (GO:0042110),EFNB2
+GO_TCELL_ACT,T cell activation (GO:0042110),EFNB3
+GO_TCELL_ACT,T cell activation (GO:0042110),EGR1
+GO_TCELL_ACT,T cell activation (GO:0042110),EGR3
+GO_TCELL_ACT,T cell activation (GO:0042110),EIF2AK4
+GO_TCELL_ACT,T cell activation (GO:0042110),ELF4
+GO_TCELL_ACT,T cell activation (GO:0042110),ENTPD7
+GO_TCELL_ACT,T cell activation (GO:0042110),EOMES
+GO_TCELL_ACT,T cell activation (GO:0042110),EP300
+GO_TCELL_ACT,T cell activation (GO:0042110),EPO
+GO_TCELL_ACT,T cell activation (GO:0042110),ERBB2
+GO_TCELL_ACT,T cell activation (GO:0042110),F2RL1
+GO_TCELL_ACT,T cell activation (GO:0042110),FADD
+GO_TCELL_ACT,T cell activation (GO:0042110),FANCA
+GO_TCELL_ACT,T cell activation (GO:0042110),FANCD2
+GO_TCELL_ACT,T cell activation (GO:0042110),FBXO38
+GO_TCELL_ACT,T cell activation (GO:0042110),FCER1G
+GO_TCELL_ACT,T cell activation (GO:0042110),FCGR2B
+GO_TCELL_ACT,T cell activation (GO:0042110),FCHO1
+GO_TCELL_ACT,T cell activation (GO:0042110),FGL1
+GO_TCELL_ACT,T cell activation (GO:0042110),FGL2
+GO_TCELL_ACT,T cell activation (GO:0042110),FKBP1A
+GO_TCELL_ACT,T cell activation (GO:0042110),FKBP1B
+GO_TCELL_ACT,T cell activation (GO:0042110),FLOT2
+GO_TCELL_ACT,T cell activation (GO:0042110),FOSL2
+GO_TCELL_ACT,T cell activation (GO:0042110),FOXJ1
+GO_TCELL_ACT,T cell activation (GO:0042110),FOXN1
+GO_TCELL_ACT,T cell activation (GO:0042110),FOXO3
+GO_TCELL_ACT,T cell activation (GO:0042110),FOXP1
+GO_TCELL_ACT,T cell activation (GO:0042110),FOXP3
+GO_TCELL_ACT,T cell activation (GO:0042110),FUT7
+GO_TCELL_ACT,T cell activation (GO:0042110),FYN
+GO_TCELL_ACT,T cell activation (GO:0042110),FZD5
+GO_TCELL_ACT,T cell activation (GO:0042110),FZD7
+GO_TCELL_ACT,T cell activation (GO:0042110),FZD8
+GO_TCELL_ACT,T cell activation (GO:0042110),GATA3
+GO_TCELL_ACT,T cell activation (GO:0042110),GBA1
+GO_TCELL_ACT,T cell activation (GO:0042110),GLI2
+GO_TCELL_ACT,T cell activation (GO:0042110),GLI3
+GO_TCELL_ACT,T cell activation (GO:0042110),GLMN
+GO_TCELL_ACT,T cell activation (GO:0042110),GNRH1
+GO_TCELL_ACT,T cell activation (GO:0042110),GPAM
+GO_TCELL_ACT,T cell activation (GO:0042110),GPNMB
+GO_TCELL_ACT,T cell activation (GO:0042110),GPR18
+GO_TCELL_ACT,T cell activation (GO:0042110),GPR183
+GO_TCELL_ACT,T cell activation (GO:0042110),GPR65
+GO_TCELL_ACT,T cell activation (GO:0042110),GPR89A
+GO_TCELL_ACT,T cell activation (GO:0042110),GPR89B
+GO_TCELL_ACT,T cell activation (GO:0042110),GRB2
+GO_TCELL_ACT,T cell activation (GO:0042110),GSN
+GO_TCELL_ACT,T cell activation (GO:0042110),HAVCR2
+GO_TCELL_ACT,T cell activation (GO:0042110),HES1
+GO_TCELL_ACT,T cell activation (GO:0042110),HFE
+GO_TCELL_ACT,T cell activation (GO:0042110),HHLA2
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-A
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DMA
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DMB
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DOA
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DOB
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DPA1
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DPB1
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DQA1
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DQA2
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DQB1
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DQB2
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DRA
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DRB1
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DRB3
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DRB4
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-DRB5
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-E
+GO_TCELL_ACT,T cell activation (GO:0042110),HLA-G
+GO_TCELL_ACT,T cell activation (GO:0042110),HLX
+GO_TCELL_ACT,T cell activation (GO:0042110),HMGB1
+GO_TCELL_ACT,T cell activation (GO:0042110),HSH2D
+GO_TCELL_ACT,T cell activation (GO:0042110),HSPD1
+GO_TCELL_ACT,T cell activation (GO:0042110),HSPH1
+GO_TCELL_ACT,T cell activation (GO:0042110),ICAM1
+GO_TCELL_ACT,T cell activation (GO:0042110),ICOS
+GO_TCELL_ACT,T cell activation (GO:0042110),ICOSLG
+GO_TCELL_ACT,T cell activation (GO:0042110),IDO1
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA10
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA13
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA14
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA16
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA17
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA2
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA21
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA4
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA5
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA6
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA7
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNA8
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNB1
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNE
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNG
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNK
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNL1
+GO_TCELL_ACT,T cell activation (GO:0042110),IFNW1
+GO_TCELL_ACT,T cell activation (GO:0042110),IGF1
+GO_TCELL_ACT,T cell activation (GO:0042110),IGF2
+GO_TCELL_ACT,T cell activation (GO:0042110),IGFBP2
+GO_TCELL_ACT,T cell activation (GO:0042110),IHH
+GO_TCELL_ACT,T cell activation (GO:0042110),IKZF3
+GO_TCELL_ACT,T cell activation (GO:0042110),IL10
+GO_TCELL_ACT,T cell activation (GO:0042110),IL12A
+GO_TCELL_ACT,T cell activation (GO:0042110),IL12B
+GO_TCELL_ACT,T cell activation (GO:0042110),IL12RB1
+GO_TCELL_ACT,T cell activation (GO:0042110),IL15
+GO_TCELL_ACT,T cell activation (GO:0042110),IL18
+GO_TCELL_ACT,T cell activation (GO:0042110),IL18R1
+GO_TCELL_ACT,T cell activation (GO:0042110),IL1A
+GO_TCELL_ACT,T cell activation (GO:0042110),IL1B
+GO_TCELL_ACT,T cell activation (GO:0042110),IL1RL2
+GO_TCELL_ACT,T cell activation (GO:0042110),IL2
+GO_TCELL_ACT,T cell activation (GO:0042110),IL20RB
+GO_TCELL_ACT,T cell activation (GO:0042110),IL21
+GO_TCELL_ACT,T cell activation (GO:0042110),IL23A
+GO_TCELL_ACT,T cell activation (GO:0042110),IL23R
+GO_TCELL_ACT,T cell activation (GO:0042110),IL27
+GO_TCELL_ACT,T cell activation (GO:0042110),IL2RA
+GO_TCELL_ACT,T cell activation (GO:0042110),IL2RG
+GO_TCELL_ACT,T cell activation (GO:0042110),IL36B
+GO_TCELL_ACT,T cell activation (GO:0042110),IL4
+GO_TCELL_ACT,T cell activation (GO:0042110),IL4I1
+GO_TCELL_ACT,T cell activation (GO:0042110),IL4R
+GO_TCELL_ACT,T cell activation (GO:0042110),IL6
+GO_TCELL_ACT,T cell activation (GO:0042110),IL6R
+GO_TCELL_ACT,T cell activation (GO:0042110),IL6ST
+GO_TCELL_ACT,T cell activation (GO:0042110),IL7
+GO_TCELL_ACT,T cell activation (GO:0042110),IL7R
+GO_TCELL_ACT,T cell activation (GO:0042110),ILDR2
+GO_TCELL_ACT,T cell activation (GO:0042110),INS
+GO_TCELL_ACT,T cell activation (GO:0042110),IRF1
+GO_TCELL_ACT,T cell activation (GO:0042110),IRF4
+GO_TCELL_ACT,T cell activation (GO:0042110),ITCH
+GO_TCELL_ACT,T cell activation (GO:0042110),ITGAL
+GO_TCELL_ACT,T cell activation (GO:0042110),ITK
+GO_TCELL_ACT,T cell activation (GO:0042110),ITPKB
+GO_TCELL_ACT,T cell activation (GO:0042110),ITPRIPL1
+GO_TCELL_ACT,T cell activation (GO:0042110),JAG2
+GO_TCELL_ACT,T cell activation (GO:0042110),JAK1
+GO_TCELL_ACT,T cell activation (GO:0042110),JAK2
+GO_TCELL_ACT,T cell activation (GO:0042110),JAK3
+GO_TCELL_ACT,T cell activation (GO:0042110),JAML
+GO_TCELL_ACT,T cell activation (GO:0042110),JMJD6
+GO_TCELL_ACT,T cell activation (GO:0042110),JUNB
+GO_TCELL_ACT,T cell activation (GO:0042110),KAT2A
+GO_TCELL_ACT,T cell activation (GO:0042110),KAT5
+GO_TCELL_ACT,T cell activation (GO:0042110),KAT7
+GO_TCELL_ACT,T cell activation (GO:0042110),KCNK18
+GO_TCELL_ACT,T cell activation (GO:0042110),KDELR1
+GO_TCELL_ACT,T cell activation (GO:0042110),KIF13B
+GO_TCELL_ACT,T cell activation (GO:0042110),KIT
+GO_TCELL_ACT,T cell activation (GO:0042110),KITLG
+GO_TCELL_ACT,T cell activation (GO:0042110),KLHL22
+GO_TCELL_ACT,T cell activation (GO:0042110),KLHL25
+GO_TCELL_ACT,T cell activation (GO:0042110),KLRC1
+GO_TCELL_ACT,T cell activation (GO:0042110),KLRF1
+GO_TCELL_ACT,T cell activation (GO:0042110),KLRK1
+GO_TCELL_ACT,T cell activation (GO:0042110),KMT2A
+GO_TCELL_ACT,T cell activation (GO:0042110),LAG3
+GO_TCELL_ACT,T cell activation (GO:0042110),LAPTM5
+GO_TCELL_ACT,T cell activation (GO:0042110),LAT
+GO_TCELL_ACT,T cell activation (GO:0042110),LAX1
+GO_TCELL_ACT,T cell activation (GO:0042110),LCK
+GO_TCELL_ACT,T cell activation (GO:0042110),LCP1
+GO_TCELL_ACT,T cell activation (GO:0042110),LEF1
+GO_TCELL_ACT,T cell activation (GO:0042110),LEP
+GO_TCELL_ACT,T cell activation (GO:0042110),LEPR
+GO_TCELL_ACT,T cell activation (GO:0042110),LFNG
+GO_TCELL_ACT,T cell activation (GO:0042110),LGALS1
+GO_TCELL_ACT,T cell activation (GO:0042110),LGALS3
+GO_TCELL_ACT,T cell activation (GO:0042110),LGALS8
+GO_TCELL_ACT,T cell activation (GO:0042110),LGALS9
+GO_TCELL_ACT,T cell activation (GO:0042110),LGALS9B
+GO_TCELL_ACT,T cell activation (GO:0042110),LGALS9C
+GO_TCELL_ACT,T cell activation (GO:0042110),LIG4
+GO_TCELL_ACT,T cell activation (GO:0042110),LILRB1
+GO_TCELL_ACT,T cell activation (GO:0042110),LILRB2
+GO_TCELL_ACT,T cell activation (GO:0042110),LILRB4
+GO_TCELL_ACT,T cell activation (GO:0042110),LIPA
+GO_TCELL_ACT,T cell activation (GO:0042110),LMBR1L
+GO_TCELL_ACT,T cell activation (GO:0042110),LMO1
+GO_TCELL_ACT,T cell activation (GO:0042110),LOXL3
+GO_TCELL_ACT,T cell activation (GO:0042110),LRRC32
+GO_TCELL_ACT,T cell activation (GO:0042110),LY9
+GO_TCELL_ACT,T cell activation (GO:0042110),LYN
+GO_TCELL_ACT,T cell activation (GO:0042110),MAD1L1
+GO_TCELL_ACT,T cell activation (GO:0042110),MAFB
+GO_TCELL_ACT,T cell activation (GO:0042110),MALT1
+GO_TCELL_ACT,T cell activation (GO:0042110),MAP3K8
+GO_TCELL_ACT,T cell activation (GO:0042110),MAPK8IP1
+GO_TCELL_ACT,T cell activation (GO:0042110),MARCHF7
+GO_TCELL_ACT,T cell activation (GO:0042110),MDK
+GO_TCELL_ACT,T cell activation (GO:0042110),MEN1
+GO_TCELL_ACT,T cell activation (GO:0042110),METTL3
+GO_TCELL_ACT,T cell activation (GO:0042110),MICA
+GO_TCELL_ACT,T cell activation (GO:0042110),MICB
+GO_TCELL_ACT,T cell activation (GO:0042110),MR1
+GO_TCELL_ACT,T cell activation (GO:0042110),MSN
+GO_TCELL_ACT,T cell activation (GO:0042110),MTOR
+GO_TCELL_ACT,T cell activation (GO:0042110),MYB
+GO_TCELL_ACT,T cell activation (GO:0042110),MYC
+GO_TCELL_ACT,T cell activation (GO:0042110),MYH9
+GO_TCELL_ACT,T cell activation (GO:0042110),NCAPH2
+GO_TCELL_ACT,T cell activation (GO:0042110),NCK1
+GO_TCELL_ACT,T cell activation (GO:0042110),NCK2
+GO_TCELL_ACT,T cell activation (GO:0042110),NCKAP1L
+GO_TCELL_ACT,T cell activation (GO:0042110),NCR3
+GO_TCELL_ACT,T cell activation (GO:0042110),NCR3LG1
+GO_TCELL_ACT,T cell activation (GO:0042110),NCSTN
+GO_TCELL_ACT,T cell activation (GO:0042110),NDFIP1
+GO_TCELL_ACT,T cell activation (GO:0042110),NEDD4
+GO_TCELL_ACT,T cell activation (GO:0042110),NFATC3
+GO_TCELL_ACT,T cell activation (GO:0042110),NFKBID
+GO_TCELL_ACT,T cell activation (GO:0042110),NFKBIZ
+GO_TCELL_ACT,T cell activation (GO:0042110),NHEJ1
+GO_TCELL_ACT,T cell activation (GO:0042110),NKAP
+GO_TCELL_ACT,T cell activation (GO:0042110),NKG7
+GO_TCELL_ACT,T cell activation (GO:0042110),NKX2-3
+GO_TCELL_ACT,T cell activation (GO:0042110),NLRC3
+GO_TCELL_ACT,T cell activation (GO:0042110),NLRP3
+GO_TCELL_ACT,T cell activation (GO:0042110),NOD2
+GO_TCELL_ACT,T cell activation (GO:0042110),NR5A2
+GO_TCELL_ACT,T cell activation (GO:0042110),NRARP
+GO_TCELL_ACT,T cell activation (GO:0042110),OPA1
+GO_TCELL_ACT,T cell activation (GO:0042110),P2RX7
+GO_TCELL_ACT,T cell activation (GO:0042110),PAG1
+GO_TCELL_ACT,T cell activation (GO:0042110),PATZ1
+GO_TCELL_ACT,T cell activation (GO:0042110),PAWR
+GO_TCELL_ACT,T cell activation (GO:0042110),PBRM1
+GO_TCELL_ACT,T cell activation (GO:0042110),PCK1
+GO_TCELL_ACT,T cell activation (GO:0042110),PDCD1
+GO_TCELL_ACT,T cell activation (GO:0042110),PDCD1LG2
+GO_TCELL_ACT,T cell activation (GO:0042110),PDP2
+GO_TCELL_ACT,T cell activation (GO:0042110),PDPK1
+GO_TCELL_ACT,T cell activation (GO:0042110),PELI1
+GO_TCELL_ACT,T cell activation (GO:0042110),PHF10
+GO_TCELL_ACT,T cell activation (GO:0042110),PIK3CD
+GO_TCELL_ACT,T cell activation (GO:0042110),PIK3CG
+GO_TCELL_ACT,T cell activation (GO:0042110),PIK3R1
+GO_TCELL_ACT,T cell activation (GO:0042110),PIK3R2
+GO_TCELL_ACT,T cell activation (GO:0042110),PIK3R3
+GO_TCELL_ACT,T cell activation (GO:0042110),PIK3R6
+GO_TCELL_ACT,T cell activation (GO:0042110),PKNOX1
+GO_TCELL_ACT,T cell activation (GO:0042110),PLA2G2A
+GO_TCELL_ACT,T cell activation (GO:0042110),PLA2G2D
+GO_TCELL_ACT,T cell activation (GO:0042110),PLA2G2F
+GO_TCELL_ACT,T cell activation (GO:0042110),PLA2G5
+GO_TCELL_ACT,T cell activation (GO:0042110),PLXNA1
+GO_TCELL_ACT,T cell activation (GO:0042110),PNP
+GO_TCELL_ACT,T cell activation (GO:0042110),PPP3CA
+GO_TCELL_ACT,T cell activation (GO:0042110),PPP3CB
+GO_TCELL_ACT,T cell activation (GO:0042110),PRDM1
+GO_TCELL_ACT,T cell activation (GO:0042110),PRDX2
+GO_TCELL_ACT,T cell activation (GO:0042110),PRELID1
+GO_TCELL_ACT,T cell activation (GO:0042110),PREX1
+GO_TCELL_ACT,T cell activation (GO:0042110),PRKAA1
+GO_TCELL_ACT,T cell activation (GO:0042110),PRKAR1A
+GO_TCELL_ACT,T cell activation (GO:0042110),PRKCQ
+GO_TCELL_ACT,T cell activation (GO:0042110),PRKCZ
+GO_TCELL_ACT,T cell activation (GO:0042110),PRKDC
+GO_TCELL_ACT,T cell activation (GO:0042110),PRNP
+GO_TCELL_ACT,T cell activation (GO:0042110),PRR7
+GO_TCELL_ACT,T cell activation (GO:0042110),PSEN1
+GO_TCELL_ACT,T cell activation (GO:0042110),PSG9
+GO_TCELL_ACT,T cell activation (GO:0042110),PSMB10
+GO_TCELL_ACT,T cell activation (GO:0042110),PSMB11
+GO_TCELL_ACT,T cell activation (GO:0042110),PTCRA
+GO_TCELL_ACT,T cell activation (GO:0042110),PTGER4
+GO_TCELL_ACT,T cell activation (GO:0042110),PTPN11
+GO_TCELL_ACT,T cell activation (GO:0042110),PTPN2
+GO_TCELL_ACT,T cell activation (GO:0042110),PTPN22
+GO_TCELL_ACT,T cell activation (GO:0042110),PTPN6
+GO_TCELL_ACT,T cell activation (GO:0042110),PTPRC
+GO_TCELL_ACT,T cell activation (GO:0042110),PYCARD
+GO_TCELL_ACT,T cell activation (GO:0042110),RAB27A
+GO_TCELL_ACT,T cell activation (GO:0042110),RAB29
+GO_TCELL_ACT,T cell activation (GO:0042110),RABL3
+GO_TCELL_ACT,T cell activation (GO:0042110),RAC2
+GO_TCELL_ACT,T cell activation (GO:0042110),RAG1
+GO_TCELL_ACT,T cell activation (GO:0042110),RAG2
+GO_TCELL_ACT,T cell activation (GO:0042110),RARA
+GO_TCELL_ACT,T cell activation (GO:0042110),RASAL3
+GO_TCELL_ACT,T cell activation (GO:0042110),RASGRP1
+GO_TCELL_ACT,T cell activation (GO:0042110),RBX1
+GO_TCELL_ACT,T cell activation (GO:0042110),RC3H1
+GO_TCELL_ACT,T cell activation (GO:0042110),RC3H2
+GO_TCELL_ACT,T cell activation (GO:0042110),RELB
+GO_TCELL_ACT,T cell activation (GO:0042110),RHOA
+GO_TCELL_ACT,T cell activation (GO:0042110),RHOH
+GO_TCELL_ACT,T cell activation (GO:0042110),RIPK2
+GO_TCELL_ACT,T cell activation (GO:0042110),RIPK3
+GO_TCELL_ACT,T cell activation (GO:0042110),RIPOR2
+GO_TCELL_ACT,T cell activation (GO:0042110),RORA
+GO_TCELL_ACT,T cell activation (GO:0042110),RORC
+GO_TCELL_ACT,T cell activation (GO:0042110),RPL22
+GO_TCELL_ACT,T cell activation (GO:0042110),RPS3
+GO_TCELL_ACT,T cell activation (GO:0042110),RSAD2
+GO_TCELL_ACT,T cell activation (GO:0042110),RUNX1
+GO_TCELL_ACT,T cell activation (GO:0042110),RUNX2
+GO_TCELL_ACT,T cell activation (GO:0042110),RUNX3
+GO_TCELL_ACT,T cell activation (GO:0042110),SART1
+GO_TCELL_ACT,T cell activation (GO:0042110),SASH3
+GO_TCELL_ACT,T cell activation (GO:0042110),SCGB1A1
+GO_TCELL_ACT,T cell activation (GO:0042110),SCRIB
+GO_TCELL_ACT,T cell activation (GO:0042110),SDC4
+GO_TCELL_ACT,T cell activation (GO:0042110),SELENOK
+GO_TCELL_ACT,T cell activation (GO:0042110),SEMA4A
+GO_TCELL_ACT,T cell activation (GO:0042110),SEMA6D
+GO_TCELL_ACT,T cell activation (GO:0042110),SFTPD
+GO_TCELL_ACT,T cell activation (GO:0042110),SH2D2A
+GO_TCELL_ACT,T cell activation (GO:0042110),SH3RF1
+GO_TCELL_ACT,T cell activation (GO:0042110),SHB
+GO_TCELL_ACT,T cell activation (GO:0042110),SHH
+GO_TCELL_ACT,T cell activation (GO:0042110),SIRPA
+GO_TCELL_ACT,T cell activation (GO:0042110),SIRPB1
+GO_TCELL_ACT,T cell activation (GO:0042110),SIRPG
+GO_TCELL_ACT,T cell activation (GO:0042110),SIT1
+GO_TCELL_ACT,T cell activation (GO:0042110),SLA2
+GO_TCELL_ACT,T cell activation (GO:0042110),SLAMF1
+GO_TCELL_ACT,T cell activation (GO:0042110),SLAMF6
+GO_TCELL_ACT,T cell activation (GO:0042110),SLAMF7
+GO_TCELL_ACT,T cell activation (GO:0042110),SLAMF9
+GO_TCELL_ACT,T cell activation (GO:0042110),SLC11A1
+GO_TCELL_ACT,T cell activation (GO:0042110),SLC46A2
+GO_TCELL_ACT,T cell activation (GO:0042110),SLC4A2
+GO_TCELL_ACT,T cell activation (GO:0042110),SLC7A1
+GO_TCELL_ACT,T cell activation (GO:0042110),SMAD3
+GO_TCELL_ACT,T cell activation (GO:0042110),SMAD7
+GO_TCELL_ACT,T cell activation (GO:0042110),SMARCA2
+GO_TCELL_ACT,T cell activation (GO:0042110),SMARCA4
+GO_TCELL_ACT,T cell activation (GO:0042110),SMARCB1
+GO_TCELL_ACT,T cell activation (GO:0042110),SMARCC1
+GO_TCELL_ACT,T cell activation (GO:0042110),SMARCC2
+GO_TCELL_ACT,T cell activation (GO:0042110),SMARCD1
+GO_TCELL_ACT,T cell activation (GO:0042110),SMARCD2
+GO_TCELL_ACT,T cell activation (GO:0042110),SMARCD3
+GO_TCELL_ACT,T cell activation (GO:0042110),SMARCE1
+GO_TCELL_ACT,T cell activation (GO:0042110),SOCS1
+GO_TCELL_ACT,T cell activation (GO:0042110),SOCS3
+GO_TCELL_ACT,T cell activation (GO:0042110),SOCS5
+GO_TCELL_ACT,T cell activation (GO:0042110),SOCS6
+GO_TCELL_ACT,T cell activation (GO:0042110),SOD1
+GO_TCELL_ACT,T cell activation (GO:0042110),SOS1
+GO_TCELL_ACT,T cell activation (GO:0042110),SOS2
+GO_TCELL_ACT,T cell activation (GO:0042110),SOX12
+GO_TCELL_ACT,T cell activation (GO:0042110),SOX13
+GO_TCELL_ACT,T cell activation (GO:0042110),SOX4
+GO_TCELL_ACT,T cell activation (GO:0042110),SP3
+GO_TCELL_ACT,T cell activation (GO:0042110),SPI1
+GO_TCELL_ACT,T cell activation (GO:0042110),SPINK5
+GO_TCELL_ACT,T cell activation (GO:0042110),SPN
+GO_TCELL_ACT,T cell activation (GO:0042110),SPTA1
+GO_TCELL_ACT,T cell activation (GO:0042110),SRC
+GO_TCELL_ACT,T cell activation (GO:0042110),SRF
+GO_TCELL_ACT,T cell activation (GO:0042110),STAT3
+GO_TCELL_ACT,T cell activation (GO:0042110),STAT4
+GO_TCELL_ACT,T cell activation (GO:0042110),STAT5A
+GO_TCELL_ACT,T cell activation (GO:0042110),STAT5B
+GO_TCELL_ACT,T cell activation (GO:0042110),STAT6
+GO_TCELL_ACT,T cell activation (GO:0042110),STK11
+GO_TCELL_ACT,T cell activation (GO:0042110),STOML2
+GO_TCELL_ACT,T cell activation (GO:0042110),SYK
+GO_TCELL_ACT,T cell activation (GO:0042110),TARM1
+GO_TCELL_ACT,T cell activation (GO:0042110),TBK1
+GO_TCELL_ACT,T cell activation (GO:0042110),TBX21
+GO_TCELL_ACT,T cell activation (GO:0042110),TCF7
+GO_TCELL_ACT,T cell activation (GO:0042110),TCIRG1
+GO_TCELL_ACT,T cell activation (GO:0042110),TESPA1
+GO_TCELL_ACT,T cell activation (GO:0042110),TFRC
+GO_TCELL_ACT,T cell activation (GO:0042110),TGFB1
+GO_TCELL_ACT,T cell activation (GO:0042110),TGFBR2
+GO_TCELL_ACT,T cell activation (GO:0042110),THEMIS
+GO_TCELL_ACT,T cell activation (GO:0042110),THY1
+GO_TCELL_ACT,T cell activation (GO:0042110),TIGIT
+GO_TCELL_ACT,T cell activation (GO:0042110),TMEM131L
+GO_TCELL_ACT,T cell activation (GO:0042110),TMEM98
+GO_TCELL_ACT,T cell activation (GO:0042110),TMIGD2
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFAIP8L2
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFRSF13C
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFRSF14
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFRSF1B
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFRSF21
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFRSF4
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFRSF9
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFSF11
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFSF13B
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFSF14
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFSF18
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFSF4
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFSF8
+GO_TCELL_ACT,T cell activation (GO:0042110),TNFSF9
+GO_TCELL_ACT,T cell activation (GO:0042110),TOX
+GO_TCELL_ACT,T cell activation (GO:0042110),TP53
+GO_TCELL_ACT,T cell activation (GO:0042110),TRAC
+GO_TCELL_ACT,T cell activation (GO:0042110),TRAF2
+GO_TCELL_ACT,T cell activation (GO:0042110),TRAF3IP2
+GO_TCELL_ACT,T cell activation (GO:0042110),TRAF6
+GO_TCELL_ACT,T cell activation (GO:0042110),TRBC1
+GO_TCELL_ACT,T cell activation (GO:0042110),TRBC2
+GO_TCELL_ACT,T cell activation (GO:0042110),TRDC
+GO_TCELL_ACT,T cell activation (GO:0042110),TREM2
+GO_TCELL_ACT,T cell activation (GO:0042110),TREML2
+GO_TCELL_ACT,T cell activation (GO:0042110),TREX1
+GO_TCELL_ACT,T cell activation (GO:0042110),TRGC1
+GO_TCELL_ACT,T cell activation (GO:0042110),TSC1
+GO_TCELL_ACT,T cell activation (GO:0042110),TSPAN32
+GO_TCELL_ACT,T cell activation (GO:0042110),TWSG1
+GO_TCELL_ACT,T cell activation (GO:0042110),TYK2
+GO_TCELL_ACT,T cell activation (GO:0042110),TYROBP
+GO_TCELL_ACT,T cell activation (GO:0042110),UFL1
+GO_TCELL_ACT,T cell activation (GO:0042110),USP44
+GO_TCELL_ACT,T cell activation (GO:0042110),VAV1
+GO_TCELL_ACT,T cell activation (GO:0042110),VCAM1
+GO_TCELL_ACT,T cell activation (GO:0042110),VNN1
+GO_TCELL_ACT,T cell activation (GO:0042110),VSIG4
+GO_TCELL_ACT,T cell activation (GO:0042110),VSIR
+GO_TCELL_ACT,T cell activation (GO:0042110),VTCN1
+GO_TCELL_ACT,T cell activation (GO:0042110),WAS
+GO_TCELL_ACT,T cell activation (GO:0042110),WDFY4
+GO_TCELL_ACT,T cell activation (GO:0042110),WNT1
+GO_TCELL_ACT,T cell activation (GO:0042110),WNT10B
+GO_TCELL_ACT,T cell activation (GO:0042110),WNT4
+GO_TCELL_ACT,T cell activation (GO:0042110),XBP1
+GO_TCELL_ACT,T cell activation (GO:0042110),XCL1
+GO_TCELL_ACT,T cell activation (GO:0042110),YES1
+GO_TCELL_ACT,T cell activation (GO:0042110),YWHAG
+GO_TCELL_ACT,T cell activation (GO:0042110),ZAP70
+GO_TCELL_ACT,T cell activation (GO:0042110),ZBTB1
+GO_TCELL_ACT,T cell activation (GO:0042110),ZBTB16
+GO_TCELL_ACT,T cell activation (GO:0042110),ZBTB7B
+GO_TCELL_ACT,T cell activation (GO:0042110),ZC3H12A
+GO_TCELL_ACT,T cell activation (GO:0042110),ZC3H8
+GO_TCELL_ACT,T cell activation (GO:0042110),ZEB1
+GO_TCELL_ACT,T cell activation (GO:0042110),ZFP36L1
+GO_TCELL_ACT,T cell activation (GO:0042110),ZFP36L2
+GO_TCELL_ACT,T cell activation (GO:0042110),ZFPM1
+GO_TCELL_ACT,T cell activation (GO:0042110),ZMIZ1
+GO_TCELL_ACT,T cell activation (GO:0042110),ZNF683
+GO_TCELL_ACT,T cell activation (GO:0042110),ZNHIT1
+GO_TCELL_ACT,T cell activation (GO:0042110),ZP3
+GO_TCELL_ACT,T cell activation (GO:0042110),ZP4
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),AGER
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),AZGP1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),B2M
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CADM1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CD1A
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CD1B
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CD1C
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CD1D
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CD1E
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CEACAM1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CRTAM
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CTSC
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CTSH
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),CYRIB
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),EBAG9
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),EMP2
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),FADD
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),FCGR2B
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),GFUS
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),GZMM
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HLA-A
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HLA-B
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HLA-C
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HLA-DRA
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HLA-DRB1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HLA-E
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HLA-F
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HLA-G
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HLA-H
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),HPRT1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),IL12A
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),IL12B
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),IL12RB1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),IL23A
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),IL23R
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),IL7R
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),KLRC1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),KLRD1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),LILRB1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),MICA
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),MR1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),NCKAP1L
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),NECTIN2
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),P2RX7
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),PPP3CB
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),PRF1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),PTPRC
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),PVR
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),RAB27A
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),RAET1E
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),RAET1G
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),RAET1L
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),RIPK3
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),SLC22A13
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),STX7
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),TAP2
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),ULBP1
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),ULBP2
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),ULBP3
+GO_TCELL_CYTOTOX,T cell-mediated cytotoxicity (GO:0001913),XCL1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ABL1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ADA
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BCAR1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BCL10
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BRAF
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTK
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTN1A1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTN2A1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTN2A2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTN2A3P
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTN3A1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTN3A2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTN3A3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTNL10P
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTNL2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTNL3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTNL8
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTNL9
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),BTRC
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CACNB3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CACNB4
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CARD11
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CBLB
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CCR7
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD160
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD226
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD247
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD276
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD28
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD2AP
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD300A
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD3D
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD3E
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD3G
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD81
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD8A
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CD8B
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CEACAM1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CRKL
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CSK
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CTLA4
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),CYLD
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),DENND1B
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),DGKZ
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),DUSP22
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),DUSP3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),EIF2B1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),EIF2B2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),EIF2B3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),EIF2B4
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),EIF2B5
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ELF1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ERMAP
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),EZR
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),FCHO1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),FOSL2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),FOXP3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),FYB1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),FYB2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),FYN
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),GATA3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),GBP1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),HHLA2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),HLA-A
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),HLA-DPB1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),HLA-DQB1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),HLA-DRB1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),HLA-DRB3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),HRAS
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ICOSLG
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),IKBKB
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),IKBKG
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),INPP5D
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ITK
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ITPRIPL1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),KCNN4
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),KHDRBS1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),LAPTM5
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),LAT
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),LCK
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),LCP2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),LGALS3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),LILRB4
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),LIME1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),LIPA
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),MALT1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),MAP3K7
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),MAPK1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),MOG
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),NCK1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),NECTIN2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),NFKBID
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),NFKBIZ
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PAWR
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PDE4B
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PDE4D
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PHPT1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PIK3CA
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PIK3CD
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PLCG1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PLCG2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PRAM1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PRKD2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PRNP
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PSEN1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PTPN2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PTPN22
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PTPN6
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PTPRC
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PTPRJ
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),PVRIG
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),RAB29
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),RBCK1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),RC3H1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),RC3H2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),RELA
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),RFTN1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),RIPK2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),RNF31
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),RPS3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),SH2D1A
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),SHB
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),SIVA1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),SKAP1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),SLA2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),SLC39A6
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),SPPL3
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),STK11
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),STOML2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TEC
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TESPA1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),THEMIS
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),THEMIS2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),THY1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TNFRSF21
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TRAC
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TRAF6
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TRAT1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TRBC1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TRBC2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TRDC
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TRGC1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TRGC2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),TXK
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),UBASH3A
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),UBE2N
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),UBR2
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),VTCN1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),WNK1
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ZAP70
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ZC3H12A
+GO_TCR_SIGNALING,TCR signaling pathway (GO:0050852),ZNF683

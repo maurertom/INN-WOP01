@@ -1,0 +1,15 @@
+cluster,label,markers
+0,Fibroblasts,COL1A1 PDGFRA FAP VCAN
+1,Fibroblasts,COL1A1 PDGFRA FAP VCAN
+2,Smooth Muscle cells,MYH11 ACTG2 CNN1 TAGLN
+3,Fibroblasts,COL1A1 PDGFRA FAP VCAN
+4,Pericytes,RGS5 PDGFRB KCNK3 CSPG4 COX4I2
+5,Fibroblasts,COL1A1 PDGFRA FAP VCAN
+6,Fibroblasts adventitial,SCARA5 MFAP5 PI16
+7,Fibroblasts alveolar,ITGA8 SCN7A TCF21 NPNT
+8,Mesothelial cells,MSLN CALB2 WT1 UPK3B LRRN4
+9,Fibroblasts,COL1A1 PDGFRA FAP VCAN
+10,Neutrophils Stroma,PTPRC
+11,Tissue-Resident Memory T-cells,PTPRC
+12,Fibroblasts,COL1A1 PDGFRA FAP VCAN
+13,Plasma cells,IGHA1

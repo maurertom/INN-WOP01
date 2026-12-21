@@ -1,0 +1,12 @@
+cluster,label,markers,next
+0,B cells,MS4A1 CD79A,
+1,B cells,MS4A1 CD79A,
+2,B cells,MS4A1 CD79A,
+3,Stressed B cells,HSPA1A HSPA1B DNAJB1 FOS JUN,
+4,Naïve B cells,TCL1A IL4R FCER2 IGHD,
+5,Doublets,,
+6,B cells,MS4A1 CD79A,
+7,Doublets,,
+8,Proliferating B cells,MKI67 CDK1,proliferating B cells
+9,Doublets,,
+10,Empty / Low Quality,,

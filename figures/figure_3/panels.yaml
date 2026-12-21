@@ -1,0 +1,65 @@
+figure: 3
+title: Distinct immune remodeling defines Pembro/Lenva response
+page: {width_mm: 174.0, height_mm: 206.4}
+
+panels:
+  A:
+    box: [0.0, 0.0, 116.0, 36.0]
+    title: Cell types by response group
+    stem: atlas_umap_composition
+  B:
+    box: [119.0, 0.0, 55.0, 36.0]
+    title: Cell states, MPR vs non-MPR
+    stem: sccoda_response
+  C:
+    box: [0.0, 37.5, 44.75, 43.0]
+    title: T-cell states
+    stem: tcell_umap_composition
+  D:
+    box: [47.75, 37.5, 82.75, 43.0]
+    title: T-cell states per patient
+    stem: within_tcell_shift
+  E:
+    box: [133.5, 37.5, 40.5, 43.0]
+    title: CD8 Tem vs RVT
+    stem: cd8_tem_vs_rvt
+  F:
+    box: [0.0, 82.0, 44.75, 43.0]
+    title: CD8 Tex by terminal score
+    stem: tex_terminal
+  G:
+    box: [47.75, 82.0, 39.25, 43.0]
+    title: Treg states
+    stem: treg_ccr8
+  H:
+    box: [90.0, 82.0, 40.5, 43.0]
+    title: Tregs vs CD8 Tem + Tex
+    stem: treg_cd8_balance
+  I:
+    box: [133.5, 82.0, 40.5, 43.0]
+    title: Tfh vs B + plasma
+    stem: tfh_vs_bplasma
+  J:
+    box: [0.0, 126.5, 44.75, 43.0]
+    title: B- and plasma-cell states
+    stem: bplasma_umap_composition
+  K:
+    box: [47.75, 126.5, 39.25, 43.0]
+    title: B-lineage and plasma cells
+    stem: bplasma_states
+  L:
+    box: [90.0, 126.5, 40.5, 43.0]
+    title: Plasma-cell isotype
+    stem: plasma_isotype
+  M:
+    box: [133.5, 126.5, 40.5, 43.0]
+    title: Type I interferon per patient
+    stem: interferon_per_patient
+  N:
+    box: [0.0, 171.0, 116.0, 29.0]
+    title: Stool microbiome
+    stem: stool_prevotella
+  O:
+    box: [119.0, 171.0, 55.0, 29.0]
+    title: Stool community shift
+    stem: stool_shift_direction

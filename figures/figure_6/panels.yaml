@@ -1,0 +1,57 @@
+figure: 6
+title: IFN-γ-responsive PD-L1⁺ TANs persist in Pembro/Lenva non-MPR tumors
+page: {width_mm: 174.0, height_mm: 209.8}
+
+panels:
+  A:
+    box: [0.0, 0.0, 68.0, 43.0]
+    title: CD274 and cell types
+    stem: atlas_cd274_cell_type
+  B:
+    box: [71.0, 0.0, 61.0, 43.0]
+    title: CD274 by cell state
+    stem: cd274_by_cell_state
+  C:
+    box: [135.0, 0.0, 39.0, 43.0]
+    title: Tumor neutrophils
+    stem: neutrophil_umap_cd274_by_group
+  D:
+    box: [0.0, 44.5, 36.6, 50.0]
+    title: Neutrophil CD274
+    stem: neutrophil_cd274_per_patient
+  E:
+    box: [39.6, 44.5, 45.6, 50.0]
+    title: Sources of tumor CD274
+    stem: cd274_pool_share_by_state
+  F:
+    box: [88.2, 44.5, 85.8, 50.0]
+    title: PD-L1+CD66b+ neutrophils
+    stem: if_pdl1_cd66b
+  G:
+    box: [0.0, 96.0, 44.0, 46.0]
+    title: IFNG by cell state
+    stem: ifng_by_cell_state
+  H:
+    box: [47.0, 96.0, 36.6, 46.0]
+    title: IFNG in CD8+ Tex
+    stem: ifng_cd8_tex_per_patient
+  I:
+    box: [86.6, 96.0, 34.5, 46.0]
+    title: Plasma IFN-γ
+    stem: plasma_ifng
+  J:
+    box: [124.1, 96.0, 49.9, 46.0]
+    title: CD274 and IFN-γ supply
+    stem: tan_cd274_vs_ifng_supply
+  K:
+    box: [0.0, 143.5, 69.0, 62.0]
+    title: 'Liu 2025: neutrophil CD274 and recurrence-free survival'
+    stem: liu_neutrophil_cd274_survival
+  L:
+    box: [72.0, 143.5, 27.0, 62.0]
+    title: 'INN-WOP1: CD274+ TANs by progression after surgery'
+    stem: innwop_cd274_tan_by_progression
+  M:
+    box: [102.0, 143.5, 72.0, 62.0]
+    title: Proposed model
+    stem: proposed_model
